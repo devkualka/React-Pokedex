@@ -1,0 +1,5222 @@
+{
+  "generatedAt": "2026-12-03T19:10:47.080Z",
+  "base": "https://api.tcgdex.net/v2",
+  "setsAvailable": 160,
+  "targets": 13,
+  "results": [
+    {
+      "target": {
+        "id": "base1-4",
+        "era": "Vintage",
+        "note": "Holo icónico de la Edición Básica"
+      },
+      "ok": true,
+      "es": {
+        "id": "base1-4",
+        "name": "Charizard",
+        "setId": "base1",
+        "setName": "Edición Básica",
+        "localId": "4",
+        "rarity": "Rara",
+        "category": "Pokémon",
+        "types": [
+          "Fuego"
+        ],
+        "hp": 120,
+        "dexId": [
+          6
+        ],
+        "variants": {
+          "firstEdition": true,
+          "holo": true,
+          "normal": false,
+          "reverse": false,
+          "wPromo": false
+        },
+        "variantsDetailed": [
+          {
+            "type": "holo",
+            "subtype": "ilimitado",
+            "stamp": [],
+            "size": "estándar",
+            "variantId": "4ffrmhcfiaejakhepqdkx7o",
+            "cardmarketId": 273699,
+            "tcgplayerId": 42382,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 273699,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.677Z",
+              "metrics": {
+                "idProduct": 273699,
+                "avg": 394.16,
+                "low": 85,
+                "trend": 372.28,
+                "avg1": 199.95,
+                "avg7": 326.5,
+                "avg30": 381.24,
+                "trend-holo": 123.63,
+                "avg1-holo": 207.4,
+                "avg7-holo": 129.55,
+                "avg30-holo": 202.71
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:07.589Z",
+              "groups": {
+                "holofoil": {
+                  "productId": 42382,
+                  "metrics": {
+                    "productId": 42382,
+                    "lowPrice": 450,
+                    "midPrice": 698.49,
+                    "highPrice": 3499.1,
+                    "marketPrice": 920.17,
+                    "directLowPrice": 1199.99
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "holo",
+            "subtype": "sin sombra",
+            "stamp": [
+              "1ra Edición"
+            ],
+            "size": "estándar",
+            "variantId": "mtltux8qtgdu4exu903oasum21juxbvx6lx",
+            "cardmarketId": 660224,
+            "tcgplayerId": 106999,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 660224,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.677Z",
+              "metrics": {
+                "idProduct": 660224,
+                "avg": 1280,
+                "low": 979,
+                "trend": 3096.21,
+                "avg1": 1150,
+                "avg7": 1833.95,
+                "avg30": 2454.76,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": null
+          },
+          {
+            "type": "holo",
+            "subtype": "sin sombra",
+            "stamp": [],
+            "size": "estándar",
+            "variantId": "3takscxpcqoqcfnxk1ivs2y6",
+            "cardmarketId": 660224,
+            "tcgplayerId": 106999,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 660224,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.677Z",
+              "metrics": {
+                "idProduct": 660224,
+                "avg": 1280,
+                "low": 979,
+                "trend": 3096.21,
+                "avg1": 1150,
+                "avg7": 1833.95,
+                "avg30": 2454.76,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": null
+          },
+          {
+            "type": "holo",
+            "subtype": "Copyright 1999-2000",
+            "stamp": [],
+            "size": "estándar",
+            "variantId": "zqq5g2u9n0st0gren5bssktmac2ywqaw",
+            "cardmarketId": null,
+            "tcgplayerId": null,
+            "hasPricing": false,
+            "cardmarket": null,
+            "tcgplayer": null
+          }
+        ],
+        "hasPricing": true,
+        "pricing": {
+          "cardmarket": {
+            "idProduct": 273699,
+            "unit": "EUR",
+            "updated": "2026-12-03T15:42:06.677Z",
+            "metrics": {
+              "idProduct": 273699,
+              "avg": 394.16,
+              "low": 85,
+              "trend": 372.28,
+              "avg1": 199.95,
+              "avg7": 326.5,
+              "avg30": 381.24,
+              "trend-holo": 123.63,
+              "avg1-holo": 207.4,
+              "avg7-holo": 129.55,
+              "avg30-holo": 202.71
+            }
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-12-03T15:42:07.589Z",
+            "groups": {
+              "holofoil": {
+                "productId": 42382,
+                "metrics": {
+                  "productId": 42382,
+                  "lowPrice": 450,
+                  "midPrice": 698.49,
+                  "highPrice": 3499.1,
+                  "marketPrice": 920.17,
+                  "directLowPrice": 1199.99
+                }
+              }
+            }
+          }
+        },
+        "imageBase": null,
+        "updated": "2026-11-13T10:55:55Z"
+      },
+      "en": {
+        "name": "Charizard",
+        "hasPricing": true,
+        "pricing": {
+          "cardmarket": {
+            "idProduct": 273699,
+            "unit": "EUR",
+            "updated": "2026-12-03T15:42:06.677Z",
+            "metrics": {
+              "idProduct": 273699,
+              "avg": 394.16,
+              "low": 85,
+              "trend": 372.28,
+              "avg1": 199.95,
+              "avg7": 326.5,
+              "avg30": 381.24,
+              "trend-holo": 123.63,
+              "avg1-holo": 207.4,
+              "avg7-holo": 129.55,
+              "avg30-holo": 202.71
+            }
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-12-03T15:42:07.589Z",
+            "groups": {
+              "holofoil": {
+                "productId": 42382,
+                "metrics": {
+                  "productId": 42382,
+                  "lowPrice": 450,
+                  "midPrice": 698.49,
+                  "highPrice": 3499.1,
+                  "marketPrice": 920.17,
+                  "directLowPrice": 1199.99
+                }
+              }
+            }
+          }
+        },
+        "variantsDetailed": [
+          {
+            "type": "holo",
+            "subtype": "unlimited",
+            "stamp": [],
+            "size": "standard",
+            "variantId": "4ffrmhcfiaejakhepqdkx7o",
+            "cardmarketId": 273699,
+            "tcgplayerId": 42382,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 273699,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.677Z",
+              "metrics": {
+                "idProduct": 273699,
+                "avg": 394.16,
+                "low": 85,
+                "trend": 372.28,
+                "avg1": 199.95,
+                "avg7": 326.5,
+                "avg30": 381.24,
+                "trend-holo": 123.63,
+                "avg1-holo": 207.4,
+                "avg7-holo": 129.55,
+                "avg30-holo": 202.71
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:07.589Z",
+              "groups": {
+                "holofoil": {
+                  "productId": 42382,
+                  "metrics": {
+                    "productId": 42382,
+                    "lowPrice": 450,
+                    "midPrice": 698.49,
+                    "highPrice": 3499.1,
+                    "marketPrice": 920.17,
+                    "directLowPrice": 1199.99
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "holo",
+            "subtype": "shadowless",
+            "stamp": [
+              "1st-edition"
+            ],
+            "size": "standard",
+            "variantId": "mtltux8qtgdu4exu903oasum21juxbvx6lx",
+            "cardmarketId": 660224,
+            "tcgplayerId": 106999,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 660224,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.677Z",
+              "metrics": {
+                "idProduct": 660224,
+                "avg": 1280,
+                "low": 979,
+                "trend": 3096.21,
+                "avg1": 1150,
+                "avg7": 1833.95,
+                "avg30": 2454.76,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": null
+          },
+          {
+            "type": "holo",
+            "subtype": "shadowless",
+            "stamp": [],
+            "size": "standard",
+            "variantId": "3takscxpcqoqcfnxk1ivs2y6",
+            "cardmarketId": 660224,
+            "tcgplayerId": 106999,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 660224,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.677Z",
+              "metrics": {
+                "idProduct": 660224,
+                "avg": 1280,
+                "low": 979,
+                "trend": 3096.21,
+                "avg1": 1150,
+                "avg7": 1833.95,
+                "avg30": 2454.76,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": null
+          },
+          {
+            "type": "holo",
+            "subtype": "1999-2000-copyright",
+            "stamp": [],
+            "size": "standard",
+            "variantId": "zqq5g2u9n0st0gren5bssktmac2ywqaw",
+            "cardmarketId": null,
+            "tcgplayerId": null,
+            "hasPricing": false,
+            "cardmarket": null,
+            "tcgplayer": null
+          }
+        ],
+        "imageBase": "https://assets.tcgdex.net/en/base/base1/4"
+      },
+      "comparison": {
+        "sameIds": true,
+        "sameValues": true,
+        "esIds": {
+          "cardmarket": 273699,
+          "tcgplayer": null,
+          "detailed": [
+            {
+              "cardmarket": 273699,
+              "tcgplayer": 42382
+            },
+            {
+              "cardmarket": 660224,
+              "tcgplayer": 106999
+            },
+            {
+              "cardmarket": 660224,
+              "tcgplayer": 106999
+            },
+            {
+              "cardmarket": null,
+              "tcgplayer": null
+            }
+          ]
+        },
+        "enIds": {
+          "cardmarket": 273699,
+          "tcgplayer": null,
+          "detailed": [
+            {
+              "cardmarket": 273699,
+              "tcgplayer": 42382
+            },
+            {
+              "cardmarket": 660224,
+              "tcgplayer": 106999
+            },
+            {
+              "cardmarket": 660224,
+              "tcgplayer": 106999
+            },
+            {
+              "cardmarket": null,
+              "tcgplayer": null
+            }
+          ]
+        }
+      },
+      "variantAudit": {
+        "cardmarketIds": [
+          273699,
+          660224
+        ],
+        "tcgplayerIds": [
+          42382,
+          106999
+        ],
+        "sharedCardmarketId": true,
+        "sharedTcgplayerId": true,
+        "detailedCount": 4,
+        "detailedWithPricing": 3
+      },
+      "images": {
+        "base": "https://assets.tcgdex.net/en/base/base1/4",
+        "language": "en",
+        "low": {
+          "ok": true,
+          "url": "https://assets.tcgdex.net/en/base/base1/4/low.webp",
+          "status": 200,
+          "contentType": "image/webp",
+          "contentLength": "20190",
+          "elapsed": 634.5796
+        },
+        "high": {
+          "ok": true,
+          "url": "https://assets.tcgdex.net/en/base/base1/4/high.webp",
+          "status": 200,
+          "contentType": "image/webp",
+          "contentLength": "78590",
+          "elapsed": 227.83799999999974
+        }
+      },
+      "latency": {
+        "es": 215,
+        "en": 218
+      }
+    },
+    {
+      "target": {
+        "id": "base1-58",
+        "era": "Vintage",
+        "note": "Común vintage muy buscada"
+      },
+      "ok": true,
+      "es": {
+        "id": "base1-58",
+        "name": "Pikachu",
+        "setId": "base1",
+        "setName": "Edición Básica",
+        "localId": "58",
+        "rarity": "Común",
+        "category": "Pokémon",
+        "types": [
+          "Rayo"
+        ],
+        "hp": 40,
+        "dexId": [
+          25
+        ],
+        "variants": {
+          "firstEdition": true,
+          "holo": false,
+          "normal": true,
+          "reverse": false,
+          "wPromo": false
+        },
+        "variantsDetailed": [
+          {
+            "type": "básico",
+            "subtype": "ilimitado",
+            "stamp": [],
+            "size": "estándar",
+            "variantId": "3a83wf50tz7q114spsx7dw6v5",
+            "cardmarketId": 273753,
+            "tcgplayerId": 42402,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 273753,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.679Z",
+              "metrics": {
+                "idProduct": 273753,
+                "avg": 8.23,
+                "low": 0.1,
+                "trend": 7.14,
+                "avg1": 3.38,
+                "avg7": 6.67,
+                "avg30": 8.36,
+                "trend-holo": 36.37,
+                "avg1-holo": 1,
+                "avg7-holo": 42.86,
+                "avg30-holo": 22.72
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:07.589Z",
+              "groups": {
+                "normal": {
+                  "productId": 42402,
+                  "metrics": {
+                    "productId": 42402,
+                    "lowPrice": 2,
+                    "midPrice": 6.5,
+                    "highPrice": 1000,
+                    "marketPrice": 7.16,
+                    "directLowPrice": 14.99
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "básico",
+            "subtype": "sin sombra",
+            "stamp": [
+              "1ra Edición"
+            ],
+            "size": "estándar",
+            "variantId": "gx8bq2hefwadd3utcibq3oc56sjf4jqdz709e",
+            "cardmarketId": 660169,
+            "tcgplayerId": 107055,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 660169,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.679Z",
+              "metrics": {
+                "idProduct": 660169,
+                "avg": 164.98,
+                "low": 12.5,
+                "trend": 186.4,
+                "avg1": 50,
+                "avg7": 239.11,
+                "avg30": 145.88,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": null
+          },
+          {
+            "type": "básico",
+            "subtype": "sin sombra",
+            "stamp": [],
+            "size": "estándar",
+            "variantId": "2tszcx1bpt4e79y5us0p570b9n",
+            "cardmarketId": 660169,
+            "tcgplayerId": 107055,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 660169,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.679Z",
+              "metrics": {
+                "idProduct": 660169,
+                "avg": 164.98,
+                "low": 12.5,
+                "trend": 186.4,
+                "avg1": 50,
+                "avg7": 239.11,
+                "avg30": 145.88,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": null
+          },
+          {
+            "type": "básico",
+            "subtype": "mejilla roja sin sombras",
+            "stamp": [],
+            "size": "estándar",
+            "variantId": "mtltux8qussk4naabf2sjstrcyez6fa4nvy",
+            "cardmarketId": 660170,
+            "tcgplayerId": 147229,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 660170,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.679Z",
+              "metrics": {
+                "idProduct": 660170,
+                "avg": 274.95,
+                "low": 49.99,
+                "trend": 373.93,
+                "avg1": 99.9,
+                "avg7": 466.41,
+                "avg30": 181.99,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": null
+          },
+          {
+            "type": "básico",
+            "subtype": "mejilla roja sin sombras",
+            "stamp": [
+              "1ra Edición"
+            ],
+            "size": "estándar",
+            "variantId": "3skqdujv9jyo7ijcqeiufs8ut5ygkjq1y1bpa3mn9q4bbjp",
+            "cardmarketId": 660170,
+            "tcgplayerId": 147229,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 660170,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.679Z",
+              "metrics": {
+                "idProduct": 660170,
+                "avg": 274.95,
+                "low": 49.99,
+                "trend": 373.93,
+                "avg1": 99.9,
+                "avg7": 466.41,
+                "avg30": 181.99,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": null
+          },
+          {
+            "type": "básico",
+            "subtype": "Copyright 1999-2000",
+            "stamp": [],
+            "size": "estándar",
+            "variantId": "qi4g3e7tzbkcyhfflvx7zmvunxwjcq3pvp",
+            "cardmarketId": null,
+            "tcgplayerId": null,
+            "hasPricing": false,
+            "cardmarket": null,
+            "tcgplayer": null
+          },
+          {
+            "type": "básico",
+            "subtype": null,
+            "stamp": [],
+            "size": "jumbo",
+            "variantId": "l7orfpmicmyc",
+            "cardmarketId": 362859,
+            "tcgplayerId": null,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 362859,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.679Z",
+              "metrics": {
+                "idProduct": 362859,
+                "avg": 24.38,
+                "low": 8.8,
+                "trend": 13.78,
+                "avg1": 11,
+                "avg7": 22.11,
+                "avg30": 17.74,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": null
+          },
+          {
+            "type": "básico",
+            "subtype": "ilimitado",
+            "stamp": [
+              "PokeTour 1999"
+            ],
+            "size": "estándar",
+            "variantId": "jnhspmmj4h1e7ohhxunqpao96lgmqwtl2ts1",
+            "cardmarketId": 275586,
+            "tcgplayerId": null,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 275586,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.679Z",
+              "metrics": {
+                "idProduct": 275586,
+                "avg": 495,
+                "low": 749.95,
+                "trend": 398.2,
+                "avg1": 495,
+                "avg7": 398.76,
+                "avg30": 258.42,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": null
+          }
+        ],
+        "hasPricing": true,
+        "pricing": {
+          "cardmarket": {
+            "idProduct": 273753,
+            "unit": "EUR",
+            "updated": "2026-12-03T15:42:06.679Z",
+            "metrics": {
+              "idProduct": 273753,
+              "avg": 8.23,
+              "low": 0.1,
+              "trend": 7.14,
+              "avg1": 3.38,
+              "avg7": 6.67,
+              "avg30": 8.36,
+              "trend-holo": 36.37,
+              "avg1-holo": 1,
+              "avg7-holo": 42.86,
+              "avg30-holo": 22.72
+            }
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-12-03T15:42:07.589Z",
+            "groups": {
+              "normal": {
+                "productId": 42402,
+                "metrics": {
+                  "productId": 42402,
+                  "lowPrice": 2,
+                  "midPrice": 6.5,
+                  "highPrice": 1000,
+                  "marketPrice": 7.16,
+                  "directLowPrice": 14.99
+                }
+              }
+            }
+          }
+        },
+        "imageBase": null,
+        "updated": "2026-11-13T10:55:55Z"
+      },
+      "en": {
+        "name": "Pikachu",
+        "hasPricing": true,
+        "pricing": {
+          "cardmarket": {
+            "idProduct": 273753,
+            "unit": "EUR",
+            "updated": "2026-12-03T15:42:06.683Z",
+            "metrics": {
+              "idProduct": 273753,
+              "avg": 8.23,
+              "low": 0.1,
+              "trend": 7.14,
+              "avg1": 3.38,
+              "avg7": 6.67,
+              "avg30": 8.36,
+              "trend-holo": 36.37,
+              "avg1-holo": 1,
+              "avg7-holo": 42.86,
+              "avg30-holo": 22.72
+            }
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-12-03T15:42:07.589Z",
+            "groups": {
+              "normal": {
+                "productId": 42402,
+                "metrics": {
+                  "productId": 42402,
+                  "lowPrice": 2,
+                  "midPrice": 6.5,
+                  "highPrice": 1000,
+                  "marketPrice": 7.16,
+                  "directLowPrice": 14.99
+                }
+              }
+            }
+          }
+        },
+        "variantsDetailed": [
+          {
+            "type": "normal",
+            "subtype": "unlimited",
+            "stamp": [],
+            "size": "standard",
+            "variantId": "3a83wf50tz7q114spsx7dw6v5",
+            "cardmarketId": 273753,
+            "tcgplayerId": 42402,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 273753,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 273753,
+                "avg": 8.23,
+                "low": 0.1,
+                "trend": 7.14,
+                "avg1": 3.38,
+                "avg7": 6.67,
+                "avg30": 8.36,
+                "trend-holo": 36.37,
+                "avg1-holo": 1,
+                "avg7-holo": 42.86,
+                "avg30-holo": 22.72
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:07.589Z",
+              "groups": {
+                "normal": {
+                  "productId": 42402,
+                  "metrics": {
+                    "productId": 42402,
+                    "lowPrice": 2,
+                    "midPrice": 6.5,
+                    "highPrice": 1000,
+                    "marketPrice": 7.16,
+                    "directLowPrice": 14.99
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "normal",
+            "subtype": "shadowless",
+            "stamp": [
+              "1st-edition"
+            ],
+            "size": "standard",
+            "variantId": "gx8bq2hefwadd3utcibq3oc56sjf4jqdz709e",
+            "cardmarketId": 660169,
+            "tcgplayerId": 107055,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 660169,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 660169,
+                "avg": 164.98,
+                "low": 12.5,
+                "trend": 186.4,
+                "avg1": 50,
+                "avg7": 239.11,
+                "avg30": 145.88,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": null
+          },
+          {
+            "type": "normal",
+            "subtype": "shadowless",
+            "stamp": [],
+            "size": "standard",
+            "variantId": "2tszcx1bpt4e79y5us0p570b9n",
+            "cardmarketId": 660169,
+            "tcgplayerId": 107055,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 660169,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 660169,
+                "avg": 164.98,
+                "low": 12.5,
+                "trend": 186.4,
+                "avg1": 50,
+                "avg7": 239.11,
+                "avg30": 145.88,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": null
+          },
+          {
+            "type": "normal",
+            "subtype": "shadowless-red-cheek",
+            "stamp": [],
+            "size": "standard",
+            "variantId": "mtltux8qussk4naabf2sjstrcyez6fa4nvy",
+            "cardmarketId": 660170,
+            "tcgplayerId": 147229,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 660170,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 660170,
+                "avg": 274.95,
+                "low": 49.99,
+                "trend": 373.93,
+                "avg1": 99.9,
+                "avg7": 466.41,
+                "avg30": 181.99,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": null
+          },
+          {
+            "type": "normal",
+            "subtype": "shadowless-red-cheek",
+            "stamp": [
+              "1st-edition"
+            ],
+            "size": "standard",
+            "variantId": "3skqdujv9jyo7ijcqeiufs8ut5ygkjq1y1bpa3mn9q4bbjp",
+            "cardmarketId": 660170,
+            "tcgplayerId": 147229,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 660170,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 660170,
+                "avg": 274.95,
+                "low": 49.99,
+                "trend": 373.93,
+                "avg1": 99.9,
+                "avg7": 466.41,
+                "avg30": 181.99,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": null
+          },
+          {
+            "type": "normal",
+            "subtype": "1999-2000-copyright",
+            "stamp": [],
+            "size": "standard",
+            "variantId": "qi4g3e7tzbkcyhfflvx7zmvunxwjcq3pvp",
+            "cardmarketId": null,
+            "tcgplayerId": null,
+            "hasPricing": false,
+            "cardmarket": null,
+            "tcgplayer": null
+          },
+          {
+            "type": "normal",
+            "subtype": null,
+            "stamp": [],
+            "size": "jumbo",
+            "variantId": "l7orfpmicmyc",
+            "cardmarketId": 362859,
+            "tcgplayerId": null,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 362859,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 362859,
+                "avg": 24.38,
+                "low": 8.8,
+                "trend": 13.78,
+                "avg1": 11,
+                "avg7": 22.11,
+                "avg30": 17.74,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": null
+          },
+          {
+            "type": "normal",
+            "subtype": "unlimited",
+            "stamp": [
+              "poketour-99"
+            ],
+            "size": "standard",
+            "variantId": "jnhspmmj4h1e7ohhxunqpao96lgmqwtl2ts1",
+            "cardmarketId": 275586,
+            "tcgplayerId": null,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 275586,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 275586,
+                "avg": 495,
+                "low": 749.95,
+                "trend": 398.2,
+                "avg1": 495,
+                "avg7": 398.76,
+                "avg30": 258.42,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": null
+          }
+        ],
+        "imageBase": "https://assets.tcgdex.net/en/base/base1/58"
+      },
+      "comparison": {
+        "sameIds": true,
+        "sameValues": true,
+        "esIds": {
+          "cardmarket": 273753,
+          "tcgplayer": 42402,
+          "detailed": [
+            {
+              "cardmarket": 273753,
+              "tcgplayer": 42402
+            },
+            {
+              "cardmarket": 660169,
+              "tcgplayer": 107055
+            },
+            {
+              "cardmarket": 660169,
+              "tcgplayer": 107055
+            },
+            {
+              "cardmarket": 660170,
+              "tcgplayer": 147229
+            },
+            {
+              "cardmarket": 660170,
+              "tcgplayer": 147229
+            },
+            {
+              "cardmarket": null,
+              "tcgplayer": null
+            },
+            {
+              "cardmarket": 362859,
+              "tcgplayer": null
+            },
+            {
+              "cardmarket": 275586,
+              "tcgplayer": null
+            }
+          ]
+        },
+        "enIds": {
+          "cardmarket": 273753,
+          "tcgplayer": 42402,
+          "detailed": [
+            {
+              "cardmarket": 273753,
+              "tcgplayer": 42402
+            },
+            {
+              "cardmarket": 660169,
+              "tcgplayer": 107055
+            },
+            {
+              "cardmarket": 660169,
+              "tcgplayer": 107055
+            },
+            {
+              "cardmarket": 660170,
+              "tcgplayer": 147229
+            },
+            {
+              "cardmarket": 660170,
+              "tcgplayer": 147229
+            },
+            {
+              "cardmarket": null,
+              "tcgplayer": null
+            },
+            {
+              "cardmarket": 362859,
+              "tcgplayer": null
+            },
+            {
+              "cardmarket": 275586,
+              "tcgplayer": null
+            }
+          ]
+        }
+      },
+      "variantAudit": {
+        "cardmarketIds": [
+          273753,
+          660169,
+          660170,
+          362859,
+          275586
+        ],
+        "tcgplayerIds": [
+          42402,
+          107055,
+          147229
+        ],
+        "sharedCardmarketId": true,
+        "sharedTcgplayerId": true,
+        "detailedCount": 8,
+        "detailedWithPricing": 7
+      },
+      "images": {
+        "base": "https://assets.tcgdex.net/en/base/base1/58",
+        "language": "en",
+        "low": {
+          "ok": true,
+          "url": "https://assets.tcgdex.net/en/base/base1/58/low.webp",
+          "status": 200,
+          "contentType": "image/webp",
+          "contentLength": "16940",
+          "elapsed": 205.6765000000005
+        },
+        "high": {
+          "ok": true,
+          "url": "https://assets.tcgdex.net/en/base/base1/58/high.webp",
+          "status": 200,
+          "contentType": "image/webp",
+          "contentLength": "80678",
+          "elapsed": 215.0485000000008
+        }
+      },
+      "latency": {
+        "es": 244,
+        "en": 316
+      }
+    },
+    {
+      "target": {
+        "id": "base2-4",
+        "era": "Vintage",
+        "note": "Holo de Jungla"
+      },
+      "ok": true,
+      "es": {
+        "id": "base2-4",
+        "name": "Jolteon",
+        "setId": "base2",
+        "setName": "Jungla",
+        "localId": "4",
+        "rarity": "Rara",
+        "category": "Pokémon",
+        "types": [
+          "Rayo"
+        ],
+        "hp": 70,
+        "dexId": [
+          135
+        ],
+        "variants": {
+          "firstEdition": true,
+          "holo": true,
+          "normal": false,
+          "reverse": false,
+          "wPromo": false
+        },
+        "variantsDetailed": [
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [],
+            "size": "estándar",
+            "variantId": "jr7oetx1mqug9",
+            "cardmarketId": 273801,
+            "tcgplayerId": 45130,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 273801,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 273801,
+                "avg": 47.27,
+                "low": 9,
+                "trend": 47.16,
+                "avg1": 40,
+                "avg7": 48.19,
+                "avg30": 42.19,
+                "trend-holo": 18.72,
+                "avg1-holo": 10.83,
+                "avg7-holo": 18.81,
+                "avg30-holo": 19.33
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:07.675Z",
+              "groups": {
+                "1st-edition-holofoil": {
+                  "productId": 45130,
+                  "metrics": {
+                    "productId": 45130,
+                    "lowPrice": 179.99,
+                    "midPrice": 276.77,
+                    "highPrice": 1903.71,
+                    "marketPrice": 278.06
+                  }
+                },
+                "unlimited-holofoil": {
+                  "productId": 45130,
+                  "metrics": {
+                    "productId": 45130,
+                    "lowPrice": 53,
+                    "midPrice": 99.99,
+                    "highPrice": 999,
+                    "marketPrice": 109.34,
+                    "directLowPrice": 99.99
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "holo",
+            "subtype": "Símbolo de expansión faltante",
+            "stamp": [],
+            "size": "estándar",
+            "variantId": "gx8bq2hegsxhnvfqms0phyvkpdvo2pfej4uii",
+            "cardmarketId": 273801,
+            "tcgplayerId": 45130,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 273801,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 273801,
+                "avg": 47.27,
+                "low": 9,
+                "trend": 47.16,
+                "avg1": 40,
+                "avg7": 48.19,
+                "avg30": 42.19,
+                "trend-holo": 18.72,
+                "avg1-holo": 10.83,
+                "avg7-holo": 18.81,
+                "avg30-holo": 19.33
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:07.675Z",
+              "groups": {
+                "1st-edition-holofoil": {
+                  "productId": 45130,
+                  "metrics": {
+                    "productId": 45130,
+                    "lowPrice": 179.99,
+                    "midPrice": 276.77,
+                    "highPrice": 1903.71,
+                    "marketPrice": 278.06
+                  }
+                },
+                "unlimited-holofoil": {
+                  "productId": 45130,
+                  "metrics": {
+                    "productId": 45130,
+                    "lowPrice": 53,
+                    "midPrice": 99.99,
+                    "highPrice": 999,
+                    "marketPrice": 109.34,
+                    "directLowPrice": 99.99
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [
+              "1ra Edición"
+            ],
+            "size": "estándar",
+            "variantId": "3a83wf50ts0izj268xwv3crwi",
+            "cardmarketId": 273801,
+            "tcgplayerId": 45130,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 273801,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 273801,
+                "avg": 47.27,
+                "low": 9,
+                "trend": 47.16,
+                "avg1": 40,
+                "avg7": 48.19,
+                "avg30": 42.19,
+                "trend-holo": 18.72,
+                "avg1-holo": 10.83,
+                "avg7-holo": 18.81,
+                "avg30-holo": 19.33
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:07.675Z",
+              "groups": {
+                "1st-edition-holofoil": {
+                  "productId": 45130,
+                  "metrics": {
+                    "productId": 45130,
+                    "lowPrice": 179.99,
+                    "midPrice": 276.77,
+                    "highPrice": 1903.71,
+                    "marketPrice": 278.06
+                  }
+                },
+                "unlimited-holofoil": {
+                  "productId": 45130,
+                  "metrics": {
+                    "productId": 45130,
+                    "lowPrice": 53,
+                    "midPrice": 99.99,
+                    "highPrice": 999,
+                    "marketPrice": 109.34,
+                    "directLowPrice": 99.99
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "hasPricing": true,
+        "pricing": {
+          "cardmarket": {
+            "idProduct": 273801,
+            "unit": "EUR",
+            "updated": "2026-12-03T15:42:06.683Z",
+            "metrics": {
+              "idProduct": 273801,
+              "avg": 47.27,
+              "low": 9,
+              "trend": 47.16,
+              "avg1": 40,
+              "avg7": 48.19,
+              "avg30": 42.19,
+              "trend-holo": 18.72,
+              "avg1-holo": 10.83,
+              "avg7-holo": 18.81,
+              "avg30-holo": 19.33
+            }
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-12-03T15:42:07.675Z",
+            "groups": {
+              "1st-edition-holofoil": {
+                "productId": 45130,
+                "metrics": {
+                  "productId": 45130,
+                  "lowPrice": 179.99,
+                  "midPrice": 276.77,
+                  "highPrice": 1903.71,
+                  "marketPrice": 278.06
+                }
+              },
+              "unlimited-holofoil": {
+                "productId": 45130,
+                "metrics": {
+                  "productId": 45130,
+                  "lowPrice": 53,
+                  "midPrice": 99.99,
+                  "highPrice": 999,
+                  "marketPrice": 109.34,
+                  "directLowPrice": 99.99
+                }
+              }
+            }
+          }
+        },
+        "imageBase": null,
+        "updated": "2026-11-13T10:57:55Z"
+      },
+      "en": {
+        "name": "Jolteon",
+        "hasPricing": true,
+        "pricing": {
+          "cardmarket": {
+            "idProduct": 273801,
+            "unit": "EUR",
+            "updated": "2026-12-03T15:42:06.672Z",
+            "metrics": {
+              "idProduct": 273801,
+              "avg": 47.27,
+              "low": 9,
+              "trend": 47.16,
+              "avg1": 40,
+              "avg7": 48.19,
+              "avg30": 42.19,
+              "trend-holo": 18.72,
+              "avg1-holo": 10.83,
+              "avg7-holo": 18.81,
+              "avg30-holo": 19.33
+            }
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-12-03T15:42:07.675Z",
+            "groups": {
+              "1st-edition-holofoil": {
+                "productId": 45130,
+                "metrics": {
+                  "productId": 45130,
+                  "lowPrice": 179.99,
+                  "midPrice": 276.77,
+                  "highPrice": 1903.71,
+                  "marketPrice": 278.06
+                }
+              },
+              "unlimited-holofoil": {
+                "productId": 45130,
+                "metrics": {
+                  "productId": 45130,
+                  "lowPrice": 53,
+                  "midPrice": 99.99,
+                  "highPrice": 999,
+                  "marketPrice": 109.34,
+                  "directLowPrice": 99.99
+                }
+              }
+            }
+          }
+        },
+        "variantsDetailed": [
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [],
+            "size": "standard",
+            "variantId": "jr7oetx1mqug9",
+            "cardmarketId": 273801,
+            "tcgplayerId": 45130,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 273801,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.672Z",
+              "metrics": {
+                "idProduct": 273801,
+                "avg": 47.27,
+                "low": 9,
+                "trend": 47.16,
+                "avg1": 40,
+                "avg7": 48.19,
+                "avg30": 42.19,
+                "trend-holo": 18.72,
+                "avg1-holo": 10.83,
+                "avg7-holo": 18.81,
+                "avg30-holo": 19.33
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:07.675Z",
+              "groups": {
+                "1st-edition-holofoil": {
+                  "productId": 45130,
+                  "metrics": {
+                    "productId": 45130,
+                    "lowPrice": 179.99,
+                    "midPrice": 276.77,
+                    "highPrice": 1903.71,
+                    "marketPrice": 278.06
+                  }
+                },
+                "unlimited-holofoil": {
+                  "productId": 45130,
+                  "metrics": {
+                    "productId": 45130,
+                    "lowPrice": 53,
+                    "midPrice": 99.99,
+                    "highPrice": 999,
+                    "marketPrice": 109.34,
+                    "directLowPrice": 99.99
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "holo",
+            "subtype": "missing-expansion-symbol",
+            "stamp": [],
+            "size": "standard",
+            "variantId": "gx8bq2hegsxhnvfqms0phyvkpdvo2pfej4uii",
+            "cardmarketId": 273801,
+            "tcgplayerId": 45130,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 273801,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.672Z",
+              "metrics": {
+                "idProduct": 273801,
+                "avg": 47.27,
+                "low": 9,
+                "trend": 47.16,
+                "avg1": 40,
+                "avg7": 48.19,
+                "avg30": 42.19,
+                "trend-holo": 18.72,
+                "avg1-holo": 10.83,
+                "avg7-holo": 18.81,
+                "avg30-holo": 19.33
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:07.675Z",
+              "groups": {
+                "1st-edition-holofoil": {
+                  "productId": 45130,
+                  "metrics": {
+                    "productId": 45130,
+                    "lowPrice": 179.99,
+                    "midPrice": 276.77,
+                    "highPrice": 1903.71,
+                    "marketPrice": 278.06
+                  }
+                },
+                "unlimited-holofoil": {
+                  "productId": 45130,
+                  "metrics": {
+                    "productId": 45130,
+                    "lowPrice": 53,
+                    "midPrice": 99.99,
+                    "highPrice": 999,
+                    "marketPrice": 109.34,
+                    "directLowPrice": 99.99
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [
+              "1st-edition"
+            ],
+            "size": "standard",
+            "variantId": "3a83wf50ts0izj268xwv3crwi",
+            "cardmarketId": 273801,
+            "tcgplayerId": 45130,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 273801,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.672Z",
+              "metrics": {
+                "idProduct": 273801,
+                "avg": 47.27,
+                "low": 9,
+                "trend": 47.16,
+                "avg1": 40,
+                "avg7": 48.19,
+                "avg30": 42.19,
+                "trend-holo": 18.72,
+                "avg1-holo": 10.83,
+                "avg7-holo": 18.81,
+                "avg30-holo": 19.33
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:07.675Z",
+              "groups": {
+                "1st-edition-holofoil": {
+                  "productId": 45130,
+                  "metrics": {
+                    "productId": 45130,
+                    "lowPrice": 179.99,
+                    "midPrice": 276.77,
+                    "highPrice": 1903.71,
+                    "marketPrice": 278.06
+                  }
+                },
+                "unlimited-holofoil": {
+                  "productId": 45130,
+                  "metrics": {
+                    "productId": 45130,
+                    "lowPrice": 53,
+                    "midPrice": 99.99,
+                    "highPrice": 999,
+                    "marketPrice": 109.34,
+                    "directLowPrice": 99.99
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "imageBase": "https://assets.tcgdex.net/en/base/base2/4"
+      },
+      "comparison": {
+        "sameIds": true,
+        "sameValues": true,
+        "esIds": {
+          "cardmarket": 273801,
+          "tcgplayer": null,
+          "detailed": [
+            {
+              "cardmarket": 273801,
+              "tcgplayer": 45130
+            },
+            {
+              "cardmarket": 273801,
+              "tcgplayer": 45130
+            },
+            {
+              "cardmarket": 273801,
+              "tcgplayer": 45130
+            }
+          ]
+        },
+        "enIds": {
+          "cardmarket": 273801,
+          "tcgplayer": null,
+          "detailed": [
+            {
+              "cardmarket": 273801,
+              "tcgplayer": 45130
+            },
+            {
+              "cardmarket": 273801,
+              "tcgplayer": 45130
+            },
+            {
+              "cardmarket": 273801,
+              "tcgplayer": 45130
+            }
+          ]
+        }
+      },
+      "variantAudit": {
+        "cardmarketIds": [
+          273801
+        ],
+        "tcgplayerIds": [
+          45130
+        ],
+        "sharedCardmarketId": true,
+        "sharedTcgplayerId": true,
+        "detailedCount": 3,
+        "detailedWithPricing": 3
+      },
+      "images": {
+        "base": "https://assets.tcgdex.net/en/base/base2/4",
+        "language": "en",
+        "low": {
+          "ok": true,
+          "url": "https://assets.tcgdex.net/en/base/base2/4/low.webp",
+          "status": 200,
+          "contentType": "image/webp",
+          "contentLength": "20776",
+          "elapsed": 205.84140000000025
+        },
+        "high": {
+          "ok": true,
+          "url": "https://assets.tcgdex.net/en/base/base2/4/high.webp",
+          "status": 200,
+          "contentType": "image/webp",
+          "contentLength": "80486",
+          "elapsed": 221.67129999999997
+        }
+      },
+      "latency": {
+        "es": 215,
+        "en": 217
+      }
+    },
+    {
+      "target": {
+        "id": "base3-4",
+        "era": "Vintage",
+        "note": "Holo de Fósil"
+      },
+      "ok": true,
+      "es": {
+        "id": "base3-4",
+        "name": "Dragonite",
+        "setId": "base3",
+        "setName": "Fósil",
+        "localId": "4",
+        "rarity": "Rara",
+        "category": "Pokémon",
+        "types": [
+          "Incolora"
+        ],
+        "hp": 100,
+        "dexId": [
+          149
+        ],
+        "variants": {
+          "firstEdition": true,
+          "holo": true,
+          "normal": false,
+          "reverse": false,
+          "wPromo": false
+        },
+        "variantsDetailed": [
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [],
+            "size": "estándar",
+            "variantId": "jr7oetx1mqug9",
+            "cardmarketId": 273865,
+            "tcgplayerId": 106520,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 273865,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.677Z",
+              "metrics": {
+                "idProduct": 273865,
+                "avg": 124.04,
+                "low": 20,
+                "trend": 89.46,
+                "avg1": 50,
+                "avg7": 88.57,
+                "avg30": 127.08,
+                "trend-holo": 40.43,
+                "avg1-holo": 81.66,
+                "avg7-holo": 48.96,
+                "avg30-holo": 48.56
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:07.770Z",
+              "groups": {
+                "1st-edition-holofoil": {
+                  "productId": 106520,
+                  "metrics": {
+                    "productId": 106520,
+                    "lowPrice": 398,
+                    "midPrice": 899.99,
+                    "highPrice": 2502.27,
+                    "marketPrice": 764.67
+                  }
+                },
+                "unlimited-holofoil": {
+                  "productId": 106520,
+                  "metrics": {
+                    "productId": 106520,
+                    "lowPrice": 107.23,
+                    "midPrice": 181.46,
+                    "highPrice": 1804.17,
+                    "marketPrice": 193.4
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [
+              "1ra Edición"
+            ],
+            "size": "estándar",
+            "variantId": "3a83wf50ts0izj268xwv3crwi",
+            "cardmarketId": 273865,
+            "tcgplayerId": 106520,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 273865,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.677Z",
+              "metrics": {
+                "idProduct": 273865,
+                "avg": 124.04,
+                "low": 20,
+                "trend": 89.46,
+                "avg1": 50,
+                "avg7": 88.57,
+                "avg30": 127.08,
+                "trend-holo": 40.43,
+                "avg1-holo": 81.66,
+                "avg7-holo": 48.96,
+                "avg30-holo": 48.56
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:07.770Z",
+              "groups": {
+                "1st-edition-holofoil": {
+                  "productId": 106520,
+                  "metrics": {
+                    "productId": 106520,
+                    "lowPrice": 398,
+                    "midPrice": 899.99,
+                    "highPrice": 2502.27,
+                    "marketPrice": 764.67
+                  }
+                },
+                "unlimited-holofoil": {
+                  "productId": 106520,
+                  "metrics": {
+                    "productId": 106520,
+                    "lowPrice": 107.23,
+                    "midPrice": 181.46,
+                    "highPrice": 1804.17,
+                    "marketPrice": 193.4
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "hasPricing": true,
+        "pricing": {
+          "cardmarket": {
+            "idProduct": 273865,
+            "unit": "EUR",
+            "updated": "2026-12-03T15:42:06.677Z",
+            "metrics": {
+              "idProduct": 273865,
+              "avg": 124.04,
+              "low": 20,
+              "trend": 89.46,
+              "avg1": 50,
+              "avg7": 88.57,
+              "avg30": 127.08,
+              "trend-holo": 40.43,
+              "avg1-holo": 81.66,
+              "avg7-holo": 48.96,
+              "avg30-holo": 48.56
+            }
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-12-03T15:42:07.770Z",
+            "groups": {
+              "1st-edition-holofoil": {
+                "productId": 106520,
+                "metrics": {
+                  "productId": 106520,
+                  "lowPrice": 398,
+                  "midPrice": 899.99,
+                  "highPrice": 2502.27,
+                  "marketPrice": 764.67
+                }
+              },
+              "unlimited-holofoil": {
+                "productId": 106520,
+                "metrics": {
+                  "productId": 106520,
+                  "lowPrice": 107.23,
+                  "midPrice": 181.46,
+                  "highPrice": 1804.17,
+                  "marketPrice": 193.4
+                }
+              }
+            }
+          }
+        },
+        "imageBase": null,
+        "updated": "2026-11-13T10:59:35Z"
+      },
+      "en": {
+        "name": "Dragonite",
+        "hasPricing": true,
+        "pricing": {
+          "cardmarket": {
+            "idProduct": 273865,
+            "unit": "EUR",
+            "updated": "2026-12-03T15:42:06.683Z",
+            "metrics": {
+              "idProduct": 273865,
+              "avg": 124.04,
+              "low": 20,
+              "trend": 89.46,
+              "avg1": 50,
+              "avg7": 88.57,
+              "avg30": 127.08,
+              "trend-holo": 40.43,
+              "avg1-holo": 81.66,
+              "avg7-holo": 48.96,
+              "avg30-holo": 48.56
+            }
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-12-03T15:42:07.770Z",
+            "groups": {
+              "1st-edition-holofoil": {
+                "productId": 106520,
+                "metrics": {
+                  "productId": 106520,
+                  "lowPrice": 398,
+                  "midPrice": 899.99,
+                  "highPrice": 2502.27,
+                  "marketPrice": 764.67
+                }
+              },
+              "unlimited-holofoil": {
+                "productId": 106520,
+                "metrics": {
+                  "productId": 106520,
+                  "lowPrice": 107.23,
+                  "midPrice": 181.46,
+                  "highPrice": 1804.17,
+                  "marketPrice": 193.4
+                }
+              }
+            }
+          }
+        },
+        "variantsDetailed": [
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [],
+            "size": "standard",
+            "variantId": "jr7oetx1mqug9",
+            "cardmarketId": 273865,
+            "tcgplayerId": 106520,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 273865,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 273865,
+                "avg": 124.04,
+                "low": 20,
+                "trend": 89.46,
+                "avg1": 50,
+                "avg7": 88.57,
+                "avg30": 127.08,
+                "trend-holo": 40.43,
+                "avg1-holo": 81.66,
+                "avg7-holo": 48.96,
+                "avg30-holo": 48.56
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:07.770Z",
+              "groups": {
+                "1st-edition-holofoil": {
+                  "productId": 106520,
+                  "metrics": {
+                    "productId": 106520,
+                    "lowPrice": 398,
+                    "midPrice": 899.99,
+                    "highPrice": 2502.27,
+                    "marketPrice": 764.67
+                  }
+                },
+                "unlimited-holofoil": {
+                  "productId": 106520,
+                  "metrics": {
+                    "productId": 106520,
+                    "lowPrice": 107.23,
+                    "midPrice": 181.46,
+                    "highPrice": 1804.17,
+                    "marketPrice": 193.4
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [
+              "1st-edition"
+            ],
+            "size": "standard",
+            "variantId": "3a83wf50ts0izj268xwv3crwi",
+            "cardmarketId": 273865,
+            "tcgplayerId": 106520,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 273865,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 273865,
+                "avg": 124.04,
+                "low": 20,
+                "trend": 89.46,
+                "avg1": 50,
+                "avg7": 88.57,
+                "avg30": 127.08,
+                "trend-holo": 40.43,
+                "avg1-holo": 81.66,
+                "avg7-holo": 48.96,
+                "avg30-holo": 48.56
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:07.770Z",
+              "groups": {
+                "1st-edition-holofoil": {
+                  "productId": 106520,
+                  "metrics": {
+                    "productId": 106520,
+                    "lowPrice": 398,
+                    "midPrice": 899.99,
+                    "highPrice": 2502.27,
+                    "marketPrice": 764.67
+                  }
+                },
+                "unlimited-holofoil": {
+                  "productId": 106520,
+                  "metrics": {
+                    "productId": 106520,
+                    "lowPrice": 107.23,
+                    "midPrice": 181.46,
+                    "highPrice": 1804.17,
+                    "marketPrice": 193.4
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "imageBase": "https://assets.tcgdex.net/en/base/base3/4"
+      },
+      "comparison": {
+        "sameIds": true,
+        "sameValues": true,
+        "esIds": {
+          "cardmarket": 273865,
+          "tcgplayer": null,
+          "detailed": [
+            {
+              "cardmarket": 273865,
+              "tcgplayer": 106520
+            },
+            {
+              "cardmarket": 273865,
+              "tcgplayer": 106520
+            }
+          ]
+        },
+        "enIds": {
+          "cardmarket": 273865,
+          "tcgplayer": null,
+          "detailed": [
+            {
+              "cardmarket": 273865,
+              "tcgplayer": 106520
+            },
+            {
+              "cardmarket": 273865,
+              "tcgplayer": 106520
+            }
+          ]
+        }
+      },
+      "variantAudit": {
+        "cardmarketIds": [
+          273865
+        ],
+        "tcgplayerIds": [
+          106520
+        ],
+        "sharedCardmarketId": true,
+        "sharedTcgplayerId": true,
+        "detailedCount": 2,
+        "detailedWithPricing": 2
+      },
+      "images": {
+        "base": "https://assets.tcgdex.net/en/base/base3/4",
+        "language": "en",
+        "low": {
+          "ok": true,
+          "url": "https://assets.tcgdex.net/en/base/base3/4/low.webp",
+          "status": 200,
+          "contentType": "image/webp",
+          "contentLength": "17972",
+          "elapsed": 207.8677000000007
+        },
+        "high": {
+          "ok": true,
+          "url": "https://assets.tcgdex.net/en/base/base3/4/high.webp",
+          "status": 200,
+          "contentType": "image/webp",
+          "contentLength": "73698",
+          "elapsed": 206.71069999999963
+        }
+      },
+      "latency": {
+        "es": 216,
+        "en": 250
+      }
+    },
+    {
+      "target": {
+        "id": "swsh3-136",
+        "era": "Espada y Escudo",
+        "note": "Carta con normal y reverse"
+      },
+      "ok": true,
+      "es": {
+        "id": "swsh3-136",
+        "name": "Furret",
+        "setId": "swsh3",
+        "setName": "Oscuridad Incandescente",
+        "localId": "136",
+        "rarity": "Uncommon",
+        "category": "Pokémon",
+        "types": [
+          "Incolora"
+        ],
+        "hp": 110,
+        "dexId": [
+          162
+        ],
+        "variants": {
+          "firstEdition": false,
+          "holo": false,
+          "normal": true,
+          "reverse": true,
+          "wPromo": false
+        },
+        "variantsDetailed": [
+          {
+            "type": "básico",
+            "subtype": null,
+            "stamp": [],
+            "size": "estándar",
+            "variantId": "endfynwn4n10gzq",
+            "cardmarketId": 483559,
+            "tcgplayerId": 219333,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 483559,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 483559,
+                "avg": 0.08,
+                "low": 0.02,
+                "trend": 0.13,
+                "avg1": 0.1,
+                "avg7": 0.12,
+                "avg30": 0.08,
+                "avg-holo": 0.31,
+                "low-holo": 0.08,
+                "trend-holo": 0.34,
+                "avg1-holo": 0.45,
+                "avg7-holo": 0.29,
+                "avg30-holo": 0.28
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:19.319Z",
+              "groups": {
+                "normal": {
+                  "productId": 219333,
+                  "metrics": {
+                    "productId": 219333,
+                    "lowPrice": 0.02,
+                    "midPrice": 0.25,
+                    "highPrice": 25.26,
+                    "marketPrice": 0.24
+                  }
+                },
+                "reverse-holofoil": {
+                  "productId": 219333,
+                  "metrics": {
+                    "productId": 219333,
+                    "lowPrice": 0.17,
+                    "midPrice": 0.4,
+                    "highPrice": 100.4,
+                    "marketPrice": 0.39
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "reversa",
+            "subtype": null,
+            "stamp": [],
+            "size": "estándar",
+            "variantId": "cm4kqul3x1bwlz1f",
+            "cardmarketId": 483559,
+            "tcgplayerId": 219333,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 483559,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 483559,
+                "avg": 0.08,
+                "low": 0.02,
+                "trend": 0.13,
+                "avg1": 0.1,
+                "avg7": 0.12,
+                "avg30": 0.08,
+                "avg-holo": 0.31,
+                "low-holo": 0.08,
+                "trend-holo": 0.34,
+                "avg1-holo": 0.45,
+                "avg7-holo": 0.29,
+                "avg30-holo": 0.28
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:19.319Z",
+              "groups": {
+                "normal": {
+                  "productId": 219333,
+                  "metrics": {
+                    "productId": 219333,
+                    "lowPrice": 0.02,
+                    "midPrice": 0.25,
+                    "highPrice": 25.26,
+                    "marketPrice": 0.24
+                  }
+                },
+                "reverse-holofoil": {
+                  "productId": 219333,
+                  "metrics": {
+                    "productId": 219333,
+                    "lowPrice": 0.17,
+                    "midPrice": 0.4,
+                    "highPrice": 100.4,
+                    "marketPrice": 0.39
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "hasPricing": true,
+        "pricing": {
+          "cardmarket": {
+            "idProduct": 483559,
+            "unit": "EUR",
+            "updated": "2026-12-03T15:42:06.683Z",
+            "metrics": {
+              "idProduct": 483559,
+              "avg": 0.08,
+              "low": 0.02,
+              "trend": 0.13,
+              "avg1": 0.1,
+              "avg7": 0.12,
+              "avg30": 0.08,
+              "avg-holo": 0.31,
+              "low-holo": 0.08,
+              "trend-holo": 0.34,
+              "avg1-holo": 0.45,
+              "avg7-holo": 0.29,
+              "avg30-holo": 0.28
+            }
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-12-03T15:42:19.319Z",
+            "groups": {
+              "normal": {
+                "productId": 219333,
+                "metrics": {
+                  "productId": 219333,
+                  "lowPrice": 0.02,
+                  "midPrice": 0.25,
+                  "highPrice": 25.26,
+                  "marketPrice": 0.24
+                }
+              },
+              "reverse-holofoil": {
+                "productId": 219333,
+                "metrics": {
+                  "productId": 219333,
+                  "lowPrice": 0.17,
+                  "midPrice": 0.4,
+                  "highPrice": 100.4,
+                  "marketPrice": 0.39
+                }
+              }
+            }
+          }
+        },
+        "imageBase": "https://assets.tcgdex.net/es/swsh/swsh3/136",
+        "updated": "2026-10-19T09:46:55+01:00"
+      },
+      "en": {
+        "name": "Furret",
+        "hasPricing": true,
+        "pricing": {
+          "cardmarket": {
+            "idProduct": 483559,
+            "unit": "EUR",
+            "updated": "2026-12-03T15:42:06.683Z",
+            "metrics": {
+              "idProduct": 483559,
+              "avg": 0.08,
+              "low": 0.02,
+              "trend": 0.13,
+              "avg1": 0.1,
+              "avg7": 0.12,
+              "avg30": 0.08,
+              "avg-holo": 0.31,
+              "low-holo": 0.08,
+              "trend-holo": 0.34,
+              "avg1-holo": 0.45,
+              "avg7-holo": 0.29,
+              "avg30-holo": 0.28
+            }
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-12-03T15:42:19.319Z",
+            "groups": {
+              "normal": {
+                "productId": 219333,
+                "metrics": {
+                  "productId": 219333,
+                  "lowPrice": 0.02,
+                  "midPrice": 0.25,
+                  "highPrice": 25.26,
+                  "marketPrice": 0.24
+                }
+              },
+              "reverse-holofoil": {
+                "productId": 219333,
+                "metrics": {
+                  "productId": 219333,
+                  "lowPrice": 0.17,
+                  "midPrice": 0.4,
+                  "highPrice": 100.4,
+                  "marketPrice": 0.39
+                }
+              }
+            }
+          }
+        },
+        "variantsDetailed": [
+          {
+            "type": "normal",
+            "subtype": null,
+            "stamp": [],
+            "size": "standard",
+            "variantId": "endfynwn4n10gzq",
+            "cardmarketId": 483559,
+            "tcgplayerId": 219333,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 483559,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 483559,
+                "avg": 0.08,
+                "low": 0.02,
+                "trend": 0.13,
+                "avg1": 0.1,
+                "avg7": 0.12,
+                "avg30": 0.08,
+                "avg-holo": 0.31,
+                "low-holo": 0.08,
+                "trend-holo": 0.34,
+                "avg1-holo": 0.45,
+                "avg7-holo": 0.29,
+                "avg30-holo": 0.28
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:19.319Z",
+              "groups": {
+                "normal": {
+                  "productId": 219333,
+                  "metrics": {
+                    "productId": 219333,
+                    "lowPrice": 0.02,
+                    "midPrice": 0.25,
+                    "highPrice": 25.26,
+                    "marketPrice": 0.24
+                  }
+                },
+                "reverse-holofoil": {
+                  "productId": 219333,
+                  "metrics": {
+                    "productId": 219333,
+                    "lowPrice": 0.17,
+                    "midPrice": 0.4,
+                    "highPrice": 100.4,
+                    "marketPrice": 0.39
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "reverse",
+            "subtype": null,
+            "stamp": [],
+            "size": "standard",
+            "variantId": "cm4kqul3x1bwlz1f",
+            "cardmarketId": 483559,
+            "tcgplayerId": 219333,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 483559,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 483559,
+                "avg": 0.08,
+                "low": 0.02,
+                "trend": 0.13,
+                "avg1": 0.1,
+                "avg7": 0.12,
+                "avg30": 0.08,
+                "avg-holo": 0.31,
+                "low-holo": 0.08,
+                "trend-holo": 0.34,
+                "avg1-holo": 0.45,
+                "avg7-holo": 0.29,
+                "avg30-holo": 0.28
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:19.319Z",
+              "groups": {
+                "normal": {
+                  "productId": 219333,
+                  "metrics": {
+                    "productId": 219333,
+                    "lowPrice": 0.02,
+                    "midPrice": 0.25,
+                    "highPrice": 25.26,
+                    "marketPrice": 0.24
+                  }
+                },
+                "reverse-holofoil": {
+                  "productId": 219333,
+                  "metrics": {
+                    "productId": 219333,
+                    "lowPrice": 0.17,
+                    "midPrice": 0.4,
+                    "highPrice": 100.4,
+                    "marketPrice": 0.39
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "imageBase": "https://assets.tcgdex.net/en/swsh/swsh3/136"
+      },
+      "comparison": {
+        "sameIds": true,
+        "sameValues": true,
+        "esIds": {
+          "cardmarket": 483559,
+          "tcgplayer": 219333,
+          "detailed": [
+            {
+              "cardmarket": 483559,
+              "tcgplayer": 219333
+            },
+            {
+              "cardmarket": 483559,
+              "tcgplayer": 219333
+            }
+          ]
+        },
+        "enIds": {
+          "cardmarket": 483559,
+          "tcgplayer": 219333,
+          "detailed": [
+            {
+              "cardmarket": 483559,
+              "tcgplayer": 219333
+            },
+            {
+              "cardmarket": 483559,
+              "tcgplayer": 219333
+            }
+          ]
+        }
+      },
+      "variantAudit": {
+        "cardmarketIds": [
+          483559
+        ],
+        "tcgplayerIds": [
+          219333
+        ],
+        "sharedCardmarketId": true,
+        "sharedTcgplayerId": true,
+        "detailedCount": 2,
+        "detailedWithPricing": 2
+      },
+      "images": {
+        "base": "https://assets.tcgdex.net/es/swsh/swsh3/136",
+        "language": "es",
+        "low": {
+          "ok": true,
+          "url": "https://assets.tcgdex.net/es/swsh/swsh3/136/low.webp",
+          "status": 200,
+          "contentType": "image/webp",
+          "contentLength": "16304",
+          "elapsed": 217.67219999999907
+        },
+        "high": {
+          "ok": true,
+          "url": "https://assets.tcgdex.net/es/swsh/swsh3/136/high.webp",
+          "status": 200,
+          "contentType": "image/webp",
+          "contentLength": "71730",
+          "elapsed": 207.77599999999984
+        }
+      },
+      "latency": {
+        "es": 375,
+        "en": 216
+      }
+    },
+    {
+      "target": {
+        "id": "swsh12-138",
+        "era": "Espada y Escudo",
+        "note": "Lugia V"
+      },
+      "ok": true,
+      "es": {
+        "id": "swsh12-138",
+        "name": "Lugia V",
+        "setId": "swsh12",
+        "setName": "Tempestad Plateada",
+        "localId": "138",
+        "rarity": "Holo Rara V",
+        "category": "Pokémon",
+        "types": [
+          "Incolora"
+        ],
+        "hp": 220,
+        "dexId": [
+          249
+        ],
+        "variants": {
+          "firstEdition": false,
+          "holo": true,
+          "normal": false,
+          "reverse": false,
+          "wPromo": false
+        },
+        "variantsDetailed": [
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [],
+            "size": "estándar",
+            "variantId": "jr7oetx1mqug9",
+            "cardmarketId": 682185,
+            "tcgplayerId": 450289,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 682185,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 682185,
+                "avg": 19.81,
+                "low": 7,
+                "trend": 15.97,
+                "avg1": 16.51,
+                "avg7": 16.47,
+                "avg30": 17.06,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:20.428Z",
+              "groups": {
+                "holofoil": {
+                  "productId": 450289,
+                  "metrics": {
+                    "productId": 450289,
+                    "lowPrice": 8.74,
+                    "midPrice": 15,
+                    "highPrice": 101.78,
+                    "marketPrice": 14.24,
+                    "directLowPrice": 17.24
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "hasPricing": true,
+        "pricing": {
+          "cardmarket": {
+            "idProduct": 682185,
+            "unit": "EUR",
+            "updated": "2026-12-03T15:42:06.683Z",
+            "metrics": {
+              "idProduct": 682185,
+              "avg": 19.81,
+              "low": 7,
+              "trend": 15.97,
+              "avg1": 16.51,
+              "avg7": 16.47,
+              "avg30": 17.06,
+              "trend-holo": 0
+            }
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-12-03T15:42:20.428Z",
+            "groups": {
+              "holofoil": {
+                "productId": 450289,
+                "metrics": {
+                  "productId": 450289,
+                  "lowPrice": 8.74,
+                  "midPrice": 15,
+                  "highPrice": 101.78,
+                  "marketPrice": 14.24,
+                  "directLowPrice": 17.24
+                }
+              }
+            }
+          }
+        },
+        "imageBase": "https://assets.tcgdex.net/es/swsh/swsh12/138",
+        "updated": "2026-07-01T21:21:49+01:00"
+      },
+      "en": {
+        "name": "Lugia V",
+        "hasPricing": true,
+        "pricing": {
+          "cardmarket": {
+            "idProduct": 682185,
+            "unit": "EUR",
+            "updated": "2026-12-03T15:42:06.683Z",
+            "metrics": {
+              "idProduct": 682185,
+              "avg": 19.81,
+              "low": 7,
+              "trend": 15.97,
+              "avg1": 16.51,
+              "avg7": 16.47,
+              "avg30": 17.06,
+              "trend-holo": 0
+            }
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-12-03T15:42:20.428Z",
+            "groups": {
+              "holofoil": {
+                "productId": 450289,
+                "metrics": {
+                  "productId": 450289,
+                  "lowPrice": 8.74,
+                  "midPrice": 15,
+                  "highPrice": 101.78,
+                  "marketPrice": 14.24,
+                  "directLowPrice": 17.24
+                }
+              }
+            }
+          }
+        },
+        "variantsDetailed": [
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [],
+            "size": "standard",
+            "variantId": "jr7oetx1mqug9",
+            "cardmarketId": 682185,
+            "tcgplayerId": 450289,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 682185,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 682185,
+                "avg": 19.81,
+                "low": 7,
+                "trend": 15.97,
+                "avg1": 16.51,
+                "avg7": 16.47,
+                "avg30": 17.06,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:20.428Z",
+              "groups": {
+                "holofoil": {
+                  "productId": 450289,
+                  "metrics": {
+                    "productId": 450289,
+                    "lowPrice": 8.74,
+                    "midPrice": 15,
+                    "highPrice": 101.78,
+                    "marketPrice": 14.24,
+                    "directLowPrice": 17.24
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "imageBase": "https://assets.tcgdex.net/en/swsh/swsh12/138"
+      },
+      "comparison": {
+        "sameIds": true,
+        "sameValues": true,
+        "esIds": {
+          "cardmarket": 682185,
+          "tcgplayer": null,
+          "detailed": [
+            {
+              "cardmarket": 682185,
+              "tcgplayer": 450289
+            }
+          ]
+        },
+        "enIds": {
+          "cardmarket": 682185,
+          "tcgplayer": null,
+          "detailed": [
+            {
+              "cardmarket": 682185,
+              "tcgplayer": 450289
+            }
+          ]
+        }
+      },
+      "variantAudit": {
+        "cardmarketIds": [
+          682185
+        ],
+        "tcgplayerIds": [
+          450289
+        ],
+        "sharedCardmarketId": false,
+        "sharedTcgplayerId": false,
+        "detailedCount": 1,
+        "detailedWithPricing": 1
+      },
+      "images": {
+        "base": "https://assets.tcgdex.net/es/swsh/swsh12/138",
+        "language": "es",
+        "low": {
+          "ok": true,
+          "url": "https://assets.tcgdex.net/es/swsh/swsh12/138/low.webp",
+          "status": 200,
+          "contentType": "image/webp",
+          "contentLength": "22574",
+          "elapsed": 205.21500000000015
+        },
+        "high": {
+          "ok": true,
+          "url": "https://assets.tcgdex.net/es/swsh/swsh12/138/high.webp",
+          "status": 200,
+          "contentType": "image/webp",
+          "contentLength": "104230",
+          "elapsed": 206.6337999999996
+        }
+      },
+      "latency": {
+        "es": 290,
+        "en": 224
+      }
+    },
+    {
+      "target": {
+        "id": "sv03-125",
+        "era": "Escarlata y Púrpura",
+        "note": "Charizard ex double rare"
+      },
+      "ok": true,
+      "es": {
+        "id": "sv03-125",
+        "name": "Charizard ex",
+        "setId": "sv03",
+        "setName": "Llamas Obsidianas",
+        "localId": "125",
+        "rarity": "Rara Doble",
+        "category": "Pokémon",
+        "types": [
+          "Oscura"
+        ],
+        "hp": 330,
+        "dexId": [
+          6
+        ],
+        "variants": {
+          "firstEdition": false,
+          "holo": true,
+          "normal": false,
+          "reverse": false,
+          "wPromo": false
+        },
+        "variantsDetailed": [
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [],
+            "size": "estándar",
+            "variantId": "jr7oetx1mqug9",
+            "cardmarketId": 725205,
+            "tcgplayerId": 509879,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 725205,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 725205,
+                "avg": 3.89,
+                "low": 1.99,
+                "trend": 3.88,
+                "avg1": 3.53,
+                "avg7": 3.7,
+                "avg30": 3.81,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:20.899Z",
+              "groups": {
+                "holofoil": {
+                  "productId": 509879,
+                  "metrics": {
+                    "productId": 509879,
+                    "lowPrice": 3.48,
+                    "midPrice": 5.6,
+                    "highPrice": 109.44,
+                    "marketPrice": 4.57,
+                    "directLowPrice": 4.79
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [],
+            "size": "jumbo",
+            "variantId": "slwlv6rn87",
+            "cardmarketId": 749033,
+            "tcgplayerId": 581987,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 749033,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 749033,
+                "avg": 5.01,
+                "low": 2,
+                "trend": 5.56,
+                "avg1": 4.5,
+                "avg7": 5.04,
+                "avg30": 5.79,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": null
+          },
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [
+              "player-rewards-program"
+            ],
+            "size": "estándar",
+            "variantId": "mtltux8quqoc7vwp24c9zzhgmzduu8xcik8",
+            "cardmarketId": 756342,
+            "tcgplayerId": null,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 756342,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 756342,
+                "avg": 16.55,
+                "low": 8,
+                "trend": 19.61,
+                "avg1": 5,
+                "avg7": 18.68,
+                "avg30": 16.17,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": null
+          },
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [
+              "player-rewards-program"
+            ],
+            "size": "estándar",
+            "variantId": "mtltux8quqoc7vwp24c9zzhgmzduu8xcik8",
+            "cardmarketId": 782239,
+            "tcgplayerId": null,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 782239,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 782239,
+                "avg": 10.24,
+                "low": 7,
+                "trend": 10.74,
+                "avg1": 8,
+                "avg7": 9.54,
+                "avg30": 11.35,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": null
+          },
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [
+              "player-rewards-program"
+            ],
+            "size": "estándar",
+            "variantId": "mtltux8quqoc7vwp24c9zzhgmzduu8xcik8",
+            "cardmarketId": 811099,
+            "tcgplayerId": null,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 811099,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 811099,
+                "avg": 14.3,
+                "low": 5.9,
+                "trend": 11.07,
+                "avg1": 18.81,
+                "avg7": 14.31,
+                "avg30": 9.77,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": null
+          }
+        ],
+        "hasPricing": true,
+        "pricing": {
+          "cardmarket": {
+            "idProduct": 725205,
+            "unit": "EUR",
+            "updated": "2026-12-03T15:42:06.683Z",
+            "metrics": {
+              "idProduct": 725205,
+              "avg": 3.89,
+              "low": 1.99,
+              "trend": 3.88,
+              "avg1": 3.53,
+              "avg7": 3.7,
+              "avg30": 3.81,
+              "trend-holo": 0
+            }
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-12-03T15:42:20.899Z",
+            "groups": {
+              "holofoil": {
+                "productId": 509879,
+                "metrics": {
+                  "productId": 509879,
+                  "lowPrice": 3.48,
+                  "midPrice": 5.6,
+                  "highPrice": 109.44,
+                  "marketPrice": 4.57,
+                  "directLowPrice": 4.79
+                }
+              }
+            }
+          }
+        },
+        "imageBase": "https://assets.tcgdex.net/es/sv/sv03/125",
+        "updated": "2026-08-18T18:15:57+01:00"
+      },
+      "en": {
+        "name": "Charizard ex",
+        "hasPricing": true,
+        "pricing": {
+          "cardmarket": {
+            "idProduct": 725205,
+            "unit": "EUR",
+            "updated": "2026-12-03T15:42:06.667Z",
+            "metrics": {
+              "idProduct": 725205,
+              "avg": 3.89,
+              "low": 1.99,
+              "trend": 3.88,
+              "avg1": 3.53,
+              "avg7": 3.7,
+              "avg30": 3.81,
+              "trend-holo": 0
+            }
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-12-03T15:42:20.899Z",
+            "groups": {
+              "holofoil": {
+                "productId": 509879,
+                "metrics": {
+                  "productId": 509879,
+                  "lowPrice": 3.48,
+                  "midPrice": 5.6,
+                  "highPrice": 109.44,
+                  "marketPrice": 4.57,
+                  "directLowPrice": 4.79
+                }
+              }
+            }
+          }
+        },
+        "variantsDetailed": [
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [],
+            "size": "standard",
+            "variantId": "jr7oetx1mqug9",
+            "cardmarketId": 725205,
+            "tcgplayerId": 509879,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 725205,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.667Z",
+              "metrics": {
+                "idProduct": 725205,
+                "avg": 3.89,
+                "low": 1.99,
+                "trend": 3.88,
+                "avg1": 3.53,
+                "avg7": 3.7,
+                "avg30": 3.81,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:20.899Z",
+              "groups": {
+                "holofoil": {
+                  "productId": 509879,
+                  "metrics": {
+                    "productId": 509879,
+                    "lowPrice": 3.48,
+                    "midPrice": 5.6,
+                    "highPrice": 109.44,
+                    "marketPrice": 4.57,
+                    "directLowPrice": 4.79
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [],
+            "size": "jumbo",
+            "variantId": "slwlv6rn87",
+            "cardmarketId": 749033,
+            "tcgplayerId": 581987,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 749033,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.667Z",
+              "metrics": {
+                "idProduct": 749033,
+                "avg": 5.01,
+                "low": 2,
+                "trend": 5.56,
+                "avg1": 4.5,
+                "avg7": 5.04,
+                "avg30": 5.79,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": null
+          },
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [
+              "player-rewards-program"
+            ],
+            "size": "standard",
+            "variantId": "mtltux8quqoc7vwp24c9zzhgmzduu8xcik8",
+            "cardmarketId": 756342,
+            "tcgplayerId": null,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 756342,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.667Z",
+              "metrics": {
+                "idProduct": 756342,
+                "avg": 16.55,
+                "low": 8,
+                "trend": 19.61,
+                "avg1": 5,
+                "avg7": 18.68,
+                "avg30": 16.17,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": null
+          },
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [
+              "player-rewards-program"
+            ],
+            "size": "standard",
+            "variantId": "mtltux8quqoc7vwp24c9zzhgmzduu8xcik8",
+            "cardmarketId": 782239,
+            "tcgplayerId": null,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 782239,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.667Z",
+              "metrics": {
+                "idProduct": 782239,
+                "avg": 10.24,
+                "low": 7,
+                "trend": 10.74,
+                "avg1": 8,
+                "avg7": 9.54,
+                "avg30": 11.35,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": null
+          },
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [
+              "player-rewards-program"
+            ],
+            "size": "standard",
+            "variantId": "mtltux8quqoc7vwp24c9zzhgmzduu8xcik8",
+            "cardmarketId": 811099,
+            "tcgplayerId": null,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 811099,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.667Z",
+              "metrics": {
+                "idProduct": 811099,
+                "avg": 14.3,
+                "low": 5.9,
+                "trend": 11.07,
+                "avg1": 18.81,
+                "avg7": 14.31,
+                "avg30": 9.77,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": null
+          }
+        ],
+        "imageBase": "https://assets.tcgdex.net/en/sv/sv03/125"
+      },
+      "comparison": {
+        "sameIds": true,
+        "sameValues": true,
+        "esIds": {
+          "cardmarket": 725205,
+          "tcgplayer": null,
+          "detailed": [
+            {
+              "cardmarket": 725205,
+              "tcgplayer": 509879
+            },
+            {
+              "cardmarket": 749033,
+              "tcgplayer": 581987
+            },
+            {
+              "cardmarket": 756342,
+              "tcgplayer": null
+            },
+            {
+              "cardmarket": 782239,
+              "tcgplayer": null
+            },
+            {
+              "cardmarket": 811099,
+              "tcgplayer": null
+            }
+          ]
+        },
+        "enIds": {
+          "cardmarket": 725205,
+          "tcgplayer": null,
+          "detailed": [
+            {
+              "cardmarket": 725205,
+              "tcgplayer": 509879
+            },
+            {
+              "cardmarket": 749033,
+              "tcgplayer": 581987
+            },
+            {
+              "cardmarket": 756342,
+              "tcgplayer": null
+            },
+            {
+              "cardmarket": 782239,
+              "tcgplayer": null
+            },
+            {
+              "cardmarket": 811099,
+              "tcgplayer": null
+            }
+          ]
+        }
+      },
+      "variantAudit": {
+        "cardmarketIds": [
+          725205,
+          749033,
+          756342,
+          782239,
+          811099
+        ],
+        "tcgplayerIds": [
+          509879,
+          581987
+        ],
+        "sharedCardmarketId": false,
+        "sharedTcgplayerId": false,
+        "detailedCount": 5,
+        "detailedWithPricing": 5
+      },
+      "images": {
+        "base": "https://assets.tcgdex.net/es/sv/sv03/125",
+        "language": "es",
+        "low": {
+          "ok": true,
+          "url": "https://assets.tcgdex.net/es/sv/sv03/125/low.webp",
+          "status": 200,
+          "contentType": "image/webp",
+          "contentLength": "31570",
+          "elapsed": 205.75019999999859
+        },
+        "high": {
+          "ok": true,
+          "url": "https://assets.tcgdex.net/es/sv/sv03/125/high.webp",
+          "status": 200,
+          "contentType": "image/webp",
+          "contentLength": "125678",
+          "elapsed": 206.81770000000142
+        }
+      },
+      "latency": {
+        "es": 324,
+        "en": 352
+      }
+    },
+    {
+      "target": {
+        "id": "sv03-186",
+        "era": "Escarlata y Púrpura",
+        "note": "Entrenador / carta de apoyo"
+      },
+      "ok": true,
+      "es": {
+        "id": "sv03-186",
+        "name": "Damián",
+        "setId": "sv03",
+        "setName": "Llamas Obsidianas",
+        "localId": "186",
+        "rarity": "Uncommon",
+        "category": "Entrenador",
+        "types": [],
+        "hp": null,
+        "dexId": [],
+        "variants": {
+          "firstEdition": false,
+          "holo": false,
+          "normal": true,
+          "reverse": true,
+          "wPromo": false
+        },
+        "variantsDetailed": [
+          {
+            "type": "básico",
+            "subtype": null,
+            "stamp": [],
+            "size": "estándar",
+            "variantId": "endfynwn4n10gzq",
+            "cardmarketId": 725266,
+            "tcgplayerId": 509778,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 725266,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.667Z",
+              "metrics": {
+                "idProduct": 725266,
+                "avg": 0.18,
+                "low": 0.02,
+                "trend": 0.26,
+                "avg1": 0.02,
+                "avg7": 0.26,
+                "avg30": 0.17,
+                "avg-holo": 0.44,
+                "low-holo": 0.02,
+                "trend-holo": 0.52,
+                "avg1-holo": 0.98,
+                "avg7-holo": 0.62,
+                "avg30-holo": 0.46
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:20.899Z",
+              "groups": {
+                "reverse-holofoil": {
+                  "productId": 509778,
+                  "metrics": {
+                    "productId": 509778,
+                    "lowPrice": 0.2,
+                    "midPrice": 1.22,
+                    "highPrice": 101.02,
+                    "marketPrice": 1.01,
+                    "directLowPrice": 1.01
+                  }
+                },
+                "normal": {
+                  "productId": 509778,
+                  "metrics": {
+                    "productId": 509778,
+                    "lowPrice": 0.01,
+                    "midPrice": 0.3,
+                    "highPrice": 100.27,
+                    "marketPrice": 0.2,
+                    "directLowPrice": 0.2
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "reversa",
+            "subtype": null,
+            "stamp": [],
+            "size": "estándar",
+            "variantId": "cm4kqul3x1bwlz1f",
+            "cardmarketId": 725266,
+            "tcgplayerId": 509778,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 725266,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.667Z",
+              "metrics": {
+                "idProduct": 725266,
+                "avg": 0.18,
+                "low": 0.02,
+                "trend": 0.26,
+                "avg1": 0.02,
+                "avg7": 0.26,
+                "avg30": 0.17,
+                "avg-holo": 0.44,
+                "low-holo": 0.02,
+                "trend-holo": 0.52,
+                "avg1-holo": 0.98,
+                "avg7-holo": 0.62,
+                "avg30-holo": 0.46
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:20.899Z",
+              "groups": {
+                "reverse-holofoil": {
+                  "productId": 509778,
+                  "metrics": {
+                    "productId": 509778,
+                    "lowPrice": 0.2,
+                    "midPrice": 1.22,
+                    "highPrice": 101.02,
+                    "marketPrice": 1.01,
+                    "directLowPrice": 1.01
+                  }
+                },
+                "normal": {
+                  "productId": 509778,
+                  "metrics": {
+                    "productId": 509778,
+                    "lowPrice": 0.01,
+                    "midPrice": 0.3,
+                    "highPrice": 100.27,
+                    "marketPrice": 0.2,
+                    "directLowPrice": 0.2
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "hasPricing": true,
+        "pricing": {
+          "cardmarket": {
+            "idProduct": 725266,
+            "unit": "EUR",
+            "updated": "2026-12-03T15:42:06.667Z",
+            "metrics": {
+              "idProduct": 725266,
+              "avg": 0.18,
+              "low": 0.02,
+              "trend": 0.26,
+              "avg1": 0.02,
+              "avg7": 0.26,
+              "avg30": 0.17,
+              "avg-holo": 0.44,
+              "low-holo": 0.02,
+              "trend-holo": 0.52,
+              "avg1-holo": 0.98,
+              "avg7-holo": 0.62,
+              "avg30-holo": 0.46
+            }
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-12-03T15:42:20.899Z",
+            "groups": {
+              "reverse-holofoil": {
+                "productId": 509778,
+                "metrics": {
+                  "productId": 509778,
+                  "lowPrice": 0.2,
+                  "midPrice": 1.22,
+                  "highPrice": 101.02,
+                  "marketPrice": 1.01,
+                  "directLowPrice": 1.01
+                }
+              },
+              "normal": {
+                "productId": 509778,
+                "metrics": {
+                  "productId": 509778,
+                  "lowPrice": 0.01,
+                  "midPrice": 0.3,
+                  "highPrice": 100.27,
+                  "marketPrice": 0.2,
+                  "directLowPrice": 0.2
+                }
+              }
+            }
+          }
+        },
+        "imageBase": "https://assets.tcgdex.net/es/sv/sv03/186",
+        "updated": "2026-08-20T08:26:31+01:00"
+      },
+      "en": {
+        "name": "Arven",
+        "hasPricing": true,
+        "pricing": {
+          "cardmarket": {
+            "idProduct": 725266,
+            "unit": "EUR",
+            "updated": "2026-12-03T15:42:06.667Z",
+            "metrics": {
+              "idProduct": 725266,
+              "avg": 0.18,
+              "low": 0.02,
+              "trend": 0.26,
+              "avg1": 0.02,
+              "avg7": 0.26,
+              "avg30": 0.17,
+              "avg-holo": 0.44,
+              "low-holo": 0.02,
+              "trend-holo": 0.52,
+              "avg1-holo": 0.98,
+              "avg7-holo": 0.62,
+              "avg30-holo": 0.46
+            }
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-12-03T15:42:20.899Z",
+            "groups": {
+              "reverse-holofoil": {
+                "productId": 509778,
+                "metrics": {
+                  "productId": 509778,
+                  "lowPrice": 0.2,
+                  "midPrice": 1.22,
+                  "highPrice": 101.02,
+                  "marketPrice": 1.01,
+                  "directLowPrice": 1.01
+                }
+              },
+              "normal": {
+                "productId": 509778,
+                "metrics": {
+                  "productId": 509778,
+                  "lowPrice": 0.01,
+                  "midPrice": 0.3,
+                  "highPrice": 100.27,
+                  "marketPrice": 0.2,
+                  "directLowPrice": 0.2
+                }
+              }
+            }
+          }
+        },
+        "variantsDetailed": [
+          {
+            "type": "normal",
+            "subtype": null,
+            "stamp": [],
+            "size": "standard",
+            "variantId": "endfynwn4n10gzq",
+            "cardmarketId": 725266,
+            "tcgplayerId": 509778,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 725266,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.667Z",
+              "metrics": {
+                "idProduct": 725266,
+                "avg": 0.18,
+                "low": 0.02,
+                "trend": 0.26,
+                "avg1": 0.02,
+                "avg7": 0.26,
+                "avg30": 0.17,
+                "avg-holo": 0.44,
+                "low-holo": 0.02,
+                "trend-holo": 0.52,
+                "avg1-holo": 0.98,
+                "avg7-holo": 0.62,
+                "avg30-holo": 0.46
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:20.899Z",
+              "groups": {
+                "reverse-holofoil": {
+                  "productId": 509778,
+                  "metrics": {
+                    "productId": 509778,
+                    "lowPrice": 0.2,
+                    "midPrice": 1.22,
+                    "highPrice": 101.02,
+                    "marketPrice": 1.01,
+                    "directLowPrice": 1.01
+                  }
+                },
+                "normal": {
+                  "productId": 509778,
+                  "metrics": {
+                    "productId": 509778,
+                    "lowPrice": 0.01,
+                    "midPrice": 0.3,
+                    "highPrice": 100.27,
+                    "marketPrice": 0.2,
+                    "directLowPrice": 0.2
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "reverse",
+            "subtype": null,
+            "stamp": [],
+            "size": "standard",
+            "variantId": "cm4kqul3x1bwlz1f",
+            "cardmarketId": 725266,
+            "tcgplayerId": 509778,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 725266,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.667Z",
+              "metrics": {
+                "idProduct": 725266,
+                "avg": 0.18,
+                "low": 0.02,
+                "trend": 0.26,
+                "avg1": 0.02,
+                "avg7": 0.26,
+                "avg30": 0.17,
+                "avg-holo": 0.44,
+                "low-holo": 0.02,
+                "trend-holo": 0.52,
+                "avg1-holo": 0.98,
+                "avg7-holo": 0.62,
+                "avg30-holo": 0.46
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:20.899Z",
+              "groups": {
+                "reverse-holofoil": {
+                  "productId": 509778,
+                  "metrics": {
+                    "productId": 509778,
+                    "lowPrice": 0.2,
+                    "midPrice": 1.22,
+                    "highPrice": 101.02,
+                    "marketPrice": 1.01,
+                    "directLowPrice": 1.01
+                  }
+                },
+                "normal": {
+                  "productId": 509778,
+                  "metrics": {
+                    "productId": 509778,
+                    "lowPrice": 0.01,
+                    "midPrice": 0.3,
+                    "highPrice": 100.27,
+                    "marketPrice": 0.2,
+                    "directLowPrice": 0.2
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "imageBase": "https://assets.tcgdex.net/en/sv/sv03/186"
+      },
+      "comparison": {
+        "sameIds": true,
+        "sameValues": true,
+        "esIds": {
+          "cardmarket": 725266,
+          "tcgplayer": 509778,
+          "detailed": [
+            {
+              "cardmarket": 725266,
+              "tcgplayer": 509778
+            },
+            {
+              "cardmarket": 725266,
+              "tcgplayer": 509778
+            }
+          ]
+        },
+        "enIds": {
+          "cardmarket": 725266,
+          "tcgplayer": 509778,
+          "detailed": [
+            {
+              "cardmarket": 725266,
+              "tcgplayer": 509778
+            },
+            {
+              "cardmarket": 725266,
+              "tcgplayer": 509778
+            }
+          ]
+        }
+      },
+      "variantAudit": {
+        "cardmarketIds": [
+          725266
+        ],
+        "tcgplayerIds": [
+          509778
+        ],
+        "sharedCardmarketId": true,
+        "sharedTcgplayerId": true,
+        "detailedCount": 2,
+        "detailedWithPricing": 2
+      },
+      "images": {
+        "base": "https://assets.tcgdex.net/es/sv/sv03/186",
+        "language": "es",
+        "low": {
+          "ok": true,
+          "url": "https://assets.tcgdex.net/es/sv/sv03/186/low.webp",
+          "status": 200,
+          "contentType": "image/webp",
+          "contentLength": "17124",
+          "elapsed": 206.85800000000017
+        },
+        "high": {
+          "ok": true,
+          "url": "https://assets.tcgdex.net/es/sv/sv03/186/high.webp",
+          "status": 200,
+          "contentType": "image/webp",
+          "contentLength": "58090",
+          "elapsed": 208.54320000000007
+        }
+      },
+      "latency": {
+        "es": 218,
+        "en": 280
+      }
+    },
+    {
+      "target": {
+        "id": "sv03-223",
+        "era": "Escarlata y Púrpura",
+        "note": "Charizard ex ilustración especial"
+      },
+      "ok": true,
+      "es": {
+        "id": "sv03-223",
+        "name": "Charizard ex",
+        "setId": "sv03",
+        "setName": "Llamas Obsidianas",
+        "localId": "223",
+        "rarity": "Rara Ilustración Especial",
+        "category": "Pokémon",
+        "types": [
+          "Oscura"
+        ],
+        "hp": 330,
+        "dexId": [
+          6
+        ],
+        "variants": {
+          "firstEdition": false,
+          "holo": true,
+          "normal": false,
+          "reverse": false,
+          "wPromo": false
+        },
+        "variantsDetailed": [
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [],
+            "size": "estándar",
+            "variantId": "jr7oetx1mqug9",
+            "cardmarketId": 725303,
+            "tcgplayerId": 509980,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 725303,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.667Z",
+              "metrics": {
+                "idProduct": 725303,
+                "avg": 73.38,
+                "low": 45.3,
+                "trend": 72.17,
+                "avg1": 70.75,
+                "avg7": 69.14,
+                "avg30": 72.29,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:20.899Z",
+              "groups": {
+                "holofoil": {
+                  "productId": 509980,
+                  "metrics": {
+                    "productId": 509980,
+                    "lowPrice": 63.07,
+                    "midPrice": 94.38,
+                    "highPrice": 999.99,
+                    "marketPrice": 84.7
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "hasPricing": true,
+        "pricing": {
+          "cardmarket": {
+            "idProduct": 725303,
+            "unit": "EUR",
+            "updated": "2026-12-03T15:42:06.667Z",
+            "metrics": {
+              "idProduct": 725303,
+              "avg": 73.38,
+              "low": 45.3,
+              "trend": 72.17,
+              "avg1": 70.75,
+              "avg7": 69.14,
+              "avg30": 72.29,
+              "trend-holo": 0
+            }
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-12-03T15:42:20.899Z",
+            "groups": {
+              "holofoil": {
+                "productId": 509980,
+                "metrics": {
+                  "productId": 509980,
+                  "lowPrice": 63.07,
+                  "midPrice": 94.38,
+                  "highPrice": 999.99,
+                  "marketPrice": 84.7
+                }
+              }
+            }
+          }
+        },
+        "imageBase": "https://assets.tcgdex.net/es/sv/sv03/223",
+        "updated": "2026-06-09T12:52:42+01:00"
+      },
+      "en": {
+        "name": "Charizard ex",
+        "hasPricing": true,
+        "pricing": {
+          "cardmarket": {
+            "idProduct": 725303,
+            "unit": "EUR",
+            "updated": "2026-12-03T15:42:06.683Z",
+            "metrics": {
+              "idProduct": 725303,
+              "avg": 73.38,
+              "low": 45.3,
+              "trend": 72.17,
+              "avg1": 70.75,
+              "avg7": 69.14,
+              "avg30": 72.29,
+              "trend-holo": 0
+            }
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-12-03T15:42:20.899Z",
+            "groups": {
+              "holofoil": {
+                "productId": 509980,
+                "metrics": {
+                  "productId": 509980,
+                  "lowPrice": 63.07,
+                  "midPrice": 94.38,
+                  "highPrice": 999.99,
+                  "marketPrice": 84.7
+                }
+              }
+            }
+          }
+        },
+        "variantsDetailed": [
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [],
+            "size": "standard",
+            "variantId": "jr7oetx1mqug9",
+            "cardmarketId": 725303,
+            "tcgplayerId": 509980,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 725303,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 725303,
+                "avg": 73.38,
+                "low": 45.3,
+                "trend": 72.17,
+                "avg1": 70.75,
+                "avg7": 69.14,
+                "avg30": 72.29,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:20.899Z",
+              "groups": {
+                "holofoil": {
+                  "productId": 509980,
+                  "metrics": {
+                    "productId": 509980,
+                    "lowPrice": 63.07,
+                    "midPrice": 94.38,
+                    "highPrice": 999.99,
+                    "marketPrice": 84.7
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "imageBase": "https://assets.tcgdex.net/en/sv/sv03/223"
+      },
+      "comparison": {
+        "sameIds": true,
+        "sameValues": true,
+        "esIds": {
+          "cardmarket": 725303,
+          "tcgplayer": null,
+          "detailed": [
+            {
+              "cardmarket": 725303,
+              "tcgplayer": 509980
+            }
+          ]
+        },
+        "enIds": {
+          "cardmarket": 725303,
+          "tcgplayer": null,
+          "detailed": [
+            {
+              "cardmarket": 725303,
+              "tcgplayer": 509980
+            }
+          ]
+        }
+      },
+      "variantAudit": {
+        "cardmarketIds": [
+          725303
+        ],
+        "tcgplayerIds": [
+          509980
+        ],
+        "sharedCardmarketId": false,
+        "sharedTcgplayerId": false,
+        "detailedCount": 1,
+        "detailedWithPricing": 1
+      },
+      "images": {
+        "base": "https://assets.tcgdex.net/es/sv/sv03/223",
+        "language": "es",
+        "low": {
+          "ok": true,
+          "url": "https://assets.tcgdex.net/es/sv/sv03/223/low.webp",
+          "status": 200,
+          "contentType": "image/webp",
+          "contentLength": "35390",
+          "elapsed": 204.88550000000032
+        },
+        "high": {
+          "ok": true,
+          "url": "https://assets.tcgdex.net/es/sv/sv03/223/high.webp",
+          "status": 200,
+          "contentType": "image/webp",
+          "contentLength": "156544",
+          "elapsed": 205.50759999999718
+        }
+      },
+      "latency": {
+        "es": 325,
+        "en": 214
+      }
+    },
+    {
+      "target": {
+        "id": "sv08-238",
+        "era": "Escarlata y Púrpura",
+        "note": "Pikachu ex ilustración especial"
+      },
+      "ok": true,
+      "es": {
+        "id": "sv08-238",
+        "name": "Pikachu ex",
+        "setId": "sv08",
+        "setName": "Chispas Fulgurantes",
+        "localId": "238",
+        "rarity": "Rara Ilustración Especial",
+        "category": "Pokémon",
+        "types": [
+          "Rayo"
+        ],
+        "hp": 200,
+        "dexId": [
+          25
+        ],
+        "variants": {
+          "firstEdition": false,
+          "holo": true,
+          "normal": false,
+          "reverse": false,
+          "wPromo": false
+        },
+        "variantsDetailed": [
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [],
+            "size": "estándar",
+            "variantId": "jr7oetx1mqug9",
+            "cardmarketId": 794611,
+            "tcgplayerId": 590027,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 794611,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 794611,
+                "avg": 215.29,
+                "low": 160,
+                "trend": 221.81,
+                "avg1": 178.98,
+                "avg7": 221.81,
+                "avg30": 214.32,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:21.607Z",
+              "groups": {
+                "holofoil": {
+                  "productId": 590027,
+                  "metrics": {
+                    "productId": 590027,
+                    "lowPrice": 199,
+                    "midPrice": 244.8,
+                    "highPrice": 696.97,
+                    "marketPrice": 207.46,
+                    "directLowPrice": 216.99
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "hasPricing": true,
+        "pricing": {
+          "cardmarket": {
+            "idProduct": 794611,
+            "unit": "EUR",
+            "updated": "2026-12-03T15:42:06.683Z",
+            "metrics": {
+              "idProduct": 794611,
+              "avg": 215.29,
+              "low": 160,
+              "trend": 221.81,
+              "avg1": 178.98,
+              "avg7": 221.81,
+              "avg30": 214.32,
+              "trend-holo": 0
+            }
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-12-03T15:42:21.607Z",
+            "groups": {
+              "holofoil": {
+                "productId": 590027,
+                "metrics": {
+                  "productId": 590027,
+                  "lowPrice": 199,
+                  "midPrice": 244.8,
+                  "highPrice": 696.97,
+                  "marketPrice": 207.46,
+                  "directLowPrice": 216.99
+                }
+              }
+            }
+          }
+        },
+        "imageBase": "https://assets.tcgdex.net/es/sv/sv08/238",
+        "updated": "2026-09-06T11:00:03+01:00"
+      },
+      "en": {
+        "name": "Pikachu ex",
+        "hasPricing": true,
+        "pricing": {
+          "cardmarket": {
+            "idProduct": 794611,
+            "unit": "EUR",
+            "updated": "2026-12-03T15:42:06.683Z",
+            "metrics": {
+              "idProduct": 794611,
+              "avg": 215.29,
+              "low": 160,
+              "trend": 221.81,
+              "avg1": 178.98,
+              "avg7": 221.81,
+              "avg30": 214.32,
+              "trend-holo": 0
+            }
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-12-03T15:42:21.607Z",
+            "groups": {
+              "holofoil": {
+                "productId": 590027,
+                "metrics": {
+                  "productId": 590027,
+                  "lowPrice": 199,
+                  "midPrice": 244.8,
+                  "highPrice": 696.97,
+                  "marketPrice": 207.46,
+                  "directLowPrice": 216.99
+                }
+              }
+            }
+          }
+        },
+        "variantsDetailed": [
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [],
+            "size": "standard",
+            "variantId": "jr7oetx1mqug9",
+            "cardmarketId": 794611,
+            "tcgplayerId": 590027,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 794611,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 794611,
+                "avg": 215.29,
+                "low": 160,
+                "trend": 221.81,
+                "avg1": 178.98,
+                "avg7": 221.81,
+                "avg30": 214.32,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:21.607Z",
+              "groups": {
+                "holofoil": {
+                  "productId": 590027,
+                  "metrics": {
+                    "productId": 590027,
+                    "lowPrice": 199,
+                    "midPrice": 244.8,
+                    "highPrice": 696.97,
+                    "marketPrice": 207.46,
+                    "directLowPrice": 216.99
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "imageBase": "https://assets.tcgdex.net/en/sv/sv08/238"
+      },
+      "comparison": {
+        "sameIds": true,
+        "sameValues": true,
+        "esIds": {
+          "cardmarket": 794611,
+          "tcgplayer": null,
+          "detailed": [
+            {
+              "cardmarket": 794611,
+              "tcgplayer": 590027
+            }
+          ]
+        },
+        "enIds": {
+          "cardmarket": 794611,
+          "tcgplayer": null,
+          "detailed": [
+            {
+              "cardmarket": 794611,
+              "tcgplayer": 590027
+            }
+          ]
+        }
+      },
+      "variantAudit": {
+        "cardmarketIds": [
+          794611
+        ],
+        "tcgplayerIds": [
+          590027
+        ],
+        "sharedCardmarketId": false,
+        "sharedTcgplayerId": false,
+        "detailedCount": 1,
+        "detailedWithPricing": 1
+      },
+      "images": {
+        "base": "https://assets.tcgdex.net/es/sv/sv08/238",
+        "language": "es",
+        "low": {
+          "ok": true,
+          "url": "https://assets.tcgdex.net/es/sv/sv08/238/low.webp",
+          "status": 200,
+          "contentType": "image/webp",
+          "contentLength": "27510",
+          "elapsed": 206.8215999999993
+        },
+        "high": {
+          "ok": true,
+          "url": "https://assets.tcgdex.net/es/sv/sv08/238/high.webp",
+          "status": 200,
+          "contentType": "image/webp",
+          "contentLength": "101130",
+          "elapsed": 206.86839999999938
+        }
+      },
+      "latency": {
+        "es": 224,
+        "en": 536
+      }
+    },
+    {
+      "target": {
+        "id": "svp-001",
+        "era": "Promo",
+        "note": "Promo de Escarlata y Púrpura"
+      },
+      "ok": true,
+      "es": {
+        "id": "svp-001",
+        "name": "Sprigatito",
+        "setId": "svp",
+        "setName": "SVP Black Star Promos",
+        "localId": "001",
+        "rarity": "Promo",
+        "category": "Pokémon",
+        "types": [
+          "Planta"
+        ],
+        "hp": 70,
+        "dexId": [
+          906
+        ],
+        "variants": {
+          "firstEdition": false,
+          "holo": true,
+          "normal": false,
+          "reverse": false,
+          "wPromo": false
+        },
+        "variantsDetailed": [
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [],
+            "size": "estándar",
+            "variantId": "jr7oetx1mqug9",
+            "cardmarketId": 690961,
+            "tcgplayerId": 477184,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 690961,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 690961,
+                "avg": 6.33,
+                "low": 2,
+                "trend": 4.59,
+                "avg1": 4,
+                "avg7": 3.62,
+                "avg30": 5.73,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:20.612Z",
+              "groups": {
+                "holofoil": {
+                  "productId": 477184,
+                  "metrics": {
+                    "productId": 477184,
+                    "lowPrice": 8.45,
+                    "midPrice": 11.34,
+                    "highPrice": 1000,
+                    "marketPrice": 10.82
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "hasPricing": true,
+        "pricing": {
+          "cardmarket": {
+            "idProduct": 690961,
+            "unit": "EUR",
+            "updated": "2026-12-03T15:42:06.683Z",
+            "metrics": {
+              "idProduct": 690961,
+              "avg": 6.33,
+              "low": 2,
+              "trend": 4.59,
+              "avg1": 4,
+              "avg7": 3.62,
+              "avg30": 5.73,
+              "trend-holo": 0
+            }
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-12-03T15:42:20.612Z",
+            "groups": {
+              "holofoil": {
+                "productId": 477184,
+                "metrics": {
+                  "productId": 477184,
+                  "lowPrice": 8.45,
+                  "midPrice": 11.34,
+                  "highPrice": 1000,
+                  "marketPrice": 10.82
+                }
+              }
+            }
+          }
+        },
+        "imageBase": "https://assets.tcgdex.net/es/sv/svp/001",
+        "updated": "2026-06-17T18:43:13+01:00"
+      },
+      "en": {
+        "name": "Sprigatito",
+        "hasPricing": true,
+        "pricing": {
+          "cardmarket": {
+            "idProduct": 690961,
+            "unit": "EUR",
+            "updated": "2026-12-03T15:42:06.677Z",
+            "metrics": {
+              "idProduct": 690961,
+              "avg": 6.33,
+              "low": 2,
+              "trend": 4.59,
+              "avg1": 4,
+              "avg7": 3.62,
+              "avg30": 5.73,
+              "trend-holo": 0
+            }
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-12-03T15:42:20.612Z",
+            "groups": {
+              "holofoil": {
+                "productId": 477184,
+                "metrics": {
+                  "productId": 477184,
+                  "lowPrice": 8.45,
+                  "midPrice": 11.34,
+                  "highPrice": 1000,
+                  "marketPrice": 10.82
+                }
+              }
+            }
+          }
+        },
+        "variantsDetailed": [
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [],
+            "size": "standard",
+            "variantId": "jr7oetx1mqug9",
+            "cardmarketId": 690961,
+            "tcgplayerId": 477184,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 690961,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.677Z",
+              "metrics": {
+                "idProduct": 690961,
+                "avg": 6.33,
+                "low": 2,
+                "trend": 4.59,
+                "avg1": 4,
+                "avg7": 3.62,
+                "avg30": 5.73,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:20.612Z",
+              "groups": {
+                "holofoil": {
+                  "productId": 477184,
+                  "metrics": {
+                    "productId": 477184,
+                    "lowPrice": 8.45,
+                    "midPrice": 11.34,
+                    "highPrice": 1000,
+                    "marketPrice": 10.82
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "imageBase": "https://assets.tcgdex.net/en/sv/svp/001"
+      },
+      "comparison": {
+        "sameIds": true,
+        "sameValues": true,
+        "esIds": {
+          "cardmarket": 690961,
+          "tcgplayer": null,
+          "detailed": [
+            {
+              "cardmarket": 690961,
+              "tcgplayer": 477184
+            }
+          ]
+        },
+        "enIds": {
+          "cardmarket": 690961,
+          "tcgplayer": null,
+          "detailed": [
+            {
+              "cardmarket": 690961,
+              "tcgplayer": 477184
+            }
+          ]
+        }
+      },
+      "variantAudit": {
+        "cardmarketIds": [
+          690961
+        ],
+        "tcgplayerIds": [
+          477184
+        ],
+        "sharedCardmarketId": false,
+        "sharedTcgplayerId": false,
+        "detailedCount": 1,
+        "detailedWithPricing": 1
+      },
+      "images": {
+        "base": "https://assets.tcgdex.net/es/sv/svp/001",
+        "language": "es",
+        "low": {
+          "ok": true,
+          "url": "https://assets.tcgdex.net/es/sv/svp/001/low.webp",
+          "status": 200,
+          "contentType": "image/webp",
+          "contentLength": "17194",
+          "elapsed": 204.4478999999992
+        },
+        "high": {
+          "ok": true,
+          "url": "https://assets.tcgdex.net/es/sv/svp/001/high.webp",
+          "status": 200,
+          "contentType": "image/webp",
+          "contentLength": "74220",
+          "elapsed": 205.02790000000095
+        }
+      },
+      "latency": {
+        "es": 388,
+        "en": 220
+      }
+    },
+    {
+      "target": {
+        "id": "sve-001",
+        "era": "Energía",
+        "note": "Energía básica, posible caso sin precio"
+      },
+      "ok": true,
+      "es": {
+        "id": "sve-001",
+        "name": "Energía Planta",
+        "setId": "sve",
+        "setName": "Escarlata y Púrpura Energía",
+        "localId": "001",
+        "rarity": "Común",
+        "category": "Energía",
+        "types": [],
+        "hp": null,
+        "dexId": [],
+        "variants": {
+          "firstEdition": false,
+          "holo": false,
+          "normal": true,
+          "reverse": true,
+          "wPromo": false
+        },
+        "variantsDetailed": [
+          {
+            "type": "básico",
+            "subtype": null,
+            "stamp": [],
+            "size": "estándar",
+            "variantId": "endfynwn4n10gzq",
+            "cardmarketId": 689750,
+            "tcgplayerId": 475425,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 689750,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.667Z",
+              "metrics": {
+                "idProduct": 689750,
+                "avg": 0.03,
+                "low": 0.02,
+                "trend": 0.07,
+                "avg1": 0.31,
+                "avg7": 0.11,
+                "avg30": 0.03,
+                "avg-holo": 0.14,
+                "low-holo": 0.02,
+                "trend-holo": 0.22,
+                "avg1-holo": 0.1,
+                "avg7-holo": 0.18,
+                "avg30-holo": 0.2
+              }
+            },
+            "tcgplayer": null
+          },
+          {
+            "type": "básico",
+            "subtype": null,
+            "stamp": [
+              "player-rewards-program"
+            ],
+            "size": "estándar",
+            "variantId": "gx8bq2hegum3q6irsxlvqxm955ikw9gd1h311",
+            "cardmarketId": null,
+            "tcgplayerId": 515640,
+            "hasPricing": true,
+            "cardmarket": null,
+            "tcgplayer": null
+          },
+          {
+            "type": "reversa",
+            "subtype": null,
+            "stamp": [],
+            "size": "estándar",
+            "variantId": "3ts5hd5swdcuwzv63t639rp",
+            "cardmarketId": 735364,
+            "tcgplayerId": 517177,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 735364,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.667Z",
+              "metrics": {
+                "idProduct": 735364,
+                "avg": 0.37,
+                "low": 0.02,
+                "trend": 0.27,
+                "avg1": 0.3,
+                "avg7": 0.37,
+                "avg30": 0.33,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": null
+          },
+          {
+            "type": "reversa",
+            "subtype": null,
+            "stamp": [
+              "player-rewards-program"
+            ],
+            "size": "estándar",
+            "variantId": "4f6221d6q70q1pd5gz5mpleqajtabtd6nalq8mg91zztu",
+            "cardmarketId": null,
+            "tcgplayerId": 622935,
+            "hasPricing": true,
+            "cardmarket": null,
+            "tcgplayer": null
+          },
+          {
+            "type": "reversa",
+            "subtype": null,
+            "stamp": [],
+            "size": "estándar",
+            "variantId": "3739bbtj3i910y5ynn9xc6ryf",
+            "cardmarketId": 780803,
+            "tcgplayerId": 562155,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 780803,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.667Z",
+              "metrics": {
+                "idProduct": 780803,
+                "low": 0.02,
+                "trend": 0,
+                "avg-holo": 0.19,
+                "low-holo": 0.02,
+                "trend-holo": 0.19,
+                "avg1-holo": 0.19,
+                "avg7-holo": 0.17,
+                "avg30-holo": 0.19
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:21.437Z",
+              "groups": {
+                "reverse-holofoil": {
+                  "productId": 562155,
+                  "metrics": {
+                    "productId": 562155,
+                    "lowPrice": 0.1,
+                    "midPrice": 0.5,
+                    "highPrice": 999,
+                    "marketPrice": 0.5,
+                    "directLowPrice": 0.5
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "reversa",
+            "subtype": null,
+            "stamp": [
+              "Programa de Profesor"
+            ],
+            "size": "estándar",
+            "variantId": "9c65uu02o61jw39cfwj25zehzm7vtmrthwuo6xen",
+            "cardmarketId": null,
+            "tcgplayerId": 599455,
+            "hasPricing": true,
+            "cardmarket": null,
+            "tcgplayer": null
+          }
+        ],
+        "hasPricing": true,
+        "pricing": {
+          "cardmarket": {
+            "idProduct": 689750,
+            "unit": "EUR",
+            "updated": "2026-12-03T15:42:06.667Z",
+            "metrics": {
+              "idProduct": 689750,
+              "avg": 0.03,
+              "low": 0.02,
+              "trend": 0.07,
+              "avg1": 0.31,
+              "avg7": 0.11,
+              "avg30": 0.03,
+              "avg-holo": 0.14,
+              "low-holo": 0.02,
+              "trend-holo": 0.22,
+              "avg1-holo": 0.1,
+              "avg7-holo": 0.18,
+              "avg30-holo": 0.2
+            }
+          },
+          "tcgplayer": null
+        },
+        "imageBase": null,
+        "updated": "2026-06-18T14:32:08+01:00"
+      },
+      "en": {
+        "name": "Grass Energy",
+        "hasPricing": true,
+        "pricing": {
+          "cardmarket": {
+            "idProduct": 689750,
+            "unit": "EUR",
+            "updated": "2026-12-03T15:42:06.683Z",
+            "metrics": {
+              "idProduct": 689750,
+              "avg": 0.03,
+              "low": 0.02,
+              "trend": 0.07,
+              "avg1": 0.31,
+              "avg7": 0.11,
+              "avg30": 0.03,
+              "avg-holo": 0.14,
+              "low-holo": 0.02,
+              "trend-holo": 0.22,
+              "avg1-holo": 0.1,
+              "avg7-holo": 0.18,
+              "avg30-holo": 0.2
+            }
+          },
+          "tcgplayer": null
+        },
+        "variantsDetailed": [
+          {
+            "type": "normal",
+            "subtype": null,
+            "stamp": [],
+            "size": "standard",
+            "variantId": "endfynwn4n10gzq",
+            "cardmarketId": 689750,
+            "tcgplayerId": 475425,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 689750,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 689750,
+                "avg": 0.03,
+                "low": 0.02,
+                "trend": 0.07,
+                "avg1": 0.31,
+                "avg7": 0.11,
+                "avg30": 0.03,
+                "avg-holo": 0.14,
+                "low-holo": 0.02,
+                "trend-holo": 0.22,
+                "avg1-holo": 0.1,
+                "avg7-holo": 0.18,
+                "avg30-holo": 0.2
+              }
+            },
+            "tcgplayer": null
+          },
+          {
+            "type": "normal",
+            "subtype": null,
+            "stamp": [
+              "player-rewards-program"
+            ],
+            "size": "standard",
+            "variantId": "gx8bq2hegum3q6irsxlvqxm955ikw9gd1h311",
+            "cardmarketId": null,
+            "tcgplayerId": 515640,
+            "hasPricing": true,
+            "cardmarket": null,
+            "tcgplayer": null
+          },
+          {
+            "type": "reverse",
+            "subtype": null,
+            "stamp": [],
+            "size": "standard",
+            "variantId": "3ts5hd5swdcuwzv63t639rp",
+            "cardmarketId": 735364,
+            "tcgplayerId": 517177,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 735364,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 735364,
+                "avg": 0.37,
+                "low": 0.02,
+                "trend": 0.27,
+                "avg1": 0.3,
+                "avg7": 0.37,
+                "avg30": 0.33,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": null
+          },
+          {
+            "type": "reverse",
+            "subtype": null,
+            "stamp": [
+              "player-rewards-program"
+            ],
+            "size": "standard",
+            "variantId": "4f6221d6q70q1pd5gz5mpleqajtabtd6nalq8mg91zztu",
+            "cardmarketId": null,
+            "tcgplayerId": 622935,
+            "hasPricing": true,
+            "cardmarket": null,
+            "tcgplayer": null
+          },
+          {
+            "type": "reverse",
+            "subtype": null,
+            "stamp": [],
+            "size": "standard",
+            "variantId": "3739bbtj3i910y5ynn9xc6ryf",
+            "cardmarketId": 780803,
+            "tcgplayerId": 562155,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 780803,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.683Z",
+              "metrics": {
+                "idProduct": 780803,
+                "low": 0.02,
+                "trend": 0,
+                "avg-holo": 0.19,
+                "low-holo": 0.02,
+                "trend-holo": 0.19,
+                "avg1-holo": 0.19,
+                "avg7-holo": 0.17,
+                "avg30-holo": 0.19
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:21.437Z",
+              "groups": {
+                "reverse-holofoil": {
+                  "productId": 562155,
+                  "metrics": {
+                    "productId": 562155,
+                    "lowPrice": 0.1,
+                    "midPrice": 0.5,
+                    "highPrice": 999,
+                    "marketPrice": 0.5,
+                    "directLowPrice": 0.5
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "reverse",
+            "subtype": null,
+            "stamp": [
+              "professor-program"
+            ],
+            "size": "standard",
+            "variantId": "9c65uu02o61jw39cfwj25zehzm7vtmrthwuo6xen",
+            "cardmarketId": null,
+            "tcgplayerId": 599455,
+            "hasPricing": true,
+            "cardmarket": null,
+            "tcgplayer": null
+          }
+        ],
+        "imageBase": null
+      },
+      "comparison": {
+        "sameIds": true,
+        "sameValues": true,
+        "esIds": {
+          "cardmarket": 689750,
+          "tcgplayer": null,
+          "detailed": [
+            {
+              "cardmarket": 689750,
+              "tcgplayer": 475425
+            },
+            {
+              "cardmarket": null,
+              "tcgplayer": 515640
+            },
+            {
+              "cardmarket": 735364,
+              "tcgplayer": 517177
+            },
+            {
+              "cardmarket": null,
+              "tcgplayer": 622935
+            },
+            {
+              "cardmarket": 780803,
+              "tcgplayer": 562155
+            },
+            {
+              "cardmarket": null,
+              "tcgplayer": 599455
+            }
+          ]
+        },
+        "enIds": {
+          "cardmarket": 689750,
+          "tcgplayer": null,
+          "detailed": [
+            {
+              "cardmarket": 689750,
+              "tcgplayer": 475425
+            },
+            {
+              "cardmarket": null,
+              "tcgplayer": 515640
+            },
+            {
+              "cardmarket": 735364,
+              "tcgplayer": 517177
+            },
+            {
+              "cardmarket": null,
+              "tcgplayer": 622935
+            },
+            {
+              "cardmarket": 780803,
+              "tcgplayer": 562155
+            },
+            {
+              "cardmarket": null,
+              "tcgplayer": 599455
+            }
+          ]
+        }
+      },
+      "variantAudit": {
+        "cardmarketIds": [
+          689750,
+          735364,
+          780803
+        ],
+        "tcgplayerIds": [
+          475425,
+          515640,
+          517177,
+          622935,
+          562155,
+          599455
+        ],
+        "sharedCardmarketId": false,
+        "sharedTcgplayerId": false,
+        "detailedCount": 6,
+        "detailedWithPricing": 6
+      },
+      "images": {
+        "base": null,
+        "language": null,
+        "low": {
+          "ok": false,
+          "status": "sin-imagen",
+          "url": null
+        },
+        "high": {
+          "ok": false,
+          "status": "sin-imagen",
+          "url": null
+        }
+      },
+      "latency": {
+        "es": 429,
+        "en": 360
+      }
+    },
+    {
+      "target": {
+        "id": "me02.5-057",
+        "era": "Megaevolución",
+        "note": "Set nuevo de 2026"
+      },
+      "ok": true,
+      "es": {
+        "id": "me02.5-057",
+        "name": "Pikachu ex",
+        "setId": "me02.5",
+        "setName": "Héroes Ascendentes",
+        "localId": "057",
+        "rarity": "Rara Doble",
+        "category": "Pokémon",
+        "types": [
+          "Rayo"
+        ],
+        "hp": 200,
+        "dexId": [
+          25
+        ],
+        "variants": {
+          "firstEdition": false,
+          "holo": true,
+          "normal": false,
+          "reverse": false,
+          "wPromo": false
+        },
+        "variantsDetailed": [
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [],
+            "size": "estándar",
+            "variantId": "jr7oetx1mqug9",
+            "cardmarketId": 869668,
+            "tcgplayerId": 675869,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 869668,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.670Z",
+              "metrics": {
+                "idProduct": 869668,
+                "avg": 3.96,
+                "low": 1,
+                "trend": 4.02,
+                "avg1": 3.66,
+                "avg7": 4.4,
+                "avg30": 4.06,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:22.409Z",
+              "groups": {
+                "holofoil": {
+                  "productId": 675869,
+                  "metrics": {
+                    "productId": 675869,
+                    "lowPrice": 1.94,
+                    "midPrice": 3,
+                    "highPrice": 61.53,
+                    "marketPrice": 2.66,
+                    "directLowPrice": 3.49
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "hasPricing": true,
+        "pricing": {
+          "cardmarket": {
+            "idProduct": 869668,
+            "unit": "EUR",
+            "updated": "2026-12-03T15:42:06.670Z",
+            "metrics": {
+              "idProduct": 869668,
+              "avg": 3.96,
+              "low": 1,
+              "trend": 4.02,
+              "avg1": 3.66,
+              "avg7": 4.4,
+              "avg30": 4.06,
+              "trend-holo": 0
+            }
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-12-03T15:42:22.409Z",
+            "groups": {
+              "holofoil": {
+                "productId": 675869,
+                "metrics": {
+                  "productId": 675869,
+                  "lowPrice": 1.94,
+                  "midPrice": 3,
+                  "highPrice": 61.53,
+                  "marketPrice": 2.66,
+                  "directLowPrice": 3.49
+                }
+              }
+            }
+          }
+        },
+        "imageBase": "https://assets.tcgdex.net/es/me/me02.5/057",
+        "updated": "2026-07-11T09:59:41+01:00"
+      },
+      "en": {
+        "name": "Pikachu ex",
+        "hasPricing": true,
+        "pricing": {
+          "cardmarket": {
+            "idProduct": 869668,
+            "unit": "EUR",
+            "updated": "2026-12-03T15:42:06.670Z",
+            "metrics": {
+              "idProduct": 869668,
+              "avg": 3.96,
+              "low": 1,
+              "trend": 4.02,
+              "avg1": 3.66,
+              "avg7": 4.4,
+              "avg30": 4.06,
+              "trend-holo": 0
+            }
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-12-03T15:42:22.409Z",
+            "groups": {
+              "holofoil": {
+                "productId": 675869,
+                "metrics": {
+                  "productId": 675869,
+                  "lowPrice": 1.94,
+                  "midPrice": 3,
+                  "highPrice": 61.53,
+                  "marketPrice": 2.66,
+                  "directLowPrice": 3.49
+                }
+              }
+            }
+          }
+        },
+        "variantsDetailed": [
+          {
+            "type": "holo",
+            "subtype": null,
+            "stamp": [],
+            "size": "standard",
+            "variantId": "jr7oetx1mqug9",
+            "cardmarketId": 869668,
+            "tcgplayerId": 675869,
+            "hasPricing": true,
+            "cardmarket": {
+              "idProduct": 869668,
+              "unit": "EUR",
+              "updated": "2026-12-03T15:42:06.670Z",
+              "metrics": {
+                "idProduct": 869668,
+                "avg": 3.96,
+                "low": 1,
+                "trend": 4.02,
+                "avg1": 3.66,
+                "avg7": 4.4,
+                "avg30": 4.06,
+                "trend-holo": 0
+              }
+            },
+            "tcgplayer": {
+              "unit": "USD",
+              "updated": "2026-12-03T15:42:22.409Z",
+              "groups": {
+                "holofoil": {
+                  "productId": 675869,
+                  "metrics": {
+                    "productId": 675869,
+                    "lowPrice": 1.94,
+                    "midPrice": 3,
+                    "highPrice": 61.53,
+                    "marketPrice": 2.66,
+                    "directLowPrice": 3.49
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "imageBase": "https://assets.tcgdex.net/en/me/me02.5/057"
+      },
+      "comparison": {
+        "sameIds": true,
+        "sameValues": true,
+        "esIds": {
+          "cardmarket": 869668,
+          "tcgplayer": null,
+          "detailed": [
+            {
+              "cardmarket": 869668,
+              "tcgplayer": 675869
+            }
+          ]
+        },
+        "enIds": {
+          "cardmarket": 869668,
+          "tcgplayer": null,
+          "detailed": [
+            {
+              "cardmarket": 869668,
+              "tcgplayer": 675869
+            }
+          ]
+        }
+      },
+      "variantAudit": {
+        "cardmarketIds": [
+          869668
+        ],
+        "tcgplayerIds": [
+          675869
+        ],
+        "sharedCardmarketId": false,
+        "sharedTcgplayerId": false,
+        "detailedCount": 1,
+        "detailedWithPricing": 1
+      },
+      "images": {
+        "base": "https://assets.tcgdex.net/es/me/me02.5/057",
+        "language": "es",
+        "low": {
+          "ok": true,
+          "url": "https://assets.tcgdex.net/es/me/me02.5/057/low.webp",
+          "status": 200,
+          "contentType": "image/webp",
+          "contentLength": "29458",
+          "elapsed": 209.00480000000243
+        },
+        "high": {
+          "ok": true,
+          "url": "https://assets.tcgdex.net/es/me/me02.5/057/high.webp",
+          "status": 200,
+          "contentType": "image/webp",
+          "contentLength": "112072",
+          "elapsed": 209.90490000000136
+        }
+      },
+      "latency": {
+        "es": 217,
+        "en": 223
+      }
+    }
+  ],
+  "batch": {
+    "latency": {
+      "count": 15,
+      "min": 215,
+      "avg": 252,
+      "median": 242,
+      "p95": 322,
+      "max": 322,
+      "errors": 0
+    },
+    "statuses": {
+      "200": 15
+    }
+  },
+  "globalStats": {
+    "requests": 66,
+    "errors": 0,
+    "statuses": {
+      "200": 66
+    },
+    "cacheControl": "no-cache, no-store, must-revalidate",
+    "rateLimitHeaders": null
+  }
+}

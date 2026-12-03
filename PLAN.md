@@ -4,7 +4,7 @@ Registro vivo del progreso del módulo de cartas reales de Pokémon TCG, sus var
 
 - **Rama:** `feature/cartas-precios`
 - **Inicio:** 2026-12-03
-- **Estado:** Fase 0 en curso
+- **Estado:** Fase 0 completada; Fase 1 pendiente
 - **Base:** `main` (`8759b4f`)
 
 > Actualizar este archivo al terminar cada tarea. Marcar casillas, anotar hallazgos y dejar claro el siguiente paso.
@@ -137,7 +137,7 @@ src/
 |---|---|
 | `sets` | id, serie, nombre, fecha, número de cartas, logo, símbolo, JSON bruto |
 | `cards` | id canónico, set, número local, nombre, categoría, rareza, tipos, HP, etapa, `dexId`, legalidad, marca de regulación, imagen, ilustrador, JSON bruto |
-| `printings` | carta, idioma, variante (`normal`, `reverse`, `holo`, `firstEdition`), base del precio |
+| `printings` | carta, idioma, variante (`normal`, `reverse`, `holo`, `firstEdition`), subtipo, sello, tamaño, base del precio |
 | `provider_refs` | proveedor, entidad, ID externo, confianza del mapeo |
 
 El ID canónico será `tcgdex:<id>`, por ejemplo `tcgdex:swsh3-136`.
@@ -194,18 +194,30 @@ Así `pokemon` encuentra `Pokémon` y `pikachu` encuentra `Pikachu`.
 
 **Objetivo:** confirmar qué significa cada precio y qué limitaciones tiene TCGdex antes de escribir la integración.
 
-- [ ] Crear rama de trabajo.
-- [ ] Crear `PLAN.md`.
-- [ ] Identificar 10 cartas representativas de distintas eras.
-- [ ] Comparar precios en `/v2/es/` y `/v2/en/`.
-- [ ] Documentar variantes e IDs de Cardmarket/TCGplayer.
-- [ ] Validar imágenes `low` y `high`.
-- [ ] Medir latencia y errores con una tanda de peticiones.
-- [ ] Confirmar la etiqueta de precio: referencia de mercado o específico de idioma.
-- [ ] Escribir el ADR con las conclusiones.
-- [ ] Actualizar este plan con los hallazgos.
+- [x] Crear rama de trabajo.
+- [x] Crear `PLAN.md`.
+- [x] Identificar 13 cartas representativas de distintas eras.
+- [x] Comparar precios en `/v2/es/` y `/v2/en/`.
+- [x] Documentar variantes e IDs de Cardmarket/TCGplayer.
+- [x] Validar imágenes `low` y `high`.
+- [x] Medir latencia y errores con una tanda de peticiones.
+- [x] Confirmar la etiqueta de precio: referencia de mercado o específico de idioma.
+- [x] Escribir el ADR con las conclusiones.
+- [x] Actualizar este plan con los hallazgos.
 
 **Criterio de salida:** existe un documento con la semántica de precios, el mapeo de variantes y las limitaciones conocidas.
+
+**Resultados:**
+
+- 13/13 cartas con precios; 37 variantes detalladas, 35 con precio.
+- Precios idénticos en ES y EN: se usarán como **referencia de mercado**, no como precio específico de idioma.
+- Las variantes vintage exigen `subtype`, `stamp` y `size` además de `variant`.
+- 12/13 cartas con imagen; 4 usan la imagen inglesa como fallback; 1 energía no tiene imagen.
+- 6/13 cartas comparten `idProduct` de Cardmarket entre variantes.
+- Latencia con ritmo conservador: 252 ms de media, 322 ms P95, 0 errores.
+- Una tanda rápida provocó 503: el sync necesitará backoff y circuit breaker.
+- Evidencia: `docs/fase-0/validacion.md` y `docs/fase-0/validacion.json`.
+- Decisión: `docs/adr/0001-cartas-precios.md`.
 
 ### Fase 1 — Backend y catálogo
 
@@ -282,8 +294,9 @@ Reglas:
 | TCGdex no tiene SLA | Adaptador, caché, historial propio y fallback |
 | Precio mal mapeado a una rareza | Mostrar variante, confianza y fecha |
 | Precio no específico del idioma español | Etiquetar como referencia de mercado |
-| Cardmarket usa el mismo ID para normal/reverse | Marcar confianza baja y no presentarlo como exacto |
-| Rate limits o caídas | Concurrencia 4, backoff y circuit breaker |
+| Cardmarket comparte `idProduct` entre variantes | Usar métricas por variante y marcar confianza baja si no se puede aislar |
+| Picos de 503 bajo carga | Ritmo conservador, backoff y circuit breaker |
+| Cartas sin imagen | Fallback a inglés y placeholder |
 | Sets nuevos y rotaciones | Sync por diferencias y legalidad desde la API |
 | Pérdida de la base de datos | Backups diarios con `VACUUM INTO` |
 | Cambio de proveedor | Interfaz de adaptador y JSON bruto archivado |
@@ -298,4 +311,10 @@ Reglas:
 - Se crea la rama `feature/cartas-precios`.
 - Se crea este `PLAN.md` como registro de progreso.
 - Se inicia la Fase 0: validación de TCGdex con cartas reales.
-- Próximo paso: ejecutar el spike de 10 cartas y escribir el ADR.
+- Se valida TCGdex con 13 cartas de vintage, Espada y Escudo, Escarlata y Púrpura, promo, energía y Megaevolución.
+- Se confirma que los precios son idénticos en ES y EN y se decide etiquetarlos como referencia de mercado.
+- Se descubre que las variantes vintage necesitan `subtype`, `stamp` y `size`.
+- Se implementa fallback de imagen a inglés para cartas vintage.
+- Se documenta el 503 bajo carga y la necesidad de backoff.
+- Se escribe `docs/adr/0001-cartas-precios.md`.
+- **Fase 0 completada.** Próximo paso: Fase 1 (esquema SQLite, adaptador TCGdex y endpoints).
