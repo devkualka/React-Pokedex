@@ -1,12 +1,30 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
+    <meta name="theme-color" content="#e3350d" />
+    <script>
+      (function () {
+        try {
+          var guardado = window.localStorage.getItem('pokedex-tema');
+          var oscuro = guardado
+            ? guardado === 'oscuro'
+            : window.matchMedia('(prefers-color-scheme: dark)').matches;
+          document.documentElement.dataset.theme = oscuro ? 'dark' : 'light';
+          if (oscuro) {
+            document
+              .querySelector('meta[name="theme-color"]')
+              .setAttribute('content', '#0e1016');
+          }
+        } catch (error) {
+          document.documentElement.dataset.theme = 'light';
+        }
+      })();
+    </script>
     <meta
       name="description"
-      content="Web site created using create-react-app"
+      content="Pokédex interactiva hecha con React y Vite"
     />
     <title>Pokedex</title>
   </head>

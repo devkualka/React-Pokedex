@@ -1,23 +1,36 @@
-import { useState, useEffect } from "react"
-import '../estilos/cardPokemon.css'
-const CardPokemon = ({name, url}) => {
-    const [imagen,setImagen] = useState('')
+import { useState } from 'react';
+import { urlSprite } from '../servicio/PokeApi';
+import '../estilos/cardPokemon.css';
 
-    let BuscandoImagen = async () => {
-        let pedido = await fetch(url)
-        let respuesta = await pedido.json()
-        setImagen(respuesta.sprites.front_default)
-    }
+const CardPokemon = ({ pokemon, onAbrir }) => {
+  const [errorImagen, setErrorImagen] = useState(false);
+  const { id, name } = pokemon;
 
-    useEffect(()=>{
-        BuscandoImagen()
-    })
-    return(
-        <div className="card">
-            <h3>{name}</h3>
-            <img src={imagen} alt='imagen Pokemon' className='imagPoke' />
-        </div>
-    )
+  return (
+    <button
+      type="button"
+      className="card"
+      onClick={(evento) => onAbrir(pokemon, evento.currentTarget)}
+      aria-label={`Ver datos de ${name}`}
+    >
+      <span className="card-id">#{String(id).padStart(3, '0')}</span>
+      <span className="card-nombre">{name}</span>
+      <span className="card-imagen">
+        {errorImagen ? (
+          <span className="card-placeholder" aria-hidden="true" />
+        ) : (
+          <img
+            src={urlSprite(id)}
+            alt={`Sprite de ${name}`}
+            className="imagPoke"
+            loading="lazy"
+            decoding="async"
+            onError={() => setErrorImagen(true)}
+          />
+        )}
+      </span>
+    </button>
+  );
+};
 
-}
-export default CardPokemon
+export default CardPokemon;

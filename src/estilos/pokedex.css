@@ -1,270 +1,501 @@
-*{
-    margin: 0;
-    padding: 0;
+.pokedex-page {
+  display: flex;
+  justify-content: center;
+  min-width: 0;
 }
-.pokedex-contenedor{
-    display: flex;
-    flex-direction: row;
-    background-color: yellow;
-    margin: 0;
-    padding: 5px;
-    width: 60%;
-    height: 100%;
+
+.pokedex-contenedor {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+  background: linear-gradient(150deg, var(--rojo-claro) 0%, var(--rojo) 35%, var(--rojo-oscuro) 100%);
+  border: 4px solid var(--carbon);
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: var(--sombra), inset 0 0 0 2px rgba(255, 255, 255, 0.18);
 }
-.panatalla-izquierda{
-    background-color: red;
-    width: 400px;
-    border-right: .5px solid black;
+
+.pokedex-izquierda {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  min-height: 0;
+  padding: clamp(14px, 2vw, 20px);
+  border-right: 5px solid rgba(34, 34, 36, 0.55);
 }
-.cabecera{
-    display: flex;
-    flex-direction: row;
-    border: 1.5px solid black;
-    margin-top: 1px;
+
+.pokedex-derecha {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  min-width: 0;
+  min-height: 0;
+  padding: clamp(14px, 2vw, 20px);
+  background: rgba(0, 0, 0, 0.1);
 }
-.luz{
-    border: .01rem solid whitesmoke;
-    box-shadow: 0 0 20px #FFFDFD;
+
+.cabecera {
+  display: flex;
+  align-items: center;
+  gap: 12px;
 }
-.grande{
-    background-color: skyblue;
-    width: 38px;
-    height: 38px;
-    border-radius: 50%;
-    margin-top: 4px;
-    margin-left: 30px;
-    margin-right: 15px;
+
+.luces {
+  display: flex;
+  gap: 7px;
 }
-.chica{
-    width: 19px;
-    height: 19px;
-    border-radius: 50%;
-    margin: 14px 5px 0 5px;
+
+.luz {
+  border: 2px solid var(--carbon);
+  box-shadow: inset 0 -2px 4px rgba(0, 0, 0, 0.25), 0 0 10px rgba(255, 255, 255, 0.35);
 }
-.rojo{
-    background-color: #870007;
+
+.grande {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
 }
-.amarillo{
-    background-color: yellow;
+
+.celeste {
+  background: radial-gradient(circle at 30% 30%, #d8f7ff, #4cc9f0 55%, #1d8fb5);
 }
-.marron{
-    background-color: #4C1E0E;
+
+.chica {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
 }
-.display{
-    margin: 20px auto 20px auto;
-    border-radius: .5rem;
-    background-color: antiquewhite;
-    width: 360px;
-    height: 270px;
+
+.rojo {
+  background: radial-gradient(circle at 30% 30%, #ff8a7a, #e3350d 60%, #8f0f06);
 }
-.boton-aleatorio{
-    display: flex;
-    flex-direction: row nowrap;
-    align-items: center;
-    justify-content: left;
-    height: 90px;
-    border: 1px solid black;
+
+.amarillo {
+  background: radial-gradient(circle at 30% 30%, #fff3a3, #ffcb05 60%, #c99a00);
 }
-.boton-busqueda{
-    box-sizing: border-box;
-    -webkit-appearance: none;
-     -moz-appearance: none;
-          appearance: none;
-    display: -webkit-box;
-    display: -webkit-flex;
-    display: -ms-flexbox;
-    display: flex;
-    background-color: #02031A;
-    position: relative;
-    -webkit-transition: color 150ms ease-in-out;
-    transition: color 150ms ease-in-out;
-    color:#FFFDFD;
-    width: 50px;
-    height: 50px;
-    border-radius: 50%;
-    margin-left: 22px;
-    cursor: pointer;
+
+.marron {
+  background: radial-gradient(circle at 30% 30%, #b98a6a, #6b3f24 60%, #3d2113);
 }
-.boton-busqueda:focus{
-    color: #0B045F;
-    outline: 0;
+
+.display {
+  position: relative;
+  height: clamp(170px, min(40vw, 30vh), 300px);
+  padding: 12px;
+  background: linear-gradient(160deg, #2b2f3a, #12141c);
+  border: 4px solid var(--carbon);
+  border-radius: 18px;
+  box-shadow: inset 0 0 24px rgba(0, 0, 0, 0.65);
 }
-.boton-busqueda::after{
-    content: '';
-    position: absolute;
-    display: block;
-    top: 0;
-    left:50%;
-    -webkit-transform: translateX(-50%);
-    transform: translateX(-50%);
-    width: 0;
-    height: 100%;
-    background: #f2f2f5;
-    z-index: -1;
-    -webkit-transition: width 150ms ease-in-out;
-    transition: width 150ms ease-in-out;
+
+.display::before {
+  content: '';
+  position: absolute;
+  top: 6px;
+  left: 50%;
+  width: 48px;
+  height: 5px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  transform: translateX(-50%);
 }
-.boton-busqueda:hover{
-    color: #0B045F;
+
+.pokedex-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
-.boton-busqueda:hover:after {
-    width: 110%;
+
+.input {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 6px 12px;
+  background: var(--superficie);
+  border: 3px solid var(--carbon);
+  border-radius: 12px;
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.08);
 }
-.larga{
-    width: 45px;
-    height: 10px;
-    border-radius: 1.5rem;
+
+.input h2 {
+  margin: 0;
+  color: var(--azul-texto);
+  font-size: 1.15rem;
+  letter-spacing: 0.02em;
+  text-transform: capitalize;
 }
-.naranja{
-    background-color: #FF8C22;
-    margin: 0 15px 0 25px;
+
+.descripcion {
+  padding: 10px 12px;
+  background: var(--superficie-suave);
+  border: 3px solid var(--carbon);
+  border-radius: 12px;
+  color: var(--texto);
 }
-.azul{
-    background-color: #0B045F;
+
+.habilidades {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2px 14px;
+  margin: 0 0 6px;
+  padding: 0;
+  list-style: none;
 }
-.buscador{
-    display: flex;
-    flex-direction: row nowrap;
-    height: 243px;
-    margin-top: .5px;
-    border: .5 solid black;
+
+.pokemon-habilidades {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 2px 0;
+  border-bottom: 1px dotted var(--borde-suave);
+  font-size: 0.8rem;
+  text-transform: capitalize;
 }
-.letras{
-    display: flex;
-    flex-direction: column;
-    width: 290px;
-    height: 243px;
+
+.cargando-stats {
+  grid-column: 1 / -1;
+  padding: 8px 0;
+  color: var(--gris);
+  font-size: 0.85rem;
+  list-style: none;
 }
-.input{
-    width: 250px;
-    height: 35px;
-    background-color: azure;
-    margin: 43px 10px 10px 20px;
-    border-radius: .5rem;
+
+.descripcion strong {
+  display: block;
+  margin-top: 6px;
+  color: var(--rojo-texto);
+  font-size: 0.82rem;
+  text-align: center;
 }
-.descripcion{
-    display: flex;
-    flex-direction: column;
-    justify-content: space-around;
-    align-items: center;
-    text-align: justify;
-    width: 250px;
-    height: 150px;
-    background-color: #5e9259;
-    color: black;
-    border-radius: .5rem;
-    margin: 5px 10px 0 20px;
+
+.pokedex-controles {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
 }
-.habilidades{
-    margin-left: 30px;
+
+.boton-aleatorio {
+  display: flex;
+  align-items: center;
+  gap: 12px;
 }
-.boton-flechas{
-    display: flex;
-    width: 80px;
-    height: 80px;
-    margin-top: 20px;
+
+.boton-busqueda {
+  width: 48px;
+  height: 48px;
+  border: 4px solid var(--carbon);
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #4b5563, #1b1e27 65%);
+  box-shadow: inset 0 0 0 3px rgba(255, 255, 255, 0.12), 0 4px 0 rgba(0, 0, 0, 0.35);
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
-.flecha{
-    width: 10px;
-    height: 10px;
-    margin: 8px;
+
+.boton-busqueda:hover {
+  box-shadow: inset 0 0 0 3px rgba(255, 255, 255, 0.2), 0 6px 0 rgba(0, 0, 0, 0.35);
+  transform: translateY(-2px);
 }
-.flecha::before{
-    content: '';
-    width: 100%;
-    height: 100%;
-    border-width: .8vmin .8vmin 0 0;
-    border-style: solid;
-    border-color: #f2f2f5;
-    transition: .2s ease;
-    display: block;
-    transform-origin: 100% 0;
+
+.boton-busqueda:active {
+  box-shadow: inset 0 0 0 3px rgba(255, 255, 255, 0.12), 0 1px 0 rgba(0, 0, 0, 0.35);
+  transform: translateY(2px);
 }
-.flecha::after{
-    content: '';
-    float: left;
-    position: relative;
-    top: -100%;
-    width: 100%;
-    height: 100%;
-    border-width: 0 .8vmin 0 0;
-    border-style: solid;
-    border-color: #f2f2f5;
-    transform-origin: 100% 0;
-    transition: .2s ease;
+
+.boton-busqueda:focus-visible {
+  outline: 3px solid var(--amarillo);
+  outline-offset: 3px;
 }
-.flecha:hover::after{
-    transform: rotate(45deg);
-    border-color: #FF8C22;
-    height: 120%;
+
+.luces-largas {
+  display: flex;
+  gap: 8px;
 }
-.flecha:hover::before{
-    border-color: #FF8C22;
-    transform: scale(.8);
+
+.larga {
+  width: 34px;
+  height: 8px;
+  border: 2px solid var(--carbon);
+  border-radius: 999px;
 }
-.arriba-abajo{
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    align-items: center;
-    width: 45px;
-    height: 100px;
-    margin-left: 27.5px;
-    background-color: #02031A;
-    border-radius: .25rem;
+
+.naranja {
+  background: var(--rojo-claro);
 }
-.der-izq{
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    width: 100px;
-    height: 45px;
-    margin-top: -72.5px;
-    background-color: #02031A;
-    border-radius: .25rem;
+
+.azul {
+  background: var(--azul);
 }
-.arriba{
-    margin-left: 2px;
-    transform: rotate(-45deg);
+
+.dpad {
+  display: grid;
+  grid-template-areas:
+    '. arriba .'
+    'izq centro der'
+    '. abajo .';
+  grid-template-columns: repeat(3, 34px);
+  grid-template-rows: repeat(3, 34px);
+  gap: 4px;
 }
-.abajo{
-    margin-right: 2px;
-    transform: rotate(135deg);
+
+.dpad-btn {
+  display: grid;
+  place-items: center;
+  background: var(--carbon);
+  border: 2px solid #000;
+  border-radius: 8px;
+  color: var(--blanco);
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease;
 }
-.der{
-    margin-bottom: 2px;
-    transform: rotate(225deg);
+
+.dpad-btn:hover {
+  background: var(--azul-oscuro);
 }
-.izq{
-    margin-top: 2px;
-    transform: rotate(45deg);
+
+.dpad-btn:active {
+  transform: scale(0.94);
 }
-.pantalla-derecha{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: space-around;
-    background-color: red;
-    margin-top: 50px;
-    width: 400px;
+
+.dpad-btn:focus-visible {
+  outline: 3px solid var(--amarillo);
+  outline-offset: 2px;
 }
-.estadisticas{
-    width: 360px;
-    height: 510px;
-    background-color: #050628;
-    margin: 20px 20px;
-    border-radius: .5rem;
+
+.dpad-centro {
+  grid-area: centro;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #4b5563, #1b1e27 65%);
+  border: 2px solid #000;
 }
+
+.arriba {
+  grid-area: arriba;
+}
+
+.abajo {
+  grid-area: abajo;
+}
+
+.izq {
+  grid-area: izq;
+}
+
+.der {
+  grid-area: der;
+}
+
+.estadisticas {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  height: clamp(210px, min(52vw, 38vh), 320px);
+  min-height: 0;
+  padding: 8px;
+  background: linear-gradient(160deg, #1a1f36, #0b0e1c);
+  border: 4px solid var(--carbon);
+  border-radius: 18px;
+  box-shadow: inset 0 0 30px rgba(0, 0, 0, 0.7);
+}
+
+.pantalla-datos,
+.pantalla-datos > div {
+  width: 100%;
+  height: 100%;
+}
+
+.estadisticas .pantalla-carga {
+  background: transparent;
+}
+
+.estadisticas .pantalla-carga .foto {
+  padding: 24px;
+}
+
 .paraBuscar {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: space-around;
-    height: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  background: var(--superficie-suave);
+  border: 3px solid var(--carbon);
+  border-radius: 14px;
 }
+
+.buscador-label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  color: var(--gris);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
 .buscadorNombre {
-    border-radius: .5rem;
+  padding: 8px 10px;
+  background: var(--campo);
+  border: 2px solid var(--borde);
+  border-radius: 9px;
+  color: var(--texto);
+  letter-spacing: normal;
+  text-transform: none;
 }
 
+.buscadorNombre:focus {
+  outline: 3px solid var(--amarillo);
+  outline-offset: 1px;
+}
 
+.paraBuscar button {
+  padding: 9px 14px;
+  background: var(--rojo);
+  border: 2px solid var(--carbon);
+  border-radius: 9px;
+  box-shadow: 0 4px 0 var(--carbon);
+  color: var(--blanco);
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.paraBuscar button:hover {
+  background: var(--rojo-claro);
+}
+
+.paraBuscar button:active {
+  box-shadow: 0 1px 0 var(--carbon);
+  transform: translateY(3px);
+}
+
+/* Escritorio: la Pokédex ocupa el alto disponible sin desbordar la ventana */
+@media (min-width: 901px) {
+  .pokedex-contenedor {
+    height: clamp(520px, calc(100dvh - 180px), 700px);
+  }
+
+  .display {
+    flex: 1 1 0;
+    height: auto;
+    min-height: 140px;
+  }
+
+  .estadisticas {
+    flex: 1 1 0;
+    height: auto;
+    min-height: 180px;
+  }
+}
+
+/* Portátiles con poca altura: compactar cabecera y pie */
+@media (min-width: 901px) and (max-height: 860px) {
+  .pokedex-contenedor {
+    height: clamp(500px, calc(100dvh - 140px), 700px);
+  }
+
+  .pokedex-izquierda,
+  .pokedex-derecha {
+    gap: 10px;
+  }
+
+  .display {
+    min-height: 120px;
+  }
+}
+
+/* Móviles y tabletas estrechas: tipografía y controles compactos */
+@media (max-width: 600px) {
+  .pokedex-contenedor {
+    border-radius: 22px;
+  }
+
+  .pokedex-izquierda,
+  .pokedex-derecha {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .habilidades {
+    grid-template-columns: 1fr;
+  }
+
+  .dpad {
+    grid-template-columns: repeat(3, 30px);
+    grid-template-rows: repeat(3, 30px);
+    gap: 3px;
+  }
+
+  .boton-busqueda {
+    width: 40px;
+    height: 40px;
+  }
+
+  .larga {
+    width: 20px;
+    height: 7px;
+  }
+
+  .luces-largas {
+    gap: 6px;
+  }
+
+  .boton-aleatorio {
+    gap: 8px;
+  }
+
+  .descripcion {
+    padding: 8px 10px;
+  }
+
+  .pokemon-habilidades {
+    font-size: 0.72rem;
+    padding: 1px 0;
+  }
+}
+
+/* Controles apilados cuando la columna es demasiado estrecha */
+@media (max-width: 520px) {
+  .pokedex-controles {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .boton-aleatorio {
+    justify-content: center;
+  }
+
+  .dpad {
+    justify-self: center;
+  }
+}
+
+/* Teléfonos muy estrechos: una sola columna para mantener legibilidad */
+@media (max-width: 359px) {
+  .pokedex-contenedor {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  .pokedex-izquierda {
+    border-right: 0;
+    border-bottom: 5px solid rgba(34, 34, 36, 0.55);
+  }
+
+  .display {
+    height: clamp(180px, 50vw, 260px);
+  }
+
+  .estadisticas {
+    height: clamp(220px, 60vw, 300px);
+  }
+}
