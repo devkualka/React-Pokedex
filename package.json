@@ -14,6 +14,8 @@
     "sync:daily": "bun run server/jobs/sync-daily.js",
     "db:backup": "bun run server/jobs/backup.js",
     "db:purge-pocket": "bun run server/jobs/purge-pocket.js",
+    "db:compact-quotes": "bun run server/jobs/compact-quotes.js",
+    "tarea:instalar": "powershell -ExecutionPolicy Bypass -File scripts/registrar-tarea.ps1",
     "test": "bun test"
   },
   "dependencies": {

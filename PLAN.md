@@ -4,7 +4,7 @@ Registro vivo del progreso del módulo de cartas reales de Pokémon TCG, sus var
 
 - **Rama:** `feature/cartas-precios`
 - **Inicio:** 2026-12-03
-- **Estado:** Fase 0 completada (2026-12-03); Fase 1 completada (2026-12-03); Fase 2 completada (2026-12-03); Fase 3 pendiente
+- **Estado:** Fase 0 completada (2026-12-03); Fase 1 completada (2026-12-03); Fase 2 completada (2026-12-03); Fase 3 completada (2026-12-03); Fase 4 pendiente
 - **Base:** `main` (`8759b4f`)
 
 > Actualizar este archivo al terminar cada tarea. Marcar casillas, anotar hallazgos y dejar claro el siguiente paso.
@@ -95,6 +95,8 @@ server/
     backup.js
 scripts/
   dev.js
+  tarea-diaria.ps1
+  registrar-tarea.ps1
 data/            # gitignored
 backups/         # gitignored
 
@@ -286,14 +288,38 @@ Así `pokemon` encuentra `Pokémon` y `pikachu` encuentra `Pikachu`.
 
 ### Fase 3 — Historial y resiliencia
 
-- [ ] Sincronización diaria de sets recientes y cartas consultadas.
-- [ ] Gráfico de historial propio.
-- [ ] Indicadores de frescura.
-- [ ] Fallback a datos cacheados.
-- [ ] Panel de salud de la sincronización.
-- [ ] Backups automáticos de SQLite.
+**Estado:** COMPLETADA — 2026-12-03
+
+- [x] Sincronización diaria de sets recientes y cartas consultadas.
+- [x] Gráfico de historial propio.
+- [x] Indicadores de frescura.
+- [x] Fallback a datos cacheados.
+- [x] Panel de salud de la sincronización.
+- [x] Backups automáticos de SQLite.
+- [x] Retención de las 7 copias más recientes.
+- [x] Deduplicación diaria de cotizaciones.
+- [x] Scripts para programar la tarea diaria en Windows.
 
 **Criterio de salida:** la herramienta sigue siendo útil con el proveedor caído.
+
+**Resultados:**
+
+- `sync:daily` descubre sets nuevos, refresca los sets de los últimos 90 días y actualiza precios de las cartas vistas en los últimos 7 días.
+- Prueba real: 3 sets recientes refrescados, 332 cartas reindexadas y 50 cartas con precios actualizados.
+- La ficha incluye un gráfico de historial propio por variante y mercado.
+- El gráfico muestra un aviso de “acumulando historial” mientras haya menos de 2 observaciones.
+- Verificado con 7 observaciones de prueba en escritorio y a 320 px; los datos de prueba se eliminaron después.
+- El panel de salud muestra cartas, sets, fichas, precios, pendientes, antigüedad, cotizaciones, tamaño de la base y últimas sincronizaciones.
+- El backend conserva la última copia si el proveedor falla.
+- Se detectó que TCGdex puede devolver el mismo precio con timestamps distintos: se guarda una observación por día y métrica.
+- Compactación aplicada a la base local: 1.477 cotizaciones duplicadas eliminadas.
+- Una segunda sincronización de la misma carta no incrementó el número de cotizaciones.
+- Base local tras compactar: 15.864 cartas, 2.671 cotizaciones y 9,2 MB.
+- `db:backup` crea copias con retención configurable; probado con retención 7.
+- Scripts añadidos: `scripts/tarea-diaria.ps1` y `scripts/registrar-tarea.ps1`.
+- La tarea de Windows no se ha registrado automáticamente; se activa con `bun run tarea:instalar`.
+- `bun test`: 15 tests, 0 fallos.
+- `bun run build` correcto.
 
 ### Fase 4 — Pulido y documentación
 
@@ -314,6 +340,7 @@ Así `pokemon` encuentra `Pokémon` y `pikachu` encuentra `Pikachu`.
 | `GET /api/health` | Estado del servidor, base de datos y última sync |
 | `GET /api/sets` | Lista de sets con contadores y fechas |
 | `GET /api/cards?q=&set=&rarity=&type=&legal=&variant=&page=1` | Búsqueda paginada |
+| `GET /api/cards/facets` | Rarezas, tipos y variantes para los filtros |
 | `GET /api/cards/:id` | Ficha completa con variantes y últimos precios |
 | `GET /api/cards/:id/prices?market=cardmarket&variant=normal&days=90` | Serie histórica propia |
 
@@ -374,3 +401,14 @@ Reglas:
 - Se verifica en claro/oscuro y en 1000, 360 y 320 px.
 - Se corrigen warnings de claves de React; consola limpia.
 - **Fase 2 completada.** Próximo paso: Fase 3 (historial y resiliencia).
+- Se añade la sync diaria con descubrimiento de sets nuevos y refresco de sets recientes.
+- Se añade el gráfico de historial propio por variante y mercado.
+- Se añade el panel de salud con contadores, frescura y últimas sincronizaciones.
+- Se amplía `/api/health` con pendientes, fichas antiguas, precios y tamaño de la base.
+- Se añade retención de backups y scripts para el Programador de tareas.
+- Se prueba `sync:daily`: 3 sets recientes y 50 cartas con precios.
+- Se detectan duplicados por timestamps del proveedor y se añade deduplicación diaria.
+- Se compactan 1.477 cotizaciones duplicadas en la base local.
+- Se prueba el backup con retención 7.
+- Se verifica el gráfico con datos de prueba y se eliminan después.
+- **Fase 3 completada.** Próximo paso: Fase 4 (pulido y documentación).

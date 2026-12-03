@@ -6,6 +6,7 @@ import {
   normalizeSet,
 } from './normalize.js';
 import {
+  compactPriceQuotes,
   getCardRow,
   getRecentCardIds,
   purgePocketSets,
@@ -53,6 +54,8 @@ export async function syncCatalog({
   setIds = null,
   pauseMs = 250,
   includePocket = false,
+  onlyNew = false,
+  recentDays = 0,
   onProgress = null,
 } = {}) {
   const runId = startRun(db, 'catalog');
@@ -60,6 +63,7 @@ export async function syncCatalog({
     setsSeen: 0,
     setsSynced: 0,
     setsSkipped: 0,
+    setsKnown: 0,
     pocketPurged: 0,
     cardsSynced: 0,
     errors: [],
@@ -81,6 +85,22 @@ export async function syncCatalog({
       selected = sets.filter((set) => allowed.has(set.id));
     } else if (setLimit) {
       selected = sets.slice(0, setLimit);
+    } else if (onlyNew) {
+      const known = new Set(db.query('SELECT id FROM sets').all().map((row) => row.id));
+      const recent =
+        recentDays > 0
+          ? new Set(
+              db
+                .query('SELECT id FROM sets WHERE release_date >= ?')
+                .all(
+                  new Date(Date.now() - Number(recentDays) * 86_400_000).toISOString()
+                )
+                .map((row) => row.id)
+            )
+          : new Set();
+
+      selected = sets.filter((set) => !known.has(set.id) || recent.has(set.id));
+      stats.setsKnown = sets.length - selected.length;
     }
 
     for (const setSummary of selected) {
@@ -168,12 +188,13 @@ export async function syncPrices({
   db = getDb(),
   cardIds = null,
   limit = 50,
+  days = 7,
   pauseMs = 250,
   onProgress = null,
 } = {}) {
   const runId = startRun(db, 'prices');
-  const ids = cardIds?.length ? cardIds : getRecentCardIds(db, limit);
-  const stats = { requested: ids.length, synced: 0, errors: [] };
+  const ids = cardIds?.length ? cardIds : getRecentCardIds(db, limit, days);
+  const stats = { requested: ids.length, synced: 0, compacted: 0, errors: [] };
 
   try {
     for (const cardId of ids) {
@@ -194,6 +215,7 @@ export async function syncPrices({
       if (pauseMs > 0) await sleep(pauseMs);
     }
 
+    stats.compacted = compactPriceQuotes(db);
     finishRun(db, runId, stats.errors.length > 0 ? 'partial' : 'ok', stats);
     return stats;
   } catch (error) {
@@ -203,8 +225,16 @@ export async function syncPrices({
 }
 
 export async function syncDaily(options = {}) {
-  const catalog = await syncCatalog(options);
-  const prices = await syncPrices({ ...options, limit: options.priceLimit ?? 50 });
+  const catalog = await syncCatalog({
+    ...options,
+    onlyNew: true,
+    recentDays: options.recentDays ?? 90,
+  });
+  const prices = await syncPrices({
+    ...options,
+    limit: options.priceLimit ?? 50,
+    days: options.priceDays ?? 7,
+  });
 
   return { catalog, prices };
 }

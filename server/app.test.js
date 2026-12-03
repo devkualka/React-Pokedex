@@ -40,7 +40,8 @@ describe('API de cartas', () => {
     const body = await response.json();
 
     expect(response.status).toBe(200);
-    expect(body.status).toBe('ok');
+    expect(body.status).toBe('empty');
+    expect(body.lastSync).toBeNull();
     expect(body.cards).toBe(1);
     expect(body.sets).toBe(1);
     expect(body.quotes).toBeGreaterThan(0);

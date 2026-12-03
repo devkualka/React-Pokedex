@@ -3,10 +3,11 @@ import { getCardIdsBySet } from '../services/catalog.js';
 import { syncPrices } from '../services/sync.js';
 
 function parseArgs(argv) {
-  const options = { limit: 50, setId: null, pauseMs: 250, cardIds: [] };
+  const options = { limit: 50, days: 7, setId: null, pauseMs: 250, cardIds: [] };
 
   for (const arg of argv) {
     if (arg.startsWith('--limit=')) options.limit = Number(arg.slice('--limit='.length));
+    if (arg.startsWith('--days=')) options.days = Number(arg.slice('--days='.length));
     if (arg.startsWith('--set=')) options.setId = arg.slice('--set='.length);
     if (arg.startsWith('--pause=')) options.pauseMs = Number(arg.slice('--pause='.length));
     if (!arg.startsWith('--')) options.cardIds.push(arg);
@@ -35,6 +36,7 @@ try {
     db,
     cardIds: cardIds.length > 0 ? cardIds : null,
     limit: options.limit,
+    days: options.days,
     pauseMs: options.pauseMs,
     onProgress: ({ cardId, stats: progress }) => {
       console.log(`[${progress.synced}/${progress.requested}] ${cardId}`);
@@ -43,6 +45,7 @@ try {
 
   console.log('');
   console.log(`Cartas actualizadas: ${stats.synced}/${stats.requested}`);
+  console.log(`Cotizaciones duplicadas compactadas: ${stats.compacted}`);
   console.log(`Errores: ${stats.errors.length}`);
 
   if (stats.errors.length > 0) {

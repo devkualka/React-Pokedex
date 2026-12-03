@@ -17,10 +17,10 @@ try {
 
   console.log('');
   console.log(
-    `Catálogo: ${result.catalog.setsSynced}/${result.catalog.setsSeen} sets, ${result.catalog.cardsSynced} cartas`
+    `Catálogo: ${result.catalog.setsSynced} sets nuevos/actualizados, ${result.catalog.setsKnown ?? 0} ya conocidos, ${result.catalog.cardsSynced} cartas`
   );
   console.log(
-    `Precios: ${result.prices.synced}/${result.prices.requested} cartas actualizadas`
+    `Precios: ${result.prices.synced}/${result.prices.requested} cartas actualizadas · ${result.prices.compacted} duplicados compactados`
   );
 } catch (error) {
   console.error(error);

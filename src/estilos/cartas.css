@@ -582,6 +582,298 @@
   }
 }
 
+/* Panel de salud de datos */
+.cartas-salud {
+  background: var(--superficie);
+  border: 3px solid var(--borde);
+  border-radius: 16px;
+  box-shadow: 0 5px 0 var(--sombra-dura);
+}
+
+.cartas-salud > summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  list-style: none;
+  color: var(--texto);
+  cursor: pointer;
+  user-select: none;
+}
+
+.cartas-salud > summary::-webkit-details-marker {
+  display: none;
+}
+
+.cartas-salud > summary strong {
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.cartas-salud-resumen {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  color: var(--texto-suave);
+  font-size: 0.74rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cartas-salud-flecha {
+  color: var(--texto-suave);
+  font-size: 0.8rem;
+  transition: transform 0.15s ease;
+}
+
+.cartas-salud[open] .cartas-salud-flecha {
+  transform: rotate(180deg);
+}
+
+.cartas-salud-punto {
+  flex: 0 0 auto;
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--gris);
+}
+
+.cartas-salud-punto.ok {
+  background: #26b467;
+}
+
+.cartas-salud-punto.parcial {
+  background: #e0a800;
+}
+
+.cartas-salud-punto.error {
+  background: #d64545;
+}
+
+.cartas-salud-punto.vacio {
+  background: var(--gris);
+}
+
+.cartas-salud-cuerpo {
+  padding: 0 14px 14px;
+  border-top: 1px dashed var(--borde-suave);
+}
+
+.cartas-salud-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(115px, 1fr));
+  gap: 7px;
+  padding-top: 12px;
+}
+
+.cartas-salud-grid > div {
+  padding: 8px 10px;
+  background: var(--campo);
+  border: 2px solid var(--borde);
+  border-radius: 9px;
+}
+
+.cartas-salud-grid span {
+  display: block;
+  color: var(--gris);
+  font-size: 0.6rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.cartas-salud-grid strong {
+  display: block;
+  margin-top: 2px;
+  color: var(--texto);
+  font-size: 0.95rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.cartas-salud-sync {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  padding: 9px 10px;
+  background: var(--superficie-alta);
+  border: 2px solid var(--borde);
+  border-radius: 9px;
+}
+
+.cartas-salud-sync p {
+  flex: 1;
+  min-width: 160px;
+  margin: 0;
+  color: var(--texto-suave);
+  font-size: 0.76rem;
+}
+
+.cartas-salud-sync small {
+  width: 100%;
+  color: var(--texto-suave);
+  font-size: 0.68rem;
+}
+
+.cartas-salud-sync button,
+.cartas-salud-error button {
+  padding: 5px 10px;
+  background: var(--superficie);
+  border: 2px solid var(--borde);
+  border-radius: 7px;
+  color: var(--texto);
+  font-size: 0.7rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.cartas-salud-sync button:hover,
+.cartas-salud-error button:hover {
+  background: var(--amarillo);
+  color: var(--carbon);
+}
+
+.cartas-salud-estado {
+  padding: 3px 8px;
+  border: 2px solid currentColor;
+  border-radius: 999px;
+  font-size: 0.62rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.cartas-salud-estado.ok {
+  color: #1f8a4f;
+}
+
+.cartas-salud-estado.parcial {
+  color: #9a6b00;
+}
+
+.cartas-salud-estado.error {
+  color: #b03030;
+}
+
+.cartas-salud-estado.vacio {
+  color: var(--texto-suave);
+}
+
+.cartas-salud-historial {
+  margin-top: 12px;
+}
+
+.cartas-salud-historial h4 {
+  margin: 0 0 6px;
+  color: var(--rojo-texto);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.cartas-salud-historial ul {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cartas-salud-historial li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 7px;
+  background: var(--campo);
+  border: 1px solid var(--borde-suave);
+  border-radius: 6px;
+  color: var(--texto-suave);
+  font-size: 0.7rem;
+}
+
+.cartas-salud-historial li strong {
+  color: var(--texto);
+  font-size: 0.7rem;
+}
+
+.cartas-salud-historial li time {
+  margin-left: auto;
+  color: var(--gris);
+  font-size: 0.66rem;
+}
+
+.cartas-salud-nota {
+  margin: 10px 0 0;
+  color: var(--texto-suave);
+  font-size: 0.7rem;
+  line-height: 1.45;
+}
+
+.cartas-salud-nota code {
+  margin-left: 4px;
+  padding: 1px 5px;
+  background: var(--barra-fondo);
+  border-radius: 4px;
+  color: var(--texto);
+}
+
+.cartas-salud-error {
+  padding: 14px 0;
+  color: var(--texto-suave);
+  text-align: center;
+}
+
+/* Historial de precios en la ficha */
+.carta-historial-panel {
+  margin-top: 14px;
+  padding: 12px;
+  background: var(--superficie-alta);
+  border: 3px solid var(--borde);
+  border-radius: 16px;
+}
+
+.carta-historial-cabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.carta-historial-cabecera h3 {
+  margin: 0;
+  color: var(--rojo-texto);
+  font-size: 0.76rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.carta-historial-cabecera > span {
+  padding: 2px 8px;
+  background: var(--barra-fondo);
+  border-radius: 999px;
+  color: var(--texto-suave);
+  font-size: 0.62rem;
+  font-weight: 800;
+}
+
+.carta-historial-vacio {
+  margin: 0;
+  padding: 16px 10px;
+  color: var(--texto-suave);
+  font-size: 0.8rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.carta-historial-panel .apexcharts-tooltip {
+  font-size: 0.72rem;
+}
+
 @media (max-width: 520px) {
   .cartas-grid {
     grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));

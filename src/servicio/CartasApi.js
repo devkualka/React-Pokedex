@@ -79,6 +79,28 @@ export function obtenerFacetas() {
   return conCache(cacheFacetas, 'facetas', () => pedirJson(`${API_URL}/cards/facets`));
 }
 
+export function obtenerHistorialCarta(
+  id,
+  { market = '', variant = '', printingId = '', days = 365 } = {},
+  signal
+) {
+  const params = new URLSearchParams();
+
+  if (market) params.set('market', market);
+  if (variant) params.set('variant', variant);
+  if (printingId) params.set('printingId', String(printingId));
+  params.set('days', String(days));
+
+  return pedirJson(
+    `${API_URL}/cards/${encodeURIComponent(id)}/prices?${params.toString()}`,
+    signal
+  );
+}
+
+export function obtenerSalud() {
+  return pedirJson(`${API_URL}/health`);
+}
+
 export function limpiarCacheCartas() {
   cacheDetalles.clear();
   cacheSets.clear();

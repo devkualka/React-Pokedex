@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { obtenerDetalleCarta } from '../servicio/CartasApi';
+import Chart from 'react-apexcharts';
+import { obtenerDetalleCarta, obtenerHistorialCarta } from '../servicio/CartasApi';
 import {
   estadoDesdeFecha,
   formatearFecha,
@@ -23,6 +24,40 @@ const claseTipo = (tipo = '') =>
     .replace(/[\u0300-\u036f]/g, '')
     .replace(/\s+/g, '-');
 
+const METRICAS_CARDMARKET = ['trend', 'avg', 'trend-holo', 'avg-holo'];
+
+function construirSerieHistorial(quotes, mercado) {
+  if (!quotes.length) return { puntos: [], metrica: null };
+
+  const metrica =
+    mercado === 'cardmarket'
+      ? METRICAS_CARDMARKET.find((candidata) =>
+          quotes.some((quote) => quote.metric === candidata)
+        )
+      : quotes.find((quote) => quote.metric.endsWith('.marketPrice'))?.metric;
+
+  if (!metrica) return { puntos: [], metrica: null };
+
+  const porDia = new Map();
+
+  for (const quote of quotes) {
+    if (quote.metric !== metrica) continue;
+
+    const fecha = new Date(quote.sourceUpdatedAt);
+    if (Number.isNaN(fecha.getTime())) continue;
+
+    porDia.set(fecha.toISOString().slice(0, 10), {
+      x: fecha.getTime(),
+      y: Number(quote.value),
+    });
+  }
+
+  return {
+    puntos: [...porDia.values()].sort((a, b) => a.x - b.x),
+    metrica,
+  };
+}
+
 const CartaModal = ({ cardId, resumen, onClose }) => {
   const [detalle, setDetalle] = useState(null);
   const [cargando, setCargando] = useState(true);
@@ -30,6 +65,8 @@ const CartaModal = ({ cardId, resumen, onClose }) => {
   const [varianteId, setVarianteId] = useState(null);
   const [mercado, setMercado] = useState('cardmarket');
   const [imagenRota, setImagenRota] = useState(false);
+  const [historial, setHistorial] = useState([]);
+  const [cargandoHistorial, setCargandoHistorial] = useState(false);
 
   const modalRef = useRef(null);
   const cerrarRef = useRef(null);
@@ -72,6 +109,35 @@ const CartaModal = ({ cardId, resumen, onClose }) => {
       activo = false;
     };
   }, [cardId]);
+
+  useEffect(() => {
+    if (!detalle || !varianteId || !mercado) {
+      setHistorial([]);
+      return;
+    }
+
+    const controller = new AbortController();
+    setCargandoHistorial(true);
+
+    obtenerHistorialCarta(
+      cardId,
+      { market: mercado, printingId: varianteId, days: 365 },
+      controller.signal
+    )
+      .then((datos) => {
+        if (controller.signal.aborted) return;
+        setHistorial(datos.quotes ?? []);
+        setCargandoHistorial(false);
+      })
+      .catch((fallo) => {
+        if (fallo.name === 'AbortError') return;
+        if (controller.signal.aborted) return;
+        setHistorial([]);
+        setCargandoHistorial(false);
+      });
+
+    return () => controller.abort();
+  }, [cardId, detalle, varianteId, mercado]);
 
   useEffect(() => {
     const overflowPrevio = document.body.style.overflow;
@@ -137,6 +203,65 @@ const CartaModal = ({ cardId, resumen, onClose }) => {
   const urlTcgplayer = tcgplayerRef
     ? `https://www.tcgplayer.com/product/${tcgplayerRef.id}`
     : null;
+
+  const { puntos: puntosHistorial, metrica: metricaHistorial } = construirSerieHistorial(
+    historial,
+    mercado
+  );
+  const monedaHistorial = mercado === 'cardmarket' ? 'EUR' : 'USD';
+  const temaOscuro = document.documentElement.dataset.theme === 'dark';
+  const estilos = getComputedStyle(document.documentElement);
+  const colorTexto = estilos.getPropertyValue('--texto-suave').trim() || '#8a8a94';
+  const colorGrid =
+    estilos.getPropertyValue('--borde-suave').trim() || 'rgba(128, 128, 128, 0.25)';
+  const nombreSerie =
+    mercado === 'cardmarket'
+      ? 'Cardmarket · tendencia'
+      : `TCGplayer · ${metricaHistorial?.split('.')[0] ?? 'mercado'}`;
+  const opcionesHistorial = {
+    chart: {
+      id: `historial-${cardId}-${varianteId}-${mercado}`,
+      toolbar: { show: false },
+      zoom: { enabled: false },
+      background: 'transparent',
+      foreColor: colorTexto,
+      fontFamily: "'Trebuchet MS', 'Segoe UI', sans-serif",
+      animations: { enabled: true },
+    },
+    colors: [mercado === 'cardmarket' ? '#e3350d' : '#4453d6'],
+    stroke: { curve: 'smooth', width: 2 },
+    fill: {
+      type: 'gradient',
+      gradient: {
+        shadeIntensity: 0.2,
+        opacityFrom: 0.35,
+        opacityTo: 0.03,
+        stops: [0, 90, 100],
+      },
+    },
+    dataLabels: { enabled: false },
+    markers: { size: 3 },
+    grid: { borderColor: colorGrid, strokeDashArray: 4 },
+    xaxis: {
+      type: 'datetime',
+      labels: {
+        datetimeUTC: false,
+        format: 'dd MMM',
+        style: { fontSize: '10px' },
+      },
+    },
+    yaxis: {
+      labels: {
+        formatter: (valor) => formatearMoneda(valor, monedaHistorial),
+        style: { fontSize: '10px' },
+      },
+    },
+    tooltip: {
+      theme: temaOscuro ? 'dark' : 'light',
+      x: { format: 'dd MMM yyyy' },
+      y: { formatter: (valor) => formatearMoneda(valor, monedaHistorial) },
+    },
+  };
 
   const cambiarVariante = (id) => {
     const siguiente = detalle.printings.find((item) => item.id === id);
@@ -420,6 +545,35 @@ const CartaModal = ({ cardId, resumen, onClose }) => {
                 <p className="carta-precios-aviso">
                   Precio de referencia, no tasación. La confianza del mapeo de la variante es{' '}
                   <strong>{printing?.confidence ?? 'desconocida'}</strong>.
+                </p>
+              </section>
+
+              <section className="carta-historial-panel" aria-label="Historial propio de precios">
+                <div className="carta-historial-cabecera">
+                  <h3>Historial propio</h3>
+                  <span>{puntosHistorial.length} observaciones</span>
+                </div>
+
+                {puntosHistorial.length >= 2 ? (
+                  <Chart
+                    options={opcionesHistorial}
+                    series={[{ name: nombreSerie, data: puntosHistorial }]}
+                    type="area"
+                    height={210}
+                  />
+                ) : (
+                  <p className="carta-historial-vacio">
+                    {cargandoHistorial
+                      ? 'Cargando historial…'
+                      : puntosHistorial.length === 1
+                        ? 'Acumulando historial: hay 1 observación propia. El sync diario añadirá una nueva cuando cambie el precio.'
+                        : 'Aún no hay observaciones propias para esta variante. El sync diario empezará a construir el historial.'}
+                  </p>
+                )}
+
+                <p className="carta-precios-nota">
+                  Solo observaciones guardadas en tu base de datos. Los agregados de 1/7/30 días
+                  del proveedor no se dibujan como serie diaria.
                 </p>
               </section>
 

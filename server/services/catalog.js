@@ -1,3 +1,4 @@
+import { statSync } from 'node:fs';
 import { getDb, nowIso } from '../db/index.js';
 import { parseJson } from './normalize.js';
 import {
@@ -226,6 +227,26 @@ export function upsertCardDetail(db, normalized) {
       }
 
       for (const quote of printing.quotes) {
+        const latest = db
+          .query(
+            `SELECT value, source_updated_at
+             FROM latest_price_quotes
+             WHERE printing_id = ? AND market = ? AND metric = ?`
+          )
+          .get(row.id, quote.market, quote.metric);
+
+        const sameDay =
+          latest &&
+          latest.source_updated_at?.slice(0, 10) === quote.sourceUpdatedAt.slice(0, 10);
+
+        if (
+          latest &&
+          sameDay &&
+          Number(latest.value) === Number(quote.value)
+        ) {
+          continue;
+        }
+
         db.query(
           `INSERT OR IGNORE INTO price_quotes (
             printing_id, provider, market, currency, condition, metric,
@@ -663,7 +684,21 @@ export function markViewed(db, cardId) {
   db.query('UPDATE cards SET last_viewed_at = ? WHERE id = ?').run(nowIso(), cardId);
 }
 
-export function getRecentCardIds(db, limit = 50) {
+export function getRecentCardIds(db, limit = 50, days = 7) {
+  if (days) {
+    const cutoff = new Date(Date.now() - Number(days) * 86_400_000).toISOString();
+
+    return db
+      .query(
+        `SELECT id FROM cards
+         WHERE last_viewed_at IS NOT NULL AND last_viewed_at >= ?
+         ORDER BY last_viewed_at DESC
+         LIMIT ?`
+      )
+      .all(cutoff, limit)
+      .map((row) => row.id);
+  }
+
   return db
     .query(
       `SELECT id FROM cards
@@ -687,6 +722,36 @@ export function getCardIdsBySet(db, setId, limit = 500) {
     .map((row) => row.id);
 }
 
+function mapSyncRun(row) {
+  if (!row) return null;
+
+  return {
+    id: row.id,
+    kind: row.kind,
+    provider: row.provider,
+    startedAt: row.started_at,
+    finishedAt: row.finished_at,
+    status: row.status,
+    stats: parseJson(row.stats_json, null),
+    error: row.error,
+  };
+}
+
+export function compactPriceQuotes(db) {
+  const result = db
+    .query(
+      `DELETE FROM price_quotes
+       WHERE id NOT IN (
+         SELECT MAX(id)
+         FROM price_quotes
+         GROUP BY printing_id, market, metric, substr(source_updated_at, 1, 10)
+       )`
+    )
+    .run();
+
+  return result.changes;
+}
+
 export function getStats(db = getDb()) {
   const cards = db.query('SELECT COUNT(*) AS count FROM cards').get()?.count ?? 0;
   const sets = db.query('SELECT COUNT(*) AS count FROM sets').get()?.count ?? 0;
@@ -695,9 +760,56 @@ export function getStats(db = getDb()) {
   const detailed = db
     .query('SELECT COUNT(*) AS count FROM cards WHERE detail_synced_at IS NOT NULL')
     .get()?.count ?? 0;
-  const lastSync = db
-    .query('SELECT * FROM sync_runs ORDER BY id DESC LIMIT 1')
-    .get() ?? null;
+  const pendingDetails = db
+    .query('SELECT COUNT(*) AS count FROM cards WHERE detail_synced_at IS NULL')
+    .get()?.count ?? 0;
 
-  return { cards, sets, printings, quotes, detailed, lastSync };
+  const staleCutoff = new Date(Date.now() - 7 * 86_400_000).toISOString();
+  const staleDetails = db
+    .query(
+      `SELECT COUNT(*) AS count FROM cards
+       WHERE detail_synced_at IS NOT NULL AND detail_synced_at < ?`
+    )
+    .get(staleCutoff)?.count ?? 0;
+
+  const cardsWithPrices = db
+    .query(
+      `SELECT COUNT(DISTINCT p.card_id) AS count
+       FROM printings p
+       JOIN price_quotes q ON q.printing_id = p.id`
+    )
+    .get()?.count ?? 0;
+
+  const recentSyncs = db
+    .query('SELECT * FROM sync_runs ORDER BY id DESC LIMIT 5')
+    .all()
+    .map(mapSyncRun);
+
+  const lastSync = recentSyncs[0] ?? null;
+
+  const dbPath = process.env.DB_PATH ?? 'data/pokedex.db';
+  let dbSizeBytes = null;
+
+  if (dbPath !== ':memory:') {
+    try {
+      dbSizeBytes = statSync(dbPath).size;
+    } catch {
+      dbSizeBytes = null;
+    }
+  }
+
+  return {
+    cards,
+    sets,
+    printings,
+    quotes,
+    detailed,
+    pendingDetails,
+    staleDetails,
+    cardsWithPrices,
+    lastSync,
+    recentSyncs,
+    dbSizeBytes,
+    status: lastSync?.status === 'error' ? 'degraded' : lastSync ? 'ok' : 'empty',
+  };
 }

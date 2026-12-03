@@ -44,6 +44,9 @@ try {
   console.log('');
   console.log(`Sets sincronizados: ${stats.setsSynced}/${stats.setsSeen}`);
   console.log(`Sets omitidos (TCG Pocket): ${stats.setsSkipped}`);
+  if (stats.setsKnown > 0) {
+    console.log(`Sets ya conocidos omitidos: ${stats.setsKnown}`);
+  }
   if (stats.pocketPurged > 0) {
     console.log(`Sets digitales eliminados: ${stats.pocketPurged}`);
   }

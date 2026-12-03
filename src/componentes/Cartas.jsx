@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import CartaModal from './CartaModal';
 import CartaTarjeta from './CartaTarjeta';
 import FiltrosCartas from './FiltrosCartas';
+import PanelSalud from './PanelSalud';
 import {
   POR_PAGINA_CARTAS,
   obtenerDetalleCarta,
@@ -231,6 +232,8 @@ const Cartas = () => {
         facetas={facetas}
         onLimpiar={limpiarFiltros}
       />
+
+      <PanelSalud />
 
       {hidratando && (
         <p className="cartas-hidratando" aria-live="polite">
