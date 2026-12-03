@@ -79,6 +79,41 @@
   border-radius: 999px;
 }
 
+.header-acciones {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tema-boton {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  background: rgba(0, 0, 0, 0.22);
+  border: 2px solid rgba(0, 0, 0, 0.35);
+  border-radius: 50%;
+  color: var(--amarillo-claro);
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.tema-boton svg {
+  width: 20px;
+  height: 20px;
+}
+
+.tema-boton:hover {
+  background: rgba(255, 255, 255, 0.18);
+  transform: rotate(-12deg);
+}
+
+.tema-boton:focus-visible {
+  outline: 3px solid var(--blanco);
+  outline-offset: 2px;
+}
+
 .tab {
   padding: 10px 20px;
   border: 0;
@@ -121,7 +156,7 @@
 
 .app-footer {
   padding: 12px;
-  border-top: 2px dashed rgba(34, 34, 36, 0.15);
+  border-top: 2px dashed var(--borde-suave);
   color: var(--gris);
   font-size: 0.75rem;
   text-align: center;
@@ -200,8 +235,58 @@
     font-size: 0.78rem;
   }
 
+  .header-acciones {
+    gap: 6px;
+  }
+
+  .tema-boton {
+    width: 34px;
+    height: 34px;
+  }
+
+  .tema-boton svg {
+    width: 17px;
+    height: 17px;
+  }
+
   .app-footer {
     display: none;
+  }
+}
+
+/* Cabecera extra compacta en teléfonos estrechos */
+@media (max-width: 380px) {
+  .app-header {
+    gap: 6px;
+    padding: 8px 10px;
+  }
+
+  .marca {
+    gap: 6px;
+  }
+
+  .marca h1 {
+    font-size: 0.9rem;
+  }
+
+  .tabs {
+    gap: 2px;
+    padding: 3px;
+  }
+
+  .tab {
+    padding: 7px 7px;
+    font-size: 0.7rem;
+  }
+
+  .tema-boton {
+    width: 30px;
+    height: 30px;
+  }
+
+  .tema-boton svg {
+    width: 15px;
+    height: 15px;
   }
 }
 

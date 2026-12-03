@@ -12,6 +12,61 @@
   --blanco: #fffdf7;
   --gris: #6b6b70;
   --sombra: 0 16px 40px rgba(34, 34, 36, 0.18);
+
+  /* Colores semánticos: los sobrescribe el tema oscuro */
+  --fondo: var(--crema);
+  --superficie: var(--blanco);
+  --superficie-alta: #ffffff;
+  --superficie-suave: rgba(255, 253, 247, 0.94);
+  --campo: #ffffff;
+  --texto: var(--carbon);
+  --texto-suave: var(--carbon-suave);
+  --borde: var(--carbon);
+  --borde-suave: rgba(34, 34, 36, 0.22);
+  --sombra-dura: rgba(34, 34, 36, 0.18);
+  --barra-fondo: rgba(34, 34, 36, 0.12);
+  --fondo-sprite: radial-gradient(circle at 50% 45%, #fff 0%, #f2efe2 70%, #e7e2d0 100%);
+  --rojo-texto: var(--rojo-oscuro);
+  --azul-texto: var(--azul-oscuro);
+  --puntos-fondo: rgba(59, 76, 202, 0.1);
+  --brillo-fondo: rgba(255, 203, 5, 0.12);
+
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --rojo: #d42c0f;
+  --rojo-oscuro: #8f1407;
+  --rojo-claro: #f05437;
+  --amarillo: #ffd21f;
+  --amarillo-claro: #ffe27a;
+  --azul: #4453d6;
+  --azul-oscuro: #2b3699;
+  --carbon: #101116;
+  --carbon-suave: #cbc6bb;
+  --crema: #0e1016;
+  --blanco: #fffdf7;
+  --gris: #a7a4af;
+  --sombra: 0 16px 40px rgba(0, 0, 0, 0.55);
+
+  --fondo: #0e1016;
+  --superficie: #191b24;
+  --superficie-alta: #22252f;
+  --superficie-suave: rgba(25, 27, 36, 0.95);
+  --campo: #10121a;
+  --texto: #f1ede2;
+  --texto-suave: #b9b5bf;
+  --borde: #4f5364;
+  --borde-suave: rgba(241, 237, 226, 0.18);
+  --sombra-dura: rgba(0, 0, 0, 0.55);
+  --barra-fondo: rgba(255, 255, 255, 0.14);
+  --fondo-sprite: radial-gradient(circle at 50% 45%, #eef2e2 0%, #d9e3ca 70%, #c4d0b2 100%);
+  --rojo-texto: #ff927b;
+  --azul-texto: #a9b3ff;
+  --puntos-fondo: rgba(169, 179, 255, 0.1);
+  --brillo-fondo: rgba(255, 210, 31, 0.06);
+
+  color-scheme: dark;
 }
 
 * {
@@ -23,14 +78,15 @@ body {
   min-height: 100vh;
   font-family: 'Trebuchet MS', 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell,
     'Helvetica Neue', sans-serif;
-  color: var(--carbon);
-  background-color: var(--crema);
+  color: var(--texto);
+  background-color: var(--fondo);
   background-image:
-    radial-gradient(circle at 1px 1px, rgba(59, 76, 202, 0.1) 1px, transparent 0),
-    linear-gradient(180deg, rgba(255, 203, 5, 0.12), transparent 320px);
+    radial-gradient(circle at 1px 1px, var(--puntos-fondo) 1px, transparent 0),
+    linear-gradient(180deg, var(--brillo-fondo), transparent 320px);
   background-size: 22px 22px, 100% 100%;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.25s ease, color 0.25s ease;
 }
 
 button,

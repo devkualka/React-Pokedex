@@ -16,7 +16,7 @@
 
 .lista-cabecera h2 {
   margin: 0;
-  color: var(--rojo-oscuro);
+  color: var(--rojo-texto);
   font-size: clamp(1.3rem, 2.5vw, 1.8rem);
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -43,9 +43,9 @@
   margin-top: 12px;
   padding: 9px 18px;
   background: var(--rojo);
-  border: 2px solid var(--carbon);
+  border: 2px solid var(--borde);
   border-radius: 9px;
-  box-shadow: 0 4px 0 var(--carbon);
+  box-shadow: 0 4px 0 var(--sombra-dura);
   color: var(--blanco);
   font-weight: 800;
   letter-spacing: 0.05em;
@@ -54,7 +54,7 @@
 }
 
 .estado-boton:active {
-  box-shadow: 0 1px 0 var(--carbon);
+  box-shadow: 0 1px 0 var(--sombra-dura);
   transform: translateY(3px);
 }
 
@@ -80,31 +80,33 @@
   justify-content: center;
   gap: 8px;
   padding: 10px 12px;
-  background: rgba(255, 253, 247, 0.96);
-  border: 3px solid var(--carbon);
+  background: var(--superficie-suave);
+  border: 3px solid var(--borde);
   border-radius: 14px;
-  box-shadow: 0 8px 20px rgba(34, 34, 36, 0.2);
+  box-shadow: 0 8px 20px var(--sombra-dura);
   backdrop-filter: blur(4px);
 }
 
 .paginacion button {
   padding: 8px 12px;
-  background: var(--blanco);
-  border: 2px solid var(--carbon);
+  background: var(--superficie);
+  border: 2px solid var(--borde);
   border-radius: 9px;
-  box-shadow: 0 3px 0 rgba(34, 34, 36, 0.25);
-  color: var(--carbon);
+  box-shadow: 0 3px 0 var(--sombra-dura);
+  color: var(--texto);
   font-weight: 700;
   cursor: pointer;
-  transition: background 0.15s ease, transform 0.1s ease, box-shadow 0.1s ease;
+  transition: background 0.15s ease, color 0.15s ease, transform 0.1s ease,
+    box-shadow 0.1s ease;
 }
 
 .paginacion button:hover:not(:disabled) {
   background: var(--amarillo);
+  color: var(--carbon);
 }
 
 .paginacion button:active:not(:disabled) {
-  box-shadow: 0 1px 0 rgba(34, 34, 36, 0.25);
+  box-shadow: 0 1px 0 var(--sombra-dura);
   transform: translateY(2px);
 }
 
@@ -121,7 +123,7 @@
 
 .paginacion span {
   padding: 0 6px;
-  color: var(--carbon);
+  color: var(--texto);
   font-size: 0.85rem;
   font-weight: 800;
   white-space: nowrap;

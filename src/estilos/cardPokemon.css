@@ -6,10 +6,10 @@
   gap: 8px;
   width: 100%;
   padding: 14px 12px 12px;
-  background: var(--blanco);
-  border: 3px solid var(--carbon);
+  background: var(--superficie);
+  border: 3px solid var(--borde);
   border-radius: 16px;
-  box-shadow: 0 5px 0 rgba(34, 34, 36, 0.18);
+  box-shadow: 0 5px 0 var(--sombra-dura);
   color: inherit;
   font: inherit;
   text-align: center;
@@ -28,12 +28,12 @@
 }
 
 .card:hover {
-  box-shadow: 0 9px 0 rgba(34, 34, 36, 0.18);
+  box-shadow: 0 9px 0 var(--sombra-dura);
   transform: translateY(-4px);
 }
 
 .card:active {
-  box-shadow: 0 3px 0 rgba(34, 34, 36, 0.18);
+  box-shadow: 0 3px 0 var(--sombra-dura);
   transform: translateY(-1px);
 }
 
@@ -46,7 +46,7 @@
   position: absolute;
   top: 14px;
   left: 12px;
-  color: var(--azul);
+  color: var(--azul-texto);
   font-size: 0.7rem;
   font-weight: 800;
   letter-spacing: 0.05em;
@@ -55,7 +55,7 @@
 .card-nombre {
   display: block;
   margin: 18px 0 0;
-  color: var(--carbon);
+  color: var(--texto);
   font-size: 1rem;
   text-transform: capitalize;
 }
@@ -65,7 +65,7 @@
   place-items: center;
   width: 100%;
   aspect-ratio: 1;
-  background: radial-gradient(circle at 50% 45%, #fff 0%, #f2efe2 70%, #e7e2d0 100%);
+  background: var(--fondo-sprite);
   border-radius: 12px;
 }
 
@@ -80,7 +80,7 @@
   width: 50%;
   aspect-ratio: 1;
   border-radius: 50%;
-  background: rgba(34, 34, 36, 0.08);
+  background: var(--barra-fondo);
   animation: pulso 1.2s ease-in-out infinite;
 }
 

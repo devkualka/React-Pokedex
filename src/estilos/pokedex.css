@@ -116,7 +116,7 @@
   justify-content: center;
   min-height: 42px;
   padding: 6px 12px;
-  background: var(--blanco);
+  background: var(--superficie);
   border: 3px solid var(--carbon);
   border-radius: 12px;
   box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.08);
@@ -124,7 +124,7 @@
 
 .input h2 {
   margin: 0;
-  color: var(--azul-oscuro);
+  color: var(--azul-texto);
   font-size: 1.15rem;
   letter-spacing: 0.02em;
   text-transform: capitalize;
@@ -132,10 +132,10 @@
 
 .descripcion {
   padding: 10px 12px;
-  background: rgba(255, 253, 247, 0.92);
+  background: var(--superficie-suave);
   border: 3px solid var(--carbon);
   border-radius: 12px;
-  color: var(--carbon);
+  color: var(--texto);
 }
 
 .habilidades {
@@ -152,7 +152,7 @@
   justify-content: space-between;
   gap: 8px;
   padding: 2px 0;
-  border-bottom: 1px dotted rgba(34, 34, 36, 0.25);
+  border-bottom: 1px dotted var(--borde-suave);
   font-size: 0.8rem;
   text-transform: capitalize;
 }
@@ -168,7 +168,7 @@
 .descripcion strong {
   display: block;
   margin-top: 6px;
-  color: var(--rojo-oscuro);
+  color: var(--rojo-texto);
   font-size: 0.82rem;
   text-align: center;
 }
@@ -324,7 +324,7 @@
   flex-direction: column;
   gap: 10px;
   padding: 12px;
-  background: rgba(255, 253, 247, 0.95);
+  background: var(--superficie-suave);
   border: 3px solid var(--carbon);
   border-radius: 14px;
 }
@@ -342,10 +342,10 @@
 
 .buscadorNombre {
   padding: 8px 10px;
-  background: #fff;
-  border: 2px solid var(--carbon);
+  background: var(--campo);
+  border: 2px solid var(--borde);
   border-radius: 9px;
-  color: var(--carbon);
+  color: var(--texto);
   letter-spacing: normal;
   text-transform: none;
 }
