@@ -1,6 +1,74 @@
 .card {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-around;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 12px 12px;
+  background: var(--blanco);
+  border: 3px solid var(--carbon);
+  border-radius: 16px;
+  box-shadow: 0 5px 0 rgba(34, 34, 36, 0.18);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 8px;
+  background: var(--rojo);
+  border-radius: 12px 12px 0 0;
+}
+
+.card:hover {
+  box-shadow: 0 9px 0 rgba(34, 34, 36, 0.18);
+  transform: translateY(-4px);
+}
+
+.card-id {
+  position: absolute;
+  top: 14px;
+  left: 12px;
+  color: var(--azul);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+}
+
+.card h3 {
+  margin: 18px 0 0;
+  color: var(--carbon);
+  font-size: 1rem;
+  text-transform: capitalize;
+}
+
+.card-imagen {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 1;
+  background: radial-gradient(circle at 50% 45%, #fff 0%, #f2efe2 70%, #e7e2d0 100%);
+  border-radius: 12px;
+}
+
+.card-imagen img {
+  width: 90%;
+  height: 90%;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+
+.card-placeholder {
+  width: 50%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: rgba(34, 34, 36, 0.08);
+  animation: pulso 1.2s ease-in-out infinite;
+}
+
+@keyframes pulso {
+  50% {
+    opacity: 0.45;
+  }
 }

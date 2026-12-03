@@ -1,13 +1,43 @@
+:root {
+  --rojo: #e3350d;
+  --rojo-oscuro: #b71c0c;
+  --rojo-claro: #ff5a3c;
+  --amarillo: #ffcb05;
+  --amarillo-claro: #ffe066;
+  --azul: #3b4cca;
+  --azul-oscuro: #1f2a7a;
+  --carbon: #222224;
+  --carbon-suave: #3a3a3f;
+  --crema: #f7f3e8;
+  --blanco: #fffdf7;
+  --gris: #6b6b70;
+  --sombra: 0 16px 40px rgba(34, 34, 36, 0.18);
+}
+
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  min-height: 100vh;
+  font-family: 'Trebuchet MS', 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell,
+    'Helvetica Neue', sans-serif;
+  color: var(--carbon);
+  background-color: var(--crema);
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(59, 76, 202, 0.1) 1px, transparent 0),
+    linear-gradient(180deg, rgba(255, 203, 5, 0.12), transparent 320px);
+  background-size: 22px 22px, 100% 100%;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
+button,
+input {
+  font: inherit;
+}
+
 code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
 }

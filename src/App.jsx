@@ -1,12 +1,52 @@
-import Pokedex from "./componentes/Pokedex";
-import ListaPokemon from "./componentes/ListaPokemon";
-import './App.css'
+import { useState } from 'react';
+import Pokedex from './componentes/Pokedex';
+import ListaPokemon from './componentes/ListaPokemon';
+import './App.css';
+
+const VISTAS = [
+  { id: 'pokedex', etiqueta: 'Pokédex' },
+  { id: 'lista', etiqueta: 'Lista Pokémon' },
+];
+
 function App() {
+  const [vista, setVista] = useState('pokedex');
+
   return (
-      <div className="App">
-        <Pokedex />
-        <ListaPokemon />
-      </div>
+    <div className="App">
+      <header className="app-header">
+        <div className="marca">
+          <span className="pokeball" aria-hidden="true">
+            <span className="pokeball-centro" />
+          </span>
+          <div>
+            <h1>Pokédex</h1>
+            <p>Explora y descubre Pokémon</p>
+          </div>
+        </div>
+
+        <nav className="tabs" aria-label="Secciones de la aplicación">
+          {VISTAS.map(({ id, etiqueta }) => (
+            <button
+              key={id}
+              type="button"
+              className={`tab ${vista === id ? 'activo' : ''}`}
+              aria-current={vista === id ? 'page' : undefined}
+              onClick={() => setVista(id)}
+            >
+              {etiqueta}
+            </button>
+          ))}
+        </nav>
+      </header>
+
+      <main className="app-main">
+        {vista === 'pokedex' ? <Pokedex /> : <ListaPokemon />}
+      </main>
+
+      <footer className="app-footer">
+        Datos obtenidos de PokéAPI · Hecho con React y Vite
+      </footer>
+    </div>
   );
 }
 

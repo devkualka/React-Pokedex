@@ -1,17 +1,31 @@
-.pantalla{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-    height: 100%;
-    overflow: hidden;
+.pantalla {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 35%, #fdfbf2 0%, #e8f0d8 65%, #d7e3c0 100%);
+  border-radius: 10px;
 }
-.pantalla-carga{
-    width: 100%;
-    height: 100%;
+
+.pantalla-carga {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background: #e8f0d8;
+  border-radius: 10px;
 }
-.foto{
-    width: 360px;
-    height: 270px;
+
+.foto {
+  width: 100%;
+  height: 100%;
+  padding: 8px;
+  object-fit: contain;
+}
+
+.pantalla-carga .foto {
+  padding: 32px;
 }
