@@ -4,7 +4,7 @@ Registro vivo del progreso del módulo de cartas reales de Pokémon TCG, sus var
 
 - **Rama:** `feature/cartas-precios`
 - **Inicio:** 2026-12-03
-- **Estado:** Fases 0–4 completadas (2026-12-03). Listo para revisión y fusión.
+- **Estado:** Fases 0–5 completadas (2026-12-03). Listo para revisión y fusión.
 - **Base:** `main` (`8759b4f`)
 
 > Actualizar este archivo al terminar cada tarea. Marcar casillas, anotar hallazgos y dejar claro el siguiente paso.
@@ -345,6 +345,29 @@ Así `pokemon` encuentra `Pokémon` y `pikachu` encuentra `Pikachu`.
 - `bun run build` correcto.
 - **Fase 4 completada.** El módulo queda listo para revisión y fusión.
 
+### Fase 5 — Suite de tests
+
+**Estado:** COMPLETADA — 2026-12-03
+
+- [x] Tests de normalización, precios y catálogo.
+- [x] Tests de sincronización con proveedor simulado.
+- [x] Tests de la API: salud, filtros, sets, historial y deduplicación.
+- [x] Configurar Vitest con jsdom y Testing Library.
+- [x] Tests de servicios del frontend.
+- [x] Tests de tarjetas, filtros, modal, panel de salud y página de cartas.
+- [x] Scripts `test`, `test:backend`, `test:ui` y `test:watch`.
+
+**Resultados:**
+
+- **38 tests de backend** con `bun test`: normalización, precios, catálogo, sincronización, API y fallback.
+- **32 tests de frontend** con Vitest: formato, tarjetas, filtros, modal, panel, página de cartas y cliente API.
+- **70 tests en total, 0 fallos.**
+- `bun run test` ejecuta toda la suite.
+- La sincronización se prueba con un proveedor falso, sin llamadas reales a TCGdex.
+- Se cubre la conservación de datos cuando el proveedor falla y la deduplicación de cotizaciones.
+
+**Criterio de salida:** suite automatizada que cubre backend, frontend y flujo de sincronización.
+
 ---
 
 ## 6. API interna prevista
@@ -433,3 +456,8 @@ Reglas:
 - Se actualiza README con uso, backend, sincronización, backups, fuentes y limitaciones.
 - Se actualizan las capturas de inicio, lista, cartas y detalle.
 - **Fase 4 completada.** El módulo queda listo para revisión y fusión.
+- Se añaden tests unitarios de precios, catálogo y sincronización con proveedor simulado.
+- Se configura Vitest con jsdom y Testing Library.
+- Se añaden tests de tarjetas, filtros, modal, panel de salud, página de cartas y cliente API.
+- Se separan los scripts `test:backend` y `test:ui`; `test` ejecuta ambos.
+- **70 tests en total, 0 fallos.**

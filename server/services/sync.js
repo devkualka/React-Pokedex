@@ -49,6 +49,7 @@ export function stripCardPrefix(cardId) {
 
 export async function syncCatalog({
   db = getDb(),
+  provider = tcgdex,
   language = 'es',
   setLimit = null,
   setIds = null,
@@ -75,7 +76,7 @@ export async function syncCatalog({
       stats.pocketPurged = purged.sets;
     }
 
-    const sets = await tcgdex.listSets(language);
+    const sets = await provider.listSets(language);
     stats.setsSeen = sets.length;
 
     let selected = sets;
@@ -110,7 +111,7 @@ export async function syncCatalog({
       }
 
       try {
-        const rawSet = await tcgdex.getSet(setSummary.id, language);
+        const rawSet = await provider.getSet(setSummary.id, language);
 
         if (!includePocket && rawSet.serie?.id === 'tcgp') {
           stats.setsSkipped += 1;
@@ -158,16 +159,16 @@ export async function syncCatalog({
 
 export async function syncCardDetail(
   cardId,
-  { db = getDb(), language = 'es', pauseMs = 0 } = {}
+  { db = getDb(), provider = tcgdex, language = 'es', pauseMs = 0 } = {}
 ) {
   const rawId = stripCardPrefix(cardId);
-  const rawCard = await tcgdex.getCard(rawId, language);
+  const rawCard = await provider.getCard(rawId, language);
 
   let fallbackImage = null;
 
   if (!rawCard.image) {
     try {
-      const english = await tcgdex.getCard(rawId, 'en');
+      const english = await provider.getCard(rawId, 'en');
       if (english.image) {
         fallbackImage = { base: english.image, language: 'en' };
       }
@@ -186,6 +187,7 @@ export async function syncCardDetail(
 
 export async function syncPrices({
   db = getDb(),
+  provider = tcgdex,
   cardIds = null,
   limit = 50,
   days = 7,
@@ -199,7 +201,7 @@ export async function syncPrices({
   try {
     for (const cardId of ids) {
       try {
-        await syncCardDetail(cardId, { db });
+        await syncCardDetail(cardId, { db, provider });
         stats.synced += 1;
 
         if (onProgress) {
@@ -248,7 +250,7 @@ export function isDetailStale(card, maxAgeHours = 12) {
 
 export async function ensureCardDetail(
   cardId,
-  { db = getDb(), maxAgeHours = 12, force = false } = {}
+  { db = getDb(), provider = tcgdex, maxAgeHours = 12, force = false } = {}
 ) {
   const row = getCardRow(db, cardId);
 
@@ -257,7 +259,7 @@ export async function ensureCardDetail(
   }
 
   try {
-    await syncCardDetail(cardId, { db });
+    await syncCardDetail(cardId, { db, provider });
   } catch (error) {
     if (row) {
       // El proveedor falló, pero conservamos la última copia disponible.

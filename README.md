@@ -76,9 +76,22 @@ bun run dev
 | `bun run db:backup` | Crea una copia de seguridad de SQLite |
 | `bun run db:purge-pocket` | Elimina sets digitales de Pokémon TCG Pocket |
 | `bun run tarea:instalar` | Registra la sync diaria y el backup en el Programador de tareas de Windows |
-| `bun run test` | Ejecuta los tests del backend |
+| `bun run test` | Ejecuta todos los tests: backend y frontend |
+| `bun run test:backend` | Ejecuta solo los tests del backend |
+| `bun run test:ui` | Ejecuta solo los tests de componentes y servicios |
+| `bun run test:watch` | Ejecuta Vitest en modo vigilancia |
 
 La tarea programada puede requerir permisos de administrador. Si prefieres ejecutarla manualmente, usa `scripts/tarea-diaria.ps1`.
+
+### Tests
+
+La suite cubre normalización de cartas, precios, catálogo, sincronización, API, componentes, filtros, modal, panel de salud y cliente de datos.
+
+```bash
+bun run test
+```
+
+Actualmente son **70 tests**: 38 de backend y 32 de frontend.
 
 ### Versión de producción
 
