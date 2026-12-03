@@ -1,0 +1,301 @@
+# Plan — Módulo de cartas y precios
+
+Registro vivo del progreso del módulo de cartas reales de Pokémon TCG, sus variantes y sus precios de mercado.
+
+- **Rama:** `feature/cartas-precios`
+- **Inicio:** 2026-12-03
+- **Estado:** Fase 0 en curso
+- **Base:** `main` (`8759b4f`)
+
+> Actualizar este archivo al terminar cada tarea. Marcar casillas, anotar hallazgos y dejar claro el siguiente paso.
+
+---
+
+## 1. Decisiones cerradas
+
+| Decisión | Valor |
+|---|---|
+| Fuente principal | TCGdex (gratis, sin API key) |
+| Fuente futura | Scrydex, solo si se necesitan grading o historial completo |
+| Mercados | Cardmarket EUR (principal) + TCGplayer USD (comparativo) |
+| Alcance v1 | Catálogo, búsqueda, ficha y precios |
+| Fuera de v1 | Watchlist, alertas, colección, grading y listings reales |
+| Ejecución | Local: React + Vite + Bun + Hono + SQLite |
+| Coste | 0 €/mes |
+| Idioma de la UI | Español |
+
+### Por qué no se usa `pokemontcg.io`
+
+La API clásica está deprecada: no acepta registros nuevos y las claves existentes dejarán de funcionar el **1 de marzo de 2027**. TCGdex cubre la necesidad actual sin coste y Scrydex queda como ruta de migración si hace falta más profundidad.
+
+---
+
+## 2. Alcance de la v1
+
+### Incluido
+
+- [ ] Tercera pestaña **Cartas** junto a Pokédex y Lista.
+- [ ] Catálogo completo descargado desde TCGdex.
+- [ ] Buscador por nombre con filtros por set, rareza, tipo, legalidad y variante.
+- [ ] Listado paginado de 24 cartas.
+- [ ] Ficha con imagen, datos, variantes y precios.
+- [ ] Precios de Cardmarket EUR y TCGplayer USD.
+- [ ] Fecha de actualización y aviso de datos antiguos.
+- [ ] Historial propio de precios desde el primer día.
+- [ ] Sincronización manual y tarea diaria.
+
+### Excluido de la v1
+
+- Watchlist y alertas de precio.
+- Colección personal y valoración del portafolio.
+- Cartas graduadas PSA/BGS/CGC.
+- Listados reales de vendedores.
+- Conversión automática EUR/USD.
+- Multiusuario, login o despliegue público.
+
+---
+
+## 3. Arquitectura
+
+```text
+React + Vite (3000)
+        │ /api
+        ▼
+Hono (3001, solo 127.0.0.1)
+        ├── CatalogService
+        ├── PricingService
+        ├── SyncService
+        └── SQLite  data/pokedex.db
+              │
+              └── Adaptador TCGdex
+```
+
+### Estructura prevista
+
+```text
+server/
+  index.js
+  db/
+    index.js
+    schema.sql
+  providers/
+    tcgdex.js
+  services/
+    catalog.js
+    pricing.js
+    sync.js
+  routes/
+    cards.js
+    sets.js
+    health.js
+  jobs/
+    sync-catalog.js
+    sync-prices.js
+    sync-daily.js
+    backup.js
+scripts/
+  dev.js
+data/            # gitignored
+backups/         # gitignored
+
+src/
+  servicio/CartasApi.js
+  componentes/Cartas.jsx
+  componentes/CartaModal.jsx
+  componentes/FiltrosCartas.jsx
+  estilos/cartas.css
+  estilos/cartaModal.css
+```
+
+### Dependencias nuevas
+
+- `hono`
+- `concurrently`
+- SQLite mediante `bun:sqlite` (incluido en Bun)
+
+### Scripts previstos
+
+```json
+{
+  "dev": "concurrently -k \"bun run dev:api\" \"bun run dev:web\"",
+  "dev:web": "vite",
+  "dev:api": "bun --watch server/index.js",
+  "sync:catalog": "bun run server/jobs/sync-catalog.js",
+  "sync:prices": "bun run server/jobs/sync-prices.js",
+  "sync:daily": "bun run server/jobs/sync-daily.js",
+  "db:backup": "bun run server/jobs/backup.js"
+}
+```
+
+---
+
+## 4. Modelo de datos
+
+### Catálogo
+
+| Tabla | Contenido |
+|---|---|
+| `sets` | id, serie, nombre, fecha, número de cartas, logo, símbolo, JSON bruto |
+| `cards` | id canónico, set, número local, nombre, categoría, rareza, tipos, HP, etapa, `dexId`, legalidad, marca de regulación, imagen, ilustrador, JSON bruto |
+| `printings` | carta, idioma, variante (`normal`, `reverse`, `holo`, `firstEdition`), base del precio |
+| `provider_refs` | proveedor, entidad, ID externo, confianza del mapeo |
+
+El ID canónico será `tcgdex:<id>`, por ejemplo `tcgdex:swsh3-136`.
+
+La identidad física real es el **printing**:
+
+```text
+carta + idioma + variante
+```
+
+### Precios
+
+`price_quotes` es **append-only**:
+
+```sql
+CREATE TABLE price_quotes (
+  id INTEGER PRIMARY KEY,
+  printing_id INTEGER NOT NULL REFERENCES printings(id),
+  market TEXT NOT NULL,           -- cardmarket | tcgplayer
+  currency TEXT NOT NULL,         -- EUR | USD
+  condition TEXT NOT NULL DEFAULT 'NM',
+  metric TEXT NOT NULL,           -- low, trend, avg7, market, ...
+  value REAL NOT NULL,
+  source_updated_at TEXT NOT NULL,
+  fetched_at TEXT NOT NULL,
+  raw_json TEXT,
+  UNIQUE (printing_id, market, metric, source_updated_at)
+);
+```
+
+Reglas:
+
+- Si `source_updated_at` no cambió, no se inserta nada.
+- Nunca se actualiza un precio antiguo: se añade una observación nueva.
+- Los agregados de 1/7/30 días se guardan como métricas separadas.
+- La UI consulta la última observación por `printing + market + metric`.
+
+### Búsqueda
+
+```sql
+CREATE VIRTUAL TABLE cards_fts USING fts5(
+  name, name_en, set_name, local_id,
+  tokenize = 'unicode61 remove_diacritics 2'
+);
+```
+
+Así `pokemon` encuentra `Pokémon` y `pikachu` encuentra `Pikachu`.
+
+---
+
+## 5. Fases
+
+### Fase 0 — Validación
+
+**Objetivo:** confirmar qué significa cada precio y qué limitaciones tiene TCGdex antes de escribir la integración.
+
+- [ ] Crear rama de trabajo.
+- [ ] Crear `PLAN.md`.
+- [ ] Identificar 10 cartas representativas de distintas eras.
+- [ ] Comparar precios en `/v2/es/` y `/v2/en/`.
+- [ ] Documentar variantes e IDs de Cardmarket/TCGplayer.
+- [ ] Validar imágenes `low` y `high`.
+- [ ] Medir latencia y errores con una tanda de peticiones.
+- [ ] Confirmar la etiqueta de precio: referencia de mercado o específico de idioma.
+- [ ] Escribir el ADR con las conclusiones.
+- [ ] Actualizar este plan con los hallazgos.
+
+**Criterio de salida:** existe un documento con la semántica de precios, el mapeo de variantes y las limitaciones conocidas.
+
+### Fase 1 — Backend y catálogo
+
+- [ ] Crear `server/` con Hono.
+- [ ] Configurar SQLite, WAL y claves foráneas.
+- [ ] Crear migraciones y esquema inicial.
+- [ ] Implementar adaptador TCGdex.
+- [ ] Normalizar sets, cartas, printings y precios.
+- [ ] Sembrar el catálogo completo.
+- [ ] Endpoints de sets, búsqueda, ficha y precios.
+- [ ] Tests del normalizador con fixtures reales.
+
+**Criterio de salida:** `/api/cards?q=pikachu` devuelve cartas normalizadas y precios de una carta concreta.
+
+### Fase 2 — UI de consulta
+
+- [ ] Añadir pestaña Cartas en `src/App.jsx`.
+- [ ] Ajustar la cabecera para que no desborde a 320 px.
+- [ ] Crear buscador con debounce y filtros.
+- [ ] Crear grid paginado de 24 cartas.
+- [ ] Crear ficha con variantes y mercados.
+- [ ] Mostrar frescura y estados de error.
+- [ ] Verificar tema claro/oscuro y responsive.
+
+**Criterio de salida:** se puede buscar, abrir una carta y comparar variantes y mercados.
+
+### Fase 3 — Historial y resiliencia
+
+- [ ] Sincronización diaria de sets recientes y cartas consultadas.
+- [ ] Gráfico de historial propio.
+- [ ] Indicadores de frescura.
+- [ ] Fallback a datos cacheados.
+- [ ] Panel de salud de la sincronización.
+- [ ] Backups automáticos de SQLite.
+
+**Criterio de salida:** la herramienta sigue siendo útil con el proveedor caído.
+
+### Fase 4 — Pulido y documentación
+
+- [ ] Tests de endpoints.
+- [ ] Revisión de accesibilidad.
+- [ ] Revisión responsive 320/360/768/1280.
+- [ ] Documentar fuentes y limitaciones en README.
+- [ ] Revisar build de producción.
+
+**Criterio de salida:** build correcto, sin errores de consola y con limitaciones documentadas.
+
+---
+
+## 6. API interna prevista
+
+| Endpoint | Uso |
+|---|---|
+| `GET /api/health` | Estado del servidor, base de datos y última sync |
+| `GET /api/sets` | Lista de sets con contadores y fechas |
+| `GET /api/cards?q=&set=&rarity=&type=&legal=&variant=&page=1` | Búsqueda paginada |
+| `GET /api/cards/:id` | Ficha completa con variantes y últimos precios |
+| `GET /api/cards/:id/prices?market=cardmarket&variant=normal&days=90` | Serie histórica propia |
+
+Reglas:
+
+- Paginación de 24.
+- Búsqueda con FTS5 y fallback a `LIKE`.
+- Últimos precios con `ROW_NUMBER()`.
+- Errores con `{ error, code, detail }`.
+- Sin endpoints de escritura en v1.
+
+---
+
+## 7. Riesgos
+
+| Riesgo | Mitigación |
+|---|---|
+| TCGdex no tiene SLA | Adaptador, caché, historial propio y fallback |
+| Precio mal mapeado a una rareza | Mostrar variante, confianza y fecha |
+| Precio no específico del idioma español | Etiquetar como referencia de mercado |
+| Cardmarket usa el mismo ID para normal/reverse | Marcar confianza baja y no presentarlo como exacto |
+| Rate limits o caídas | Concurrencia 4, backoff y circuit breaker |
+| Sets nuevos y rotaciones | Sync por diferencias y legalidad desde la API |
+| Pérdida de la base de datos | Backups diarios con `VACUUM INTO` |
+| Cambio de proveedor | Interfaz de adaptador y JSON bruto archivado |
+| Scope creep | v1 solo consulta y precios |
+
+---
+
+## 8. Bitácora
+
+### 2026-12-03
+
+- Se crea la rama `feature/cartas-precios`.
+- Se crea este `PLAN.md` como registro de progreso.
+- Se inicia la Fase 0: validación de TCGdex con cartas reales.
+- Próximo paso: ejecutar el spike de 10 cartas y escribir el ADR.
