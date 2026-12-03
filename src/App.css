@@ -11,8 +11,8 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
-  padding: 14px clamp(16px, 4vw, 40px);
+  gap: 18px;
+  padding: 10px clamp(14px, 3vw, 28px);
   background: linear-gradient(120deg, var(--rojo) 0%, var(--rojo-oscuro) 100%);
   border-bottom: 5px solid var(--carbon);
   box-shadow: 0 6px 20px rgba(34, 34, 36, 0.25);
@@ -28,7 +28,7 @@
 
 .marca h1 {
   margin: 0;
-  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-size: clamp(1.25rem, 2.4vw, 1.75rem);
   letter-spacing: 0.04em;
   text-transform: uppercase;
   text-shadow: 2px 2px 0 rgba(0, 0, 0, 0.25);
@@ -36,7 +36,7 @@
 
 .marca p {
   margin: 2px 0 0;
-  font-size: 0.75rem;
+  font-size: 0.7rem;
   color: var(--amarillo-claro);
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -45,8 +45,8 @@
 .pokeball {
   position: relative;
   flex: 0 0 auto;
-  width: 44px;
-  height: 44px;
+  width: 40px;
+  height: 40px;
   border: 3px solid var(--carbon);
   border-radius: 50%;
   background: linear-gradient(
@@ -112,34 +112,97 @@
   width: 100%;
   max-width: 1200px;
   margin: 0 auto;
-  padding: clamp(20px, 3vw, 36px) clamp(12px, 3vw, 24px) 48px;
+  padding: clamp(12px, 2vw, 24px) clamp(12px, 3vw, 24px) 24px;
 }
 
 .app-footer {
-  padding: 18px;
+  padding: 12px;
   border-top: 2px dashed rgba(34, 34, 36, 0.15);
   color: var(--gris);
-  font-size: 0.8rem;
+  font-size: 0.75rem;
   text-align: center;
+}
+
+@media (min-width: 901px) and (max-height: 860px) {
+  .app-header {
+    padding: 8px clamp(14px, 3vw, 28px);
+  }
+
+  .marca p {
+    display: none;
+  }
+
+  .pokeball {
+    width: 36px;
+    height: 36px;
+  }
+
+  .marca h1 {
+    font-size: 1.3rem;
+  }
+
+  .app-main {
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+
+  .app-footer {
+    display: none;
+  }
 }
 
 @media (max-width: 640px) {
   .app-header {
-    justify-content: center;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 8px 12px;
   }
 
   .marca {
-    width: 100%;
-    justify-content: center;
+    width: auto;
+    justify-content: flex-start;
+    gap: 8px;
+  }
+
+  .pokeball {
+    width: 30px;
+    height: 30px;
+  }
+
+  .pokeball-centro {
+    width: 10px;
+    height: 10px;
+    border-width: 2px;
+  }
+
+  .marca h1 {
+    font-size: 1rem;
+  }
+
+  .marca p {
+    display: none;
   }
 
   .tabs {
-    width: 100%;
-    justify-content: center;
+    width: auto;
+    gap: 4px;
+    padding: 4px;
   }
 
   .tab {
-    flex: 1;
-    padding: 10px 12px;
+    flex: none;
+    padding: 8px 10px;
+    font-size: 0.78rem;
+  }
+
+  .app-footer {
+    display: none;
+  }
+}
+
+@media (max-height: 780px) {
+  .app-footer {
+    display: none;
   }
 }

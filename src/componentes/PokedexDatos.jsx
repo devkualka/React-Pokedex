@@ -13,7 +13,7 @@ const PantallaDatos = ({ stats, name }) => {
       background: 'transparent',
     },
     xaxis: {
-      categories: ['HP', 'ATK', 'DEF', 'SP. ATK', 'SP. DEF', 'SPD'],
+      categories: ['HP', 'ATK', 'DEF', 'SP. A', 'SP. D', 'SPD'],
       labels: {
         style: {
           colors: '#f7f3e8',
@@ -86,7 +86,7 @@ const PantallaDatos = ({ stats, name }) => {
 
   return (
     <div className="pantalla-datos">
-      <Chart type="radar" options={options} series={series} height={380} />
+      <Chart type="radar" options={options} series={series} height="100%" />
     </div>
   );
 };
