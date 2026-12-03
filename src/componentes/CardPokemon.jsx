@@ -11,7 +11,8 @@ const CardPokemon = ({ pokemon, onAbrir }) => {
       type="button"
       className="card"
       onClick={(evento) => onAbrir(pokemon, evento.currentTarget)}
-      aria-label={`Ver datos de ${name}`}
+      aria-haspopup="dialog"
+      title={`Ver ficha de ${name}`}
     >
       <span className="card-id">#{String(id).padStart(3, '0')}</span>
       <span className="card-nombre">{name}</span>

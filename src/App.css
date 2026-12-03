@@ -255,6 +255,12 @@
 }
 
 /* Cabecera extra compacta en teléfonos estrechos */
+@media (max-width: 460px) {
+  .marca > div {
+    display: none;
+  }
+}
+
 @media (max-width: 380px) {
   .app-header {
     gap: 6px;

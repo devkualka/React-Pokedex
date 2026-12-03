@@ -96,9 +96,9 @@ const ListaPokemon = () => {
             type="button"
             onClick={() => irA(1)}
             disabled={pagina === 1 || cargando}
-            aria-label="Primera página"
+            aria-label="«« Primera página"
           >
-            ««
+            <span aria-hidden="true">««</span>
           </button>
           <button
             type="button"
@@ -121,9 +121,9 @@ const ListaPokemon = () => {
             type="button"
             onClick={() => irA(totalPaginas)}
             disabled={pagina === totalPaginas || cargando}
-            aria-label="Última página"
+            aria-label="»» Última página"
           >
-            »»
+            <span aria-hidden="true">»»</span>
           </button>
         </nav>
       )}

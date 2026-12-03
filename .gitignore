@@ -8,3 +8,11 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 bun-debug.log*
+data/
+backups/
+.env
+.env.*
+!.env.example
+*.db
+*.db-shm
+*.db-wal
