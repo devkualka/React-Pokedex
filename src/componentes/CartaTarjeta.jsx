@@ -38,7 +38,8 @@ const CartaTarjeta = ({ carta, onAbrir }) => {
     <button
       type="button"
       className="carta-card"
-      aria-label={`Ver datos de ${carta.name}`}
+      aria-haspopup="dialog"
+      title={`Ver ficha de ${carta.name}`}
       onClick={(evento) => onAbrir(carta, evento.currentTarget)}
     >
       <div className="carta-card-imagen">

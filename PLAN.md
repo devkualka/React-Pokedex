@@ -4,7 +4,7 @@ Registro vivo del progreso del módulo de cartas reales de Pokémon TCG, sus var
 
 - **Rama:** `feature/cartas-precios`
 - **Inicio:** 2026-12-03
-- **Estado:** Fase 0 completada (2026-12-03); Fase 1 completada (2026-12-03); Fase 2 completada (2026-12-03); Fase 3 completada (2026-12-03); Fase 4 pendiente
+- **Estado:** Fases 0–4 completadas (2026-12-03). Listo para revisión y fusión.
 - **Base:** `main` (`8759b4f`)
 
 > Actualizar este archivo al terminar cada tarea. Marcar casillas, anotar hallazgos y dejar claro el siguiente paso.
@@ -323,13 +323,27 @@ Así `pokemon` encuentra `Pokémon` y `pikachu` encuentra `Pikachu`.
 
 ### Fase 4 — Pulido y documentación
 
-- [ ] Tests de endpoints.
-- [ ] Revisión de accesibilidad.
-- [ ] Revisión responsive 320/360/768/1280.
-- [ ] Documentar fuentes y limitaciones en README.
-- [ ] Revisar build de producción.
+**Estado:** COMPLETADA — 2026-12-03
+
+- [x] Tests de endpoints.
+- [x] Revisión de accesibilidad.
+- [x] Revisión responsive 320/360/768/1280.
+- [x] Documentar fuentes y limitaciones en README.
+- [x] Revisar build de producción.
+- [x] Actualizar capturas de la aplicación.
 
 **Criterio de salida:** build correcto, sin errores de consola y con limitaciones documentadas.
+
+**Resultados:**
+
+- Tests ampliados a **19**, todos correctos: health, filtros, detalle de set, historial por variante y deduplicación.
+- Lighthouse: **100** en accesibilidad, buenas prácticas y SEO en Pokédex, Lista y Cartas; sin fallos.
+- Corregidos contraste del botón Buscar y nombres accesibles de tarjetas y paginación.
+- Responsive verificado en **320, 360, 768 y 1280 px**, sin desbordes.
+- README reescrito con uso, puesta en marcha, sincronización, backups, fuentes y limitaciones.
+- Capturas actualizadas: inicio, lista, catálogo de cartas y detalle de carta.
+- `bun run build` correcto.
+- **Fase 4 completada.** El módulo queda listo para revisión y fusión.
 
 ---
 
@@ -412,3 +426,10 @@ Reglas:
 - Se prueba el backup con retención 7.
 - Se verifica el gráfico con datos de prueba y se eliminan después.
 - **Fase 3 completada.** Próximo paso: Fase 4 (pulido y documentación).
+- Se amplían los tests a 19 casos, incluyendo deduplicación y detalle de sets.
+- Lighthouse: 100 en accesibilidad, buenas prácticas y SEO en las tres vistas, sin fallos.
+- Se corrige el contraste de los botones Buscar y los nombres accesibles de tarjetas y paginación en Pokédex, Lista y Cartas.
+- Se revisa el responsive en 320, 360, 768 y 1280 px.
+- Se actualiza README con uso, backend, sincronización, backups, fuentes y limitaciones.
+- Se actualizan las capturas de inicio, lista, cartas y detalle.
+- **Fase 4 completada.** El módulo queda listo para revisión y fusión.

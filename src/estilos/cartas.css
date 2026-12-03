@@ -86,7 +86,7 @@
 
 .cartas-buscador button {
   padding: 9px 18px;
-  background: var(--rojo);
+  background: var(--rojo-oscuro);
   border: 2px solid var(--borde);
   border-radius: 10px;
   box-shadow: 0 3px 0 var(--sombra-dura);
@@ -98,7 +98,7 @@
 }
 
 .cartas-buscador button:hover {
-  background: var(--rojo-oscuro);
+  background: var(--rojo);
 }
 
 .cartas-buscador button:active {

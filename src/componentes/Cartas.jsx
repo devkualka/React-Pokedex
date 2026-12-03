@@ -192,7 +192,7 @@ const Cartas = () => {
           <h2>Cartas</h2>
           <p>Precios de referencia de Cardmarket y TCGplayer.</p>
         </div>
-        <span>
+        <span aria-live="polite">
           {error
             ? 'Sin conexión'
             : datos.total
@@ -289,9 +289,9 @@ const Cartas = () => {
             type="button"
             onClick={() => irA(1)}
             disabled={pagina === 1 || cargando}
-            aria-label="Primera página"
+            aria-label="«« Primera página"
           >
-            ««
+            <span aria-hidden="true">««</span>
           </button>
           <button
             type="button"
@@ -314,9 +314,9 @@ const Cartas = () => {
             type="button"
             onClick={() => irA(totalPaginas)}
             disabled={pagina === totalPaginas || cargando}
-            aria-label="Última página"
+            aria-label="»» Última página"
           >
-            »»
+            <span aria-hidden="true">»»</span>
           </button>
         </nav>
       )}

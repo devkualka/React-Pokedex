@@ -45,6 +45,20 @@ describe('API de cartas', () => {
     expect(body.cards).toBe(1);
     expect(body.sets).toBe(1);
     expect(body.quotes).toBeGreaterThan(0);
+    expect(body.cardsWithPrices).toBe(1);
+    expect(body.pendingDetails).toBe(0);
+    expect(body.staleDetails).toBe(0);
+    expect(Array.isArray(body.recentSyncs)).toBe(true);
+  });
+
+  test('una segunda sincronización no duplica cotizaciones', () => {
+    const db = getDb();
+    const before = db.query('SELECT COUNT(*) AS count FROM price_quotes').get().count;
+
+    upsertCardDetail(db, normalizeCardDetail(fixture('furret-es.json')));
+
+    const after = db.query('SELECT COUNT(*) AS count FROM price_quotes').get().count;
+    expect(after).toBe(before);
   });
 
   test('busca por nombre y devuelve precios', async () => {
@@ -64,6 +78,14 @@ describe('API de cartas', () => {
 
     expect((await reverse.json()).total).toBe(1);
     expect((await holo.json()).total).toBe(0);
+  });
+
+  test('filtra por tipo y legalidad', async () => {
+    const type = await app.request('/api/cards?q=furret&type=Incolora');
+    const legal = await app.request('/api/cards?q=furret&legal=expanded');
+
+    expect((await type.json()).total).toBe(1);
+    expect((await legal.json()).total).toBe(1);
   });
 
   test('devuelve la ficha con variantes y ambos mercados', async () => {
@@ -99,6 +121,26 @@ describe('API de cartas', () => {
     expect(response.status).toBe(200);
     expect(body.quotes.length).toBeGreaterThan(0);
     expect(body.quotes.every((quote) => quote.market === 'cardmarket')).toBe(true);
+  });
+
+  test('filtra el historial por variante', async () => {
+    const response = await app.request(
+      '/api/cards/tcgdex%3Aswsh3-136/prices?market=tcgplayer&variant=reverse'
+    );
+    const body = await response.json();
+
+    expect(response.status).toBe(200);
+    expect(body.quotes.length).toBeGreaterThan(0);
+    expect(body.quotes.every((quote) => quote.variant === 'reverse')).toBe(true);
+  });
+
+  test('devuelve el detalle de un set', async () => {
+    const response = await app.request('/api/sets/swsh3');
+    const body = await response.json();
+
+    expect(response.status).toBe(200);
+    expect(body.id).toBe('swsh3');
+    expect(body.name).toBe('Oscuridad Incandescente');
   });
 
   test('lista sets con contadores', async () => {

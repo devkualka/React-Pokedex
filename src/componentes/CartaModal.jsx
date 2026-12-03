@@ -549,6 +549,14 @@ const CartaModal = ({ cardId, resumen, onClose }) => {
               </section>
 
               <section className="carta-historial-panel" aria-label="Historial propio de precios">
+                <p className="sr-only">
+                  {puntosHistorial.length > 0
+                    ? `Historial con ${puntosHistorial.length} observaciones. Último valor: ${formatearMoneda(
+                        puntosHistorial.at(-1).y,
+                        monedaHistorial
+                      )}.`
+                    : 'Sin observaciones propias para esta variante.'}
+                </p>
                 <div className="carta-historial-cabecera">
                   <h3>Historial propio</h3>
                   <span>{puntosHistorial.length} observaciones</span>
