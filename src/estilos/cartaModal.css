@@ -1,0 +1,660 @@
+.carta-modal-fondo {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgba(17, 17, 20, 0.76);
+  backdrop-filter: blur(3px);
+  animation: carta-modal-fondo-aparecer 0.18s ease-out;
+}
+
+.carta-modal {
+  position: relative;
+  width: min(960px, 100%);
+  max-height: min(92dvh, 900px);
+  overflow-y: auto;
+  background: var(--superficie);
+  border: 4px solid var(--borde);
+  border-radius: 24px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  animation: carta-modal-aparecer 0.2s ease-out;
+}
+
+.carta-modal-cerrar {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 3px solid var(--carbon);
+  border-radius: 50%;
+  background: var(--carbon);
+  color: var(--blanco);
+  font-size: 1.3rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.carta-modal-cerrar:hover {
+  background: var(--rojo);
+  transform: rotate(90deg);
+}
+
+.carta-modal-cerrar:focus-visible {
+  outline: 3px solid var(--amarillo);
+  outline-offset: 3px;
+}
+
+.carta-modal-cabecera {
+  padding: 20px 64px 18px 24px;
+  background: linear-gradient(120deg, var(--rojo) 0%, var(--rojo-oscuro) 100%);
+  border-bottom: 4px solid var(--carbon);
+  color: var(--blanco);
+}
+
+.carta-modal-set {
+  display: inline-block;
+  padding: 2px 10px;
+  background: var(--amarillo);
+  border: 2px solid var(--carbon);
+  border-radius: 999px;
+  color: var(--carbon);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.carta-modal-cabecera h2 {
+  margin: 8px 0 10px;
+  font-size: clamp(1.5rem, 4vw, 2.1rem);
+  letter-spacing: 0.01em;
+  text-shadow: 2px 2px 0 rgba(0, 0, 0, 0.25);
+}
+
+.carta-modal-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.carta-modal-chips > span {
+  padding: 3px 9px;
+  background: rgba(0, 0, 0, 0.22);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  color: var(--blanco);
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.carta-modal-chips .carta-tipo,
+.carta-modal-chips .carta-legal {
+  border-color: rgba(0, 0, 0, 0.35);
+  color: #fff;
+}
+
+.carta-legal {
+  background: #2f7d4f;
+}
+
+.carta-tipo {
+  display: inline-block;
+  padding: 2px 8px;
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  border-radius: 999px;
+  color: #fff;
+  font-size: 0.64rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.carta-tipo-planta { background: #3f9b4f; }
+.carta-tipo-fuego { background: #d95722; }
+.carta-tipo-agua { background: #2f74c0; }
+.carta-tipo-electrico { background: #c99a00; color: #171717; }
+.carta-tipo-psiquico { background: #a64d8f; }
+.carta-tipo-lucha { background: #b34a2f; }
+.carta-tipo-oscuro { background: #4b4b55; }
+.carta-tipo-metalico { background: #6d7a86; }
+.carta-tipo-hada { background: #c26b9b; }
+.carta-tipo-dragon { background: #5c4bb8; }
+.carta-tipo-incolora { background: #7d7d88; }
+
+.carta-modal-estado {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-height: 260px;
+  padding: 40px 24px;
+  color: var(--texto-suave);
+  font-weight: 700;
+  text-align: center;
+}
+
+.carta-modal-spinner {
+  width: 46px;
+  height: 46px;
+  border: 5px solid var(--borde-suave);
+  border-top-color: var(--rojo);
+  border-radius: 50%;
+  animation: carta-modal-girar 0.8s linear infinite;
+}
+
+.carta-modal-boton {
+  padding: 9px 18px;
+  background: var(--rojo);
+  border: 2px solid var(--borde);
+  border-radius: 9px;
+  box-shadow: 0 4px 0 var(--sombra-dura);
+  color: var(--blanco);
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.carta-modal-cuerpo {
+  display: grid;
+  grid-template-columns: minmax(0, 280px) minmax(0, 1fr);
+  gap: 20px;
+  padding: 20px 24px 26px;
+}
+
+.carta-modal-columna {
+  min-width: 0;
+}
+
+.carta-modal-columna-imagen {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-self: start;
+}
+
+.carta-modal-imagen {
+  display: grid;
+  place-items: center;
+  padding: 10px;
+  background: linear-gradient(180deg, var(--superficie-alta), var(--campo));
+  border: 3px solid var(--borde);
+  border-radius: 16px;
+}
+
+.carta-modal-imagen img {
+  width: 100%;
+  max-width: 260px;
+  aspect-ratio: 245 / 342;
+  object-fit: contain;
+}
+
+.carta-modal-sin-imagen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 26px 12px;
+  color: var(--texto-suave);
+  text-align: center;
+}
+
+.carta-modal-sin-imagen p {
+  margin: 4px 0 0;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.carta-modal-sin-imagen small {
+  color: var(--gris);
+}
+
+.carta-modal-datos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+  margin: 0;
+}
+
+.carta-modal-datos div {
+  min-width: 0;
+  padding: 7px 9px;
+  background: var(--superficie-alta);
+  border: 2px solid var(--borde);
+  border-radius: 9px;
+}
+
+.carta-modal-datos dt {
+  color: var(--gris);
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.carta-modal-datos dd {
+  margin: 2px 0 0;
+  overflow-wrap: anywhere;
+  color: var(--texto);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.carta-modal-debilidades,
+.carta-modal-retirada {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  background: var(--superficie-alta);
+  border: 2px solid var(--borde);
+  border-radius: 9px;
+  font-size: 0.75rem;
+}
+
+.carta-modal-debilidades > span,
+.carta-modal-retirada > span {
+  color: var(--gris);
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.carta-modal-debilidades strong,
+.carta-modal-retirada strong {
+  color: var(--texto);
+}
+
+.carta-precios-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  padding: 14px;
+  background: var(--superficie-alta);
+  border: 3px solid var(--borde);
+  border-radius: 16px;
+}
+
+.carta-precios-cabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.carta-precios-cabecera h3 {
+  margin: 0;
+  color: var(--rojo-texto);
+  font-size: 0.78rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.carta-estado {
+  padding: 3px 8px;
+  border: 2px solid currentColor;
+  border-radius: 999px;
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.carta-estado.fresco {
+  background: rgba(38, 180, 103, 0.14);
+  color: #1f8a4f;
+}
+
+.carta-estado.antiguo {
+  background: rgba(224, 168, 0, 0.16);
+  color: #9a6b00;
+}
+
+.carta-estado.viejo {
+  background: rgba(141, 141, 150, 0.16);
+  color: var(--texto-suave);
+}
+
+.carta-estado.sin-precio {
+  background: rgba(214, 69, 69, 0.14);
+  color: #b03030;
+}
+
+.carta-mercados {
+  display: flex;
+  gap: 6px;
+}
+
+.carta-mercados button {
+  flex: 1;
+  padding: 8px 10px;
+  background: var(--campo);
+  border: 2px solid var(--borde);
+  border-radius: 9px;
+  color: var(--texto-suave);
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.carta-mercados button small {
+  display: block;
+  margin-top: 1px;
+  color: var(--gris);
+  font-size: 0.58rem;
+  letter-spacing: 0.05em;
+}
+
+.carta-mercados button.activo {
+  background: var(--amarillo);
+  border-color: var(--carbon);
+  color: var(--carbon);
+}
+
+.carta-mercados button.activo small {
+  color: var(--carbon-suave);
+}
+
+.carta-mercados button:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+.carta-mercados button:focus-visible,
+.carta-variantes-selector button:focus-visible,
+.carta-mercado-enlaces a:focus-visible {
+  outline: 3px solid var(--azul);
+  outline-offset: 2px;
+}
+
+.carta-variantes-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.carta-variantes-selector > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.carta-variantes-selector button {
+  padding: 5px 9px;
+  background: var(--campo);
+  border: 2px solid var(--borde);
+  border-radius: 999px;
+  color: var(--texto-suave);
+  font-size: 0.68rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.carta-variantes-selector button.activo {
+  background: var(--azul);
+  border-color: var(--azul-oscuro);
+  color: var(--blanco);
+}
+
+.carta-precios-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.carta-precio-dato {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 9px;
+  background: var(--campo);
+  border: 2px solid var(--borde);
+  border-radius: 9px;
+}
+
+.carta-precio-dato span {
+  color: var(--gris);
+  font-size: 0.6rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.carta-precio-dato strong {
+  color: var(--texto);
+  font-size: 1rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.carta-precios-nota,
+.carta-sin-precios,
+.carta-precios-aviso {
+  margin: 0;
+  color: var(--texto-suave);
+  font-size: 0.72rem;
+  line-height: 1.45;
+}
+
+.carta-sin-precios {
+  padding: 12px;
+  background: var(--campo);
+  border: 2px dashed var(--borde-suave);
+  border-radius: 9px;
+  text-align: center;
+}
+
+.carta-precios-aviso {
+  padding-top: 8px;
+  border-top: 1px dashed var(--borde-suave);
+  font-size: 0.68rem;
+}
+
+.carta-mercado-enlaces {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.carta-mercado-enlaces a {
+  padding: 7px 10px;
+  background: var(--superficie);
+  border: 2px solid var(--borde);
+  border-radius: 8px;
+  color: var(--azul-texto);
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.carta-mercado-enlaces a:hover {
+  background: var(--amarillo);
+  color: var(--carbon);
+}
+
+.carta-modal-seccion {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--borde-suave);
+}
+
+.carta-modal-seccion h3 {
+  margin: 0 0 7px;
+  color: var(--rojo-texto);
+  font-size: 0.76rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.carta-modal-seccion p {
+  margin: 0;
+  color: var(--texto-suave);
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+
+.carta-modal-seccion ul {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--texto-suave);
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+
+.carta-modal-habilidades,
+.carta-modal-ataques {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-left: 0 !important;
+  list-style: none;
+}
+
+.carta-modal-habilidades li,
+.carta-modal-ataques li {
+  padding: 8px 10px;
+  background: var(--superficie-alta);
+  border: 2px solid var(--borde);
+  border-radius: 9px;
+}
+
+.carta-modal-habilidades li > span {
+  margin-left: 7px;
+  padding: 1px 6px;
+  background: var(--azul);
+  border-radius: 999px;
+  color: var(--blanco);
+  font-size: 0.58rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.carta-modal-habilidades p {
+  margin-top: 4px;
+  font-size: 0.8rem;
+}
+
+.carta-ataque-cabecera {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+}
+
+.carta-ataque-coste {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 2px;
+}
+
+.carta-ataque-cabecera strong {
+  flex: 1 1 120px;
+  min-width: 0;
+  color: var(--texto);
+  font-size: 0.85rem;
+}
+
+.carta-ataque-cabecera b {
+  margin-left: auto;
+  color: var(--rojo-texto);
+  font-size: 0.95rem;
+}
+
+.carta-modal-ataques p {
+  margin-top: 4px;
+  font-size: 0.8rem;
+}
+
+@keyframes carta-modal-girar {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes carta-modal-aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+}
+
+@keyframes carta-modal-fondo-aparecer {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .carta-modal-cuerpo {
+    grid-template-columns: 1fr;
+    padding: 16px 18px 22px;
+  }
+
+  .carta-modal-columna-imagen {
+    display: grid;
+    grid-template-columns: minmax(0, 180px) minmax(0, 1fr);
+    align-items: start;
+    gap: 12px;
+  }
+
+  .carta-modal-imagen img {
+    max-width: 180px;
+  }
+
+  .carta-modal-imagen {
+    align-self: start;
+  }
+
+  .carta-modal-datos {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .carta-modal-fondo {
+    padding: 8px;
+  }
+
+  .carta-modal-cabecera {
+    padding: 18px 56px 16px 18px;
+  }
+
+  .carta-modal-cuerpo {
+    padding: 14px 14px 18px;
+  }
+
+  .carta-modal-columna-imagen {
+    display: flex;
+  }
+
+  .carta-modal-imagen img {
+    max-width: 220px;
+  }
+
+  .carta-modal-datos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .carta-precios-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .carta-mercados button {
+    font-size: 0.78rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carta-modal-fondo,
+  .carta-modal,
+  .carta-modal-spinner {
+    animation: none;
+  }
+}

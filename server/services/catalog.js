@@ -291,6 +291,33 @@ export function getLatestQuotes(db, printingIds) {
     .all(...printingIds);
 }
 
+export function getProviderRefs(db, printingIds) {
+  if (printingIds.length === 0) return new Map();
+
+  const placeholders = printingIds.map(() => '?').join(', ');
+  const rows = db
+    .query(
+      `SELECT entity_id, provider, provider_id, confidence
+       FROM provider_refs
+       WHERE entity_type = 'printing' AND entity_id IN (${placeholders})`
+    )
+    .all(...printingIds.map(String));
+
+  const byPrinting = new Map();
+
+  for (const row of rows) {
+    const list = byPrinting.get(row.entity_id) ?? [];
+    list.push({
+      provider: row.provider,
+      id: row.provider_id,
+      confidence: row.confidence,
+    });
+    byPrinting.set(row.entity_id, list);
+  }
+
+  return byPrinting;
+}
+
 export function getPriceHistory(
   db,
   cardId,
@@ -350,10 +377,9 @@ export function getPriceHistory(
 
 export function buildCardResponse(db, row) {
   const printings = sortPrintings(getPrintings(db, row.id));
-  const quotes = getLatestQuotes(
-    db,
-    printings.map((printing) => printing.id)
-  );
+  const printingIds = printings.map((printing) => printing.id);
+  const quotes = getLatestQuotes(db, printingIds);
+  const refsByPrinting = getProviderRefs(db, printingIds);
   const quotesByPrinting = new Map();
 
   for (const quote of quotes) {
@@ -364,6 +390,7 @@ export function buildCardResponse(db, row) {
 
   const fallback = defaultPrinting(printings, quotesByPrinting);
   const prices = summarizePrices(fallback, quotesByPrinting.get(fallback?.id) ?? []);
+  const raw = parseJson(row.raw_json, {}) ?? {};
 
   return {
     id: row.id,
@@ -383,6 +410,14 @@ export function buildCardResponse(db, row) {
     dexId: parseJson(row.dex_id, []),
     regulationMark: row.regulation_mark,
     illustrator: row.illustrator,
+    evolveFrom: raw.evolveFrom ?? null,
+    trainerType: raw.trainerType ?? null,
+    effect: raw.effect ?? null,
+    rules: raw.rules ?? [],
+    attacks: raw.attacks ?? [],
+    abilities: raw.abilities ?? [],
+    weaknesses: raw.weaknesses ?? [],
+    retreat: raw.retreat ?? null,
     legal: {
       standard: Boolean(row.legal_standard),
       expanded: Boolean(row.legal_expanded),
@@ -406,6 +441,7 @@ export function buildCardResponse(db, row) {
       label: printing.label,
       priceBasis: printing.price_basis,
       confidence: printing.confidence,
+      refs: refsByPrinting.get(String(printing.id)) ?? [],
       prices: summarizePrices(printing, quotesByPrinting.get(printing.id) ?? []),
     })),
   };
@@ -563,6 +599,36 @@ export function purgePocketSets(db) {
   transaction();
 
   return { sets: setIds.length, cards: cardIds.length };
+}
+
+export function getFacets(db) {
+  const rarities = db
+    .query(
+      `SELECT DISTINCT rarity AS value FROM cards
+       WHERE rarity IS NOT NULL AND rarity <> ''
+       ORDER BY value COLLATE NOCASE`
+    )
+    .all()
+    .map((row) => row.value);
+
+  const types = db
+    .query(
+      `SELECT DISTINCT value FROM cards, json_each(cards.types)
+       WHERE value IS NOT NULL AND value <> ''
+       ORDER BY value COLLATE NOCASE`
+    )
+    .all()
+    .map((row) => row.value);
+
+  const variants = db
+    .query(
+      `SELECT DISTINCT variant AS value FROM printings
+       ORDER BY value COLLATE NOCASE`
+    )
+    .all()
+    .map((row) => row.value);
+
+  return { rarities, types, variants };
 }
 
 export function listSets(db) {

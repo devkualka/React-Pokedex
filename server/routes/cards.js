@@ -3,6 +3,7 @@ import { getDb } from '../db/index.js';
 import {
   buildCardResponse,
   getCardRow,
+  getFacets,
   getPriceHistory,
   markViewed,
   searchCards,
@@ -26,6 +27,11 @@ cards.get('/', (c) => {
   });
 
   return c.json(result);
+});
+
+cards.get('/facets', (c) => {
+  const db = getDb();
+  return c.json(getFacets(db));
 });
 
 cards.get('/:id/prices', async (c) => {

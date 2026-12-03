@@ -76,6 +76,17 @@ describe('API de cartas', () => {
     expect(body.prices.cardmarket.currency).toBe('EUR');
     expect(body.prices.tcgplayer.currency).toBe('USD');
     expect(body.legal.expanded).toBe(true);
+    expect(body.printings[0].refs.length).toBeGreaterThan(0);
+  });
+
+  test('expone facetas para los filtros', async () => {
+    const response = await app.request('/api/cards/facets');
+    const body = await response.json();
+
+    expect(response.status).toBe(200);
+    expect(body.rarities).toContain('Uncommon');
+    expect(body.variants).toContain('normal');
+    expect(body.variants).toContain('reverse');
   });
 
   test('devuelve el historial de precios guardado', async () => {

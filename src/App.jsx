@@ -1,11 +1,13 @@
 import { useEffect, useState } from 'react';
 import Pokedex from './componentes/Pokedex';
 import ListaPokemon from './componentes/ListaPokemon';
+import Cartas from './componentes/Cartas';
 import './App.css';
 
 const VISTAS = [
   { id: 'pokedex', etiqueta: 'Pokédex' },
   { id: 'lista', etiqueta: 'Lista Pokémon' },
+  { id: 'cartas', etiqueta: 'Cartas' },
 ];
 
 const CLAVE_TEMA = 'pokedex-tema';
@@ -55,6 +57,7 @@ const IconoSol = () => (
 function App() {
   const [vista, setVista] = useState('pokedex');
   const [listaMontada, setListaMontada] = useState(false);
+  const [cartasMontada, setCartasMontada] = useState(false);
   const [tema, setTema] = useState(leerTemaInicial);
 
   const oscuro = tema === 'oscuro';
@@ -87,6 +90,9 @@ function App() {
   const cambiarVista = (id) => {
     if (id === 'lista') {
       setListaMontada(true);
+    }
+    if (id === 'cartas') {
+      setCartasMontada(true);
     }
     setVista(id);
   };
@@ -149,10 +155,16 @@ function App() {
             <ListaPokemon />
           </div>
         )}
+
+        {cartasMontada && (
+          <div className={vista === 'cartas' ? undefined : 'vista-oculta'}>
+            <Cartas />
+          </div>
+        )}
       </main>
 
       <footer className="app-footer">
-        Datos obtenidos de PokéAPI · Hecho con React y Vite
+        Datos de PokéAPI y TCGdex · Hecho con React y Vite
       </footer>
     </div>
   );

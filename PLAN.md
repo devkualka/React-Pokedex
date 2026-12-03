@@ -4,7 +4,7 @@ Registro vivo del progreso del módulo de cartas reales de Pokémon TCG, sus var
 
 - **Rama:** `feature/cartas-precios`
 - **Inicio:** 2026-12-03
-- **Estado:** Fase 0 completada (2026-12-03); Fase 1 completada (2026-12-03); Fase 2 pendiente
+- **Estado:** Fase 0 completada (2026-12-03); Fase 1 completada (2026-12-03); Fase 2 completada (2026-12-03); Fase 3 pendiente
 - **Base:** `main` (`8759b4f`)
 
 > Actualizar este archivo al terminar cada tarea. Marcar casillas, anotar hallazgos y dejar claro el siguiente paso.
@@ -101,8 +101,10 @@ backups/         # gitignored
 src/
   servicio/CartasApi.js
   componentes/Cartas.jsx
+  componentes/CartaTarjeta.jsx
   componentes/CartaModal.jsx
   componentes/FiltrosCartas.jsx
+  componentes/cartaFormato.js
   estilos/cartas.css
   estilos/cartaModal.css
 ```
@@ -254,15 +256,33 @@ Así `pokemon` encuentra `Pokémon` y `pikachu` encuentra `Pikachu`.
 
 ### Fase 2 — UI de consulta
 
-- [ ] Añadir pestaña Cartas en `src/App.jsx`.
-- [ ] Ajustar la cabecera para que no desborde a 320 px.
-- [ ] Crear buscador con debounce y filtros.
-- [ ] Crear grid paginado de 24 cartas.
-- [ ] Crear ficha con variantes y mercados.
-- [ ] Mostrar frescura y estados de error.
-- [ ] Verificar tema claro/oscuro y responsive.
+**Estado:** COMPLETADA — 2026-12-03
+
+- [x] Añadir pestaña Cartas en `src/App.jsx`.
+- [x] Ajustar la cabecera para que no desborde a 320 px.
+- [x] Crear buscador con debounce y filtros.
+- [x] Crear grid paginado de 24 cartas.
+- [x] Crear ficha con variantes y mercados.
+- [x] Mostrar frescura y estados de error.
+- [x] Verificar tema claro/oscuro y responsive.
+- [x] Añadir endpoint de facetas para rarezas y tipos.
+- [x] Hidratar precios de la página en segundo plano.
+- [x] Fallback de imagen y reintento de carga.
 
 **Criterio de salida:** se puede buscar, abrir una carta y comparar variantes y mercados.
+
+**Resultados:**
+
+- Pestaña **Cartas** con montaje diferido, como la lista existente.
+- Buscador con debounce de 300 ms y filtros por set, rareza, tipo, legalidad y variante.
+- Grid de 24 cartas por página con precios de Cardmarket y TCGplayer.
+- Ficha accesible con imagen, datos, variantes, selector de mercado y enlaces externos.
+- Indicadores de frescura y aviso de confianza del mapeo.
+- Cabecera sin desbordes entre 320 y 1280 px; en móviles estrechos se oculta el texto de marca.
+- Verificado en 1000, 360 y 320 px, en tema claro y oscuro.
+- Sin errores de consola tras corregir las claves de listas.
+- `bun test`: 15 tests, 0 fallos.
+- `bun run build` correcto.
 
 ### Fase 3 — Historial y resiliencia
 
@@ -346,3 +366,11 @@ Reglas:
 - Se añaden 14 tests de normalización y API; todos pasan.
 - Se verifica el proxy de Vite y `bun run dev`.
 - **Fase 1 completada.** Próximo paso: Fase 2 (UI de consulta).
+- Se añade la pestaña Cartas con montaje diferido.
+- Se implementan buscador con debounce, filtros y paginación de 24.
+- Se crea la ficha de carta con variantes, mercados, precios y enlaces.
+- Se añade hidratación de precios en segundo plano y fallback de imágenes.
+- Se corrige la cabecera para 3 pestañas entre 320 y 480 px.
+- Se verifica en claro/oscuro y en 1000, 360 y 320 px.
+- Se corrigen warnings de claves de React; consola limpia.
+- **Fase 2 completada.** Próximo paso: Fase 3 (historial y resiliencia).
