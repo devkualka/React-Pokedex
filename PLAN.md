@@ -4,7 +4,7 @@ Registro vivo del progreso del módulo de cartas reales de Pokémon TCG, sus var
 
 - **Rama:** `feature/cartas-precios`
 - **Inicio:** 2026-12-03
-- **Estado:** Fase 0 completada; Fase 1 pendiente
+- **Estado:** Fase 0 completada (2026-12-03); Fase 1 completada (2026-12-03); Fase 2 pendiente
 - **Base:** `main` (`8759b4f`)
 
 > Actualizar este archivo al terminar cada tarea. Marcar casillas, anotar hallazgos y dejar claro el siguiente paso.
@@ -192,6 +192,8 @@ Así `pokemon` encuentra `Pokémon` y `pikachu` encuentra `Pikachu`.
 
 ### Fase 0 — Validación
 
+**Estado:** COMPLETADA — 2026-12-03
+
 **Objetivo:** confirmar qué significa cada precio y qué limitaciones tiene TCGdex antes de escribir la integración.
 
 - [x] Crear rama de trabajo.
@@ -221,16 +223,34 @@ Así `pokemon` encuentra `Pokémon` y `pikachu` encuentra `Pikachu`.
 
 ### Fase 1 — Backend y catálogo
 
-- [ ] Crear `server/` con Hono.
-- [ ] Configurar SQLite, WAL y claves foráneas.
-- [ ] Crear migraciones y esquema inicial.
-- [ ] Implementar adaptador TCGdex.
-- [ ] Normalizar sets, cartas, printings y precios.
-- [ ] Sembrar el catálogo completo.
-- [ ] Endpoints de sets, búsqueda, ficha y precios.
-- [ ] Tests del normalizador con fixtures reales.
+**Estado:** COMPLETADA — 2026-12-03
+
+- [x] Crear `server/` con Hono.
+- [x] Configurar SQLite, WAL y claves foráneas.
+- [x] Crear migraciones y esquema inicial.
+- [x] Implementar adaptador TCGdex.
+- [x] Normalizar sets, cartas, printings y precios.
+- [x] Sembrar el catálogo completo.
+- [x] Endpoints de sets, búsqueda, ficha y precios.
+- [x] Tests del normalizador con fixtures reales.
+- [x] Añadir proxy de Vite y scripts de desarrollo.
+- [x] Excluir los sets digitales de Pokémon TCG Pocket.
 
 **Criterio de salida:** `/api/cards?q=pikachu` devuelve cartas normalizadas y precios de una carta concreta.
+
+**Resultados:**
+
+- Backend Hono en `127.0.0.1:3001`, SQLite en `data/pokedex.db`.
+- Catálogo: **160 sets revisados**, **11 sets de TCG Pocket excluidos**, **14.864 cartas físicas indexadas**.
+- Búsqueda FTS5 con filtros por set, rareza, tipo, legalidad y variante.
+- Ficha con printings, variantes vintage, precios Cardmarket/TCGplayer y frescura.
+- Precios bajo demanda con caché de detalle de 12 horas.
+- Fallback de imagen española a inglesa y placeholder si no existe.
+- Sincronización con backoff, pausas y registro en `sync_runs`.
+- **14 tests** de normalización y API, **0 fallos**.
+- Verificado a través del proxy de Vite (`/api`).
+- `bun run build` correcto.
+- La base de datos local está en `.gitignore`; en un clon nuevo hay que ejecutar `bun run sync:catalog`.
 
 ### Fase 2 — UI de consulta
 
@@ -318,3 +338,11 @@ Reglas:
 - Se documenta el 503 bajo carga y la necesidad de backoff.
 - Se escribe `docs/adr/0001-cartas-precios.md`.
 - **Fase 0 completada.** Próximo paso: Fase 1 (esquema SQLite, adaptador TCGdex y endpoints).
+- Se implementa el backend Hono + SQLite con esquema, WAL y claves foráneas.
+- Se crea el adaptador TCGdex con reintentos y backoff.
+- Se normalizan sets, cartas, printings vintage, refs de Cardmarket/TCGplayer y quotes.
+- Se siembra el catálogo: 160 sets revisados, 11 sets de TCG Pocket excluidos, 14.864 cartas físicas.
+- Se añaden endpoints de sets, búsqueda, ficha, precios y health.
+- Se añaden 14 tests de normalización y API; todos pasan.
+- Se verifica el proxy de Vite y `bun run dev`.
+- **Fase 1 completada.** Próximo paso: Fase 2 (UI de consulta).
