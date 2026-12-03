@@ -1,70 +1,51 @@
-# Getting Started with Create React App
+# Pokédex
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Una Pokédex interactiva para explorar Pokémon, consultar sus estadísticas y descubrir sus datos principales. Incluye una vista inspirada en el dispositivo clásico, una lista completa con paginación y tema claro y oscuro.
 
-## Available Scripts
+![Vista principal de la Pokédex](docs/capturas/inicio.png)
 
-In the project directory, you can run:
+## Qué puedes hacer
 
-### `npm start`
+- **Buscar Pokémon por nombre** desde la pantalla principal.
+- **Navegar de uno en uno o de diez en diez** con la cruz direccional, o mostrar uno **aleatorio**.
+- **Ver las estadísticas** en el radar y los datos básicos en pantalla.
+- **Explorar la lista completa**: 24 Pokémon por página, con navegación a la primera, anterior, siguiente y última.
+- **Abrir el detalle de una tarjeta**: tipos, descripción, altura, peso, hábitat, generación, habilidades y estadísticas base.
+- **Cambiar entre tema claro y oscuro** con el botón sol/luna. La preferencia se recuerda para la próxima visita.
+- **Usarla en móvil, tableta y escritorio**: la interfaz se adapta al tamaño de la pantalla.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## La lista
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+![Lista de Pokémon con paginación](docs/capturas/lista.png)
 
-### `npm test`
+## Cómo usarla
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+1. Abre la pestaña **Pokédex**.
+2. Escribe el nombre de un Pokémon (por ejemplo, `pikachu`) y pulsa **Buscar**.
+3. Usa la cruz direccional para moverte entre Pokémon y el botón redondo para mostrar uno aleatorio.
+4. Cambia a **Lista Pokémon** para ver todos los Pokémon. Las tarjetas se reparten en páginas de 24.
+5. Haz clic en cualquier tarjeta para abrir su ficha completa.
+6. Pulsa el botón sol/luna de la cabecera para cambiar el tema.
 
-### `npm run build`
+## Ejecutar el proyecto
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Necesitas [Bun](https://bun.sh/) (recomendado) o Node.js 20.19 o superior.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```bash
+bun install
+bun run dev
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Abre [http://localhost:3000](http://localhost:3000) en el navegador.
 
-### `npm run eject`
+Para generar la versión de producción:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+bun run build
+bun run preview
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Créditos
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Datos e imágenes de [PokéAPI](https://pokeapi.co/).
+- Pokémon es una marca de Nintendo, Game Freak y Creatures. Este es un proyecto de fan sin fines comerciales.
