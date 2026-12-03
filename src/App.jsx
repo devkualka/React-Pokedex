@@ -10,6 +10,14 @@ const VISTAS = [
 
 function App() {
   const [vista, setVista] = useState('pokedex');
+  const [listaMontada, setListaMontada] = useState(false);
+
+  const cambiarVista = (id) => {
+    if (id === 'lista') {
+      setListaMontada(true);
+    }
+    setVista(id);
+  };
 
   return (
     <div className="App">
@@ -31,7 +39,7 @@ function App() {
               type="button"
               className={`tab ${vista === id ? 'activo' : ''}`}
               aria-current={vista === id ? 'page' : undefined}
-              onClick={() => setVista(id)}
+              onClick={() => cambiarVista(id)}
             >
               {etiqueta}
             </button>
@@ -40,7 +48,13 @@ function App() {
       </header>
 
       <main className="app-main">
-        {vista === 'pokedex' ? <Pokedex /> : <ListaPokemon />}
+        {vista === 'pokedex' && <Pokedex />}
+
+        {listaMontada && (
+          <div className={vista === 'lista' ? undefined : 'vista-oculta'}>
+            <ListaPokemon />
+          </div>
+        )}
       </main>
 
       <footer className="app-footer">

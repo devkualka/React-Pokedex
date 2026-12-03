@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import getPokemon from '../servicio/GetPokemon';
+import { obtenerDetallePokemon } from '../servicio/PokeApi';
 import PokedexPantalla from './PokedexPantalla';
 import PokemonNombre from './PokemonNombre';
 import PokemonHabilidad from './PokemonHabilidad';
@@ -15,9 +15,20 @@ const Pokedex = () => {
 
   const handleForm = (evt) => {
     evt.preventDefault();
-    getPokemon(nombre)
-      .then((res) => setPokemon(res))
-      .catch((err) => console.log(err));
+    const consulta = nombre.trim().toLowerCase();
+    if (!consulta) return;
+
+    setCargar(true);
+    obtenerDetallePokemon(consulta)
+      .then((res) => {
+        setPokemon(res);
+        setError(false);
+        setCargar(false);
+      })
+      .catch(() => {
+        setError(true);
+        setCargar(false);
+      });
   };
 
   const buscarA = (e) => {
@@ -27,10 +38,15 @@ const Pokedex = () => {
   const buscar = () => {
     const id = Math.floor(Math.random() * 899 + 1);
     setPokemonID(id);
-    getPokemon(id)
+    setCargar(true);
+    obtenerDetallePokemon(id)
       .then((resultado) => {
         setPokemon(resultado);
         setError(false);
+        setCargar(false);
+      })
+      .catch(() => {
+        setError(true);
         setCargar(false);
       });
   };
@@ -67,10 +83,14 @@ const Pokedex = () => {
 
   useEffect(() => {
     setCargar(true);
-    getPokemon(pokemonID)
+    obtenerDetallePokemon(pokemonID)
       .then((resultado) => {
         setPokemon(resultado);
         setError(false);
+        setCargar(false);
+      })
+      .catch(() => {
+        setError(true);
         setCargar(false);
       });
   }, [pokemonID]);

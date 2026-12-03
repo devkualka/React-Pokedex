@@ -115,6 +115,10 @@
   padding: clamp(12px, 2vw, 24px) clamp(12px, 3vw, 24px) 24px;
 }
 
+.vista-oculta {
+  display: none;
+}
+
 .app-footer {
   padding: 12px;
   border-top: 2px dashed rgba(34, 34, 36, 0.15);

@@ -2,6 +2,7 @@
   display: flex;
   flex-direction: column;
   gap: 20px;
+  scroll-margin-top: 90px;
 }
 
 .lista-cabecera {
@@ -38,8 +39,108 @@
   text-align: center;
 }
 
+.estado-boton {
+  margin-top: 12px;
+  padding: 9px 18px;
+  background: var(--rojo);
+  border: 2px solid var(--carbon);
+  border-radius: 9px;
+  box-shadow: 0 4px 0 var(--carbon);
+  color: var(--blanco);
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.estado-boton:active {
+  box-shadow: 0 1px 0 var(--carbon);
+  transform: translateY(3px);
+}
+
 .lista-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
   gap: 16px;
+  transition: opacity 0.15s ease;
+}
+
+.lista-grid-cargando {
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+.paginacion {
+  position: sticky;
+  bottom: 12px;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 12px;
+  background: rgba(255, 253, 247, 0.96);
+  border: 3px solid var(--carbon);
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(34, 34, 36, 0.2);
+  backdrop-filter: blur(4px);
+}
+
+.paginacion button {
+  padding: 8px 12px;
+  background: var(--blanco);
+  border: 2px solid var(--carbon);
+  border-radius: 9px;
+  box-shadow: 0 3px 0 rgba(34, 34, 36, 0.25);
+  color: var(--carbon);
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.paginacion button:hover:not(:disabled) {
+  background: var(--amarillo);
+}
+
+.paginacion button:active:not(:disabled) {
+  box-shadow: 0 1px 0 rgba(34, 34, 36, 0.25);
+  transform: translateY(2px);
+}
+
+.paginacion button:focus-visible {
+  outline: 3px solid var(--azul);
+  outline-offset: 2px;
+}
+
+.paginacion button:disabled {
+  box-shadow: none;
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+.paginacion span {
+  padding: 0 6px;
+  color: var(--carbon);
+  font-size: 0.85rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+@media (max-width: 520px) {
+  .paginacion {
+    gap: 6px;
+    padding: 8px;
+  }
+
+  .paginacion button {
+    padding: 7px 9px;
+    font-size: 0.82rem;
+  }
+
+  .paginacion span {
+    order: 10;
+    width: 100%;
+    text-align: center;
+  }
 }
