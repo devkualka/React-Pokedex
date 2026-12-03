@@ -1,6 +1,6 @@
 # Fase 0 — Validación de TCGdex
 
-Generado: 2026-12-03T19:10:47.080Z
+Generado: 2026-12-03T19:13:46.429Z
 Endpoint base: `https://api.tcgdex.net/v2`
 Sets disponibles: **160**
 Cartas analizadas: **13**
@@ -56,6 +56,7 @@ Cartas analizadas: **13**
 - Cartas con bloque `pricing`: **13/13**.
 - Mismos IDs de mercado en ES y EN: **13/13** cartas.
 - Mismos valores de precio en ES y EN (ignorando `updated`): **13/13** cartas.
+- Mismos valores por variante detallada en ES y EN: **13/13** cartas.
 - Cardmarket comparte `idProduct` entre variantes: **6** cartas.
 - TCGplayer comparte `productId` entre variantes: **6** cartas.
 - Variantes detalladas totales: **37**; con bloque de precio: **35**.
@@ -73,13 +74,15 @@ Cartas analizadas: **13**
 
 ### Latencia
 
-- Peticiones medidas: 15
-- Mínima: 215 ms
-- Media: 252 ms
-- Mediana: 242 ms
-- P95: 322 ms
-- Máxima: 322 ms
-- Errores: 0
+- Peticiones exitosas medidas: 15 de 15 intentos
+- Mínima: 208 ms
+- Media: 216 ms
+- Mediana: 210 ms
+- P95: 282 ms
+- Máxima: 282 ms
+- Fallos finales en la tanda: 0
+- Respuestas 503 recuperadas con reintentos en la tanda: 0
+- Respuestas 503 totales durante el spike: 0
 - `Cache-Control`: no-cache, no-store, must-revalidate
 - Cabeceras de rate limit: no presentes
 

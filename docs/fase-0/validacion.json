@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T19:10:47.080Z",
+  "generatedAt": "2026-12-03T19:13:46.429Z",
   "base": "https://api.tcgdex.net/v2",
   "setsAvailable": 160,
   "targets": 13,
@@ -194,7 +194,7 @@
           "cardmarket": {
             "idProduct": 273699,
             "unit": "EUR",
-            "updated": "2026-12-03T15:42:06.677Z",
+            "updated": "2026-12-03T15:42:06.669Z",
             "metrics": {
               "idProduct": 273699,
               "avg": 394.16,
@@ -240,7 +240,7 @@
             "cardmarket": {
               "idProduct": 273699,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.677Z",
+              "updated": "2026-12-03T15:42:06.669Z",
               "metrics": {
                 "idProduct": 273699,
                 "avg": 394.16,
@@ -287,7 +287,7 @@
             "cardmarket": {
               "idProduct": 660224,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.677Z",
+              "updated": "2026-12-03T15:42:06.669Z",
               "metrics": {
                 "idProduct": 660224,
                 "avg": 1280,
@@ -313,7 +313,7 @@
             "cardmarket": {
               "idProduct": 660224,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.677Z",
+              "updated": "2026-12-03T15:42:06.669Z",
               "metrics": {
                 "idProduct": 660224,
                 "avg": 1280,
@@ -345,6 +345,7 @@
       "comparison": {
         "sameIds": true,
         "sameValues": true,
+        "sameDetailedValues": true,
         "esIds": {
           "cardmarket": 273699,
           "tcgplayer": null,
@@ -413,7 +414,7 @@
           "status": 200,
           "contentType": "image/webp",
           "contentLength": "20190",
-          "elapsed": 634.5796
+          "elapsed": 662.654
         },
         "high": {
           "ok": true,
@@ -421,12 +422,12 @@
           "status": 200,
           "contentType": "image/webp",
           "contentLength": "78590",
-          "elapsed": 227.83799999999974
+          "elapsed": 215.95359999999982
         }
       },
       "latency": {
-        "es": 215,
-        "en": 218
+        "es": 249,
+        "en": 209
       }
     },
     {
@@ -471,7 +472,7 @@
             "cardmarket": {
               "idProduct": 273753,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.679Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 273753,
                 "avg": 8.23,
@@ -518,7 +519,7 @@
             "cardmarket": {
               "idProduct": 660169,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.679Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 660169,
                 "avg": 164.98,
@@ -544,7 +545,7 @@
             "cardmarket": {
               "idProduct": 660169,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.679Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 660169,
                 "avg": 164.98,
@@ -570,7 +571,7 @@
             "cardmarket": {
               "idProduct": 660170,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.679Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 660170,
                 "avg": 274.95,
@@ -598,7 +599,7 @@
             "cardmarket": {
               "idProduct": 660170,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.679Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 660170,
                 "avg": 274.95,
@@ -636,7 +637,7 @@
             "cardmarket": {
               "idProduct": 362859,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.679Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 362859,
                 "avg": 24.38,
@@ -664,7 +665,7 @@
             "cardmarket": {
               "idProduct": 275586,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.679Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 275586,
                 "avg": 495,
@@ -684,7 +685,7 @@
           "cardmarket": {
             "idProduct": 273753,
             "unit": "EUR",
-            "updated": "2026-12-03T15:42:06.679Z",
+            "updated": "2026-12-03T15:42:06.677Z",
             "metrics": {
               "idProduct": 273753,
               "avg": 8.23,
@@ -727,7 +728,7 @@
           "cardmarket": {
             "idProduct": 273753,
             "unit": "EUR",
-            "updated": "2026-12-03T15:42:06.683Z",
+            "updated": "2026-12-03T15:42:06.677Z",
             "metrics": {
               "idProduct": 273753,
               "avg": 8.23,
@@ -773,7 +774,7 @@
             "cardmarket": {
               "idProduct": 273753,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 273753,
                 "avg": 8.23,
@@ -820,7 +821,7 @@
             "cardmarket": {
               "idProduct": 660169,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 660169,
                 "avg": 164.98,
@@ -846,7 +847,7 @@
             "cardmarket": {
               "idProduct": 660169,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 660169,
                 "avg": 164.98,
@@ -872,7 +873,7 @@
             "cardmarket": {
               "idProduct": 660170,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 660170,
                 "avg": 274.95,
@@ -900,7 +901,7 @@
             "cardmarket": {
               "idProduct": 660170,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 660170,
                 "avg": 274.95,
@@ -938,7 +939,7 @@
             "cardmarket": {
               "idProduct": 362859,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 362859,
                 "avg": 24.38,
@@ -966,7 +967,7 @@
             "cardmarket": {
               "idProduct": 275586,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 275586,
                 "avg": 495,
@@ -986,6 +987,7 @@
       "comparison": {
         "sameIds": true,
         "sameValues": true,
+        "sameDetailedValues": true,
         "esIds": {
           "cardmarket": 273753,
           "tcgplayer": 42402,
@@ -1090,7 +1092,7 @@
           "status": 200,
           "contentType": "image/webp",
           "contentLength": "16940",
-          "elapsed": 205.6765000000005
+          "elapsed": 213.78400000000056
         },
         "high": {
           "ok": true,
@@ -1098,12 +1100,12 @@
           "status": 200,
           "contentType": "image/webp",
           "contentLength": "80678",
-          "elapsed": 215.0485000000008
+          "elapsed": 247.6225999999997
         }
       },
       "latency": {
-        "es": 244,
-        "en": 316
+        "es": 209,
+        "en": 233
       }
     },
     {
@@ -1148,7 +1150,7 @@
             "cardmarket": {
               "idProduct": 273801,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.669Z",
               "metrics": {
                 "idProduct": 273801,
                 "avg": 47.27,
@@ -1203,7 +1205,7 @@
             "cardmarket": {
               "idProduct": 273801,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.669Z",
               "metrics": {
                 "idProduct": 273801,
                 "avg": 47.27,
@@ -1260,7 +1262,7 @@
             "cardmarket": {
               "idProduct": 273801,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.669Z",
               "metrics": {
                 "idProduct": 273801,
                 "avg": 47.27,
@@ -1309,7 +1311,7 @@
           "cardmarket": {
             "idProduct": 273801,
             "unit": "EUR",
-            "updated": "2026-12-03T15:42:06.683Z",
+            "updated": "2026-12-03T15:42:06.669Z",
             "metrics": {
               "idProduct": 273801,
               "avg": 47.27,
@@ -1362,7 +1364,7 @@
           "cardmarket": {
             "idProduct": 273801,
             "unit": "EUR",
-            "updated": "2026-12-03T15:42:06.672Z",
+            "updated": "2026-12-03T15:42:06.677Z",
             "metrics": {
               "idProduct": 273801,
               "avg": 47.27,
@@ -1418,7 +1420,7 @@
             "cardmarket": {
               "idProduct": 273801,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.672Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 273801,
                 "avg": 47.27,
@@ -1473,7 +1475,7 @@
             "cardmarket": {
               "idProduct": 273801,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.672Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 273801,
                 "avg": 47.27,
@@ -1530,7 +1532,7 @@
             "cardmarket": {
               "idProduct": 273801,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.672Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 273801,
                 "avg": 47.27,
@@ -1579,6 +1581,7 @@
       "comparison": {
         "sameIds": true,
         "sameValues": true,
+        "sameDetailedValues": true,
         "esIds": {
           "cardmarket": 273801,
           "tcgplayer": null,
@@ -1637,7 +1640,7 @@
           "status": 200,
           "contentType": "image/webp",
           "contentLength": "20776",
-          "elapsed": 205.84140000000025
+          "elapsed": 215.60509999999977
         },
         "high": {
           "ok": true,
@@ -1645,12 +1648,12 @@
           "status": 200,
           "contentType": "image/webp",
           "contentLength": "80486",
-          "elapsed": 221.67129999999997
+          "elapsed": 214.5073999999995
         }
       },
       "latency": {
-        "es": 215,
-        "en": 217
+        "es": 209,
+        "en": 209
       }
     },
     {
@@ -1695,7 +1698,7 @@
             "cardmarket": {
               "idProduct": 273865,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.677Z",
+              "updated": "2026-12-03T15:42:06.661Z",
               "metrics": {
                 "idProduct": 273865,
                 "avg": 124.04,
@@ -1751,7 +1754,7 @@
             "cardmarket": {
               "idProduct": 273865,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.677Z",
+              "updated": "2026-12-03T15:42:06.661Z",
               "metrics": {
                 "idProduct": 273865,
                 "avg": 124.04,
@@ -1799,7 +1802,7 @@
           "cardmarket": {
             "idProduct": 273865,
             "unit": "EUR",
-            "updated": "2026-12-03T15:42:06.677Z",
+            "updated": "2026-12-03T15:42:06.661Z",
             "metrics": {
               "idProduct": 273865,
               "avg": 124.04,
@@ -1851,7 +1854,7 @@
           "cardmarket": {
             "idProduct": 273865,
             "unit": "EUR",
-            "updated": "2026-12-03T15:42:06.683Z",
+            "updated": "2026-12-03T15:42:06.661Z",
             "metrics": {
               "idProduct": 273865,
               "avg": 124.04,
@@ -1906,7 +1909,7 @@
             "cardmarket": {
               "idProduct": 273865,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.661Z",
               "metrics": {
                 "idProduct": 273865,
                 "avg": 124.04,
@@ -1962,7 +1965,7 @@
             "cardmarket": {
               "idProduct": 273865,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.661Z",
               "metrics": {
                 "idProduct": 273865,
                 "avg": 124.04,
@@ -2010,6 +2013,7 @@
       "comparison": {
         "sameIds": true,
         "sameValues": true,
+        "sameDetailedValues": true,
         "esIds": {
           "cardmarket": 273865,
           "tcgplayer": null,
@@ -2060,7 +2064,7 @@
           "status": 200,
           "contentType": "image/webp",
           "contentLength": "17972",
-          "elapsed": 207.8677000000007
+          "elapsed": 214.10359999999855
         },
         "high": {
           "ok": true,
@@ -2068,12 +2072,12 @@
           "status": 200,
           "contentType": "image/webp",
           "contentLength": "73698",
-          "elapsed": 206.71069999999963
+          "elapsed": 255.17679999999928
         }
       },
       "latency": {
-        "es": 216,
-        "en": 250
+        "es": 208,
+        "en": 209
       }
     },
     {
@@ -2118,7 +2122,7 @@
             "cardmarket": {
               "idProduct": 483559,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 483559,
                 "avg": 0.08,
@@ -2174,7 +2178,7 @@
             "cardmarket": {
               "idProduct": 483559,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 483559,
                 "avg": 0.08,
@@ -2224,7 +2228,7 @@
           "cardmarket": {
             "idProduct": 483559,
             "unit": "EUR",
-            "updated": "2026-12-03T15:42:06.683Z",
+            "updated": "2026-12-03T15:42:06.677Z",
             "metrics": {
               "idProduct": 483559,
               "avg": 0.08,
@@ -2278,7 +2282,7 @@
           "cardmarket": {
             "idProduct": 483559,
             "unit": "EUR",
-            "updated": "2026-12-03T15:42:06.683Z",
+            "updated": "2026-12-03T15:42:06.672Z",
             "metrics": {
               "idProduct": 483559,
               "avg": 0.08,
@@ -2335,7 +2339,7 @@
             "cardmarket": {
               "idProduct": 483559,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.672Z",
               "metrics": {
                 "idProduct": 483559,
                 "avg": 0.08,
@@ -2391,7 +2395,7 @@
             "cardmarket": {
               "idProduct": 483559,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.672Z",
               "metrics": {
                 "idProduct": 483559,
                 "avg": 0.08,
@@ -2441,6 +2445,7 @@
       "comparison": {
         "sameIds": true,
         "sameValues": true,
+        "sameDetailedValues": true,
         "esIds": {
           "cardmarket": 483559,
           "tcgplayer": 219333,
@@ -2491,7 +2496,7 @@
           "status": 200,
           "contentType": "image/webp",
           "contentLength": "16304",
-          "elapsed": 217.67219999999907
+          "elapsed": 214.0630999999994
         },
         "high": {
           "ok": true,
@@ -2499,12 +2504,12 @@
           "status": 200,
           "contentType": "image/webp",
           "contentLength": "71730",
-          "elapsed": 207.77599999999984
+          "elapsed": 215.48680000000058
         }
       },
       "latency": {
-        "es": 375,
-        "en": 216
+        "es": 211,
+        "en": 210
       }
     },
     {
@@ -2549,7 +2554,7 @@
             "cardmarket": {
               "idProduct": 682185,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.661Z",
               "metrics": {
                 "idProduct": 682185,
                 "avg": 19.81,
@@ -2585,7 +2590,7 @@
           "cardmarket": {
             "idProduct": 682185,
             "unit": "EUR",
-            "updated": "2026-12-03T15:42:06.683Z",
+            "updated": "2026-12-03T15:42:06.661Z",
             "metrics": {
               "idProduct": 682185,
               "avg": 19.81,
@@ -2625,7 +2630,7 @@
           "cardmarket": {
             "idProduct": 682185,
             "unit": "EUR",
-            "updated": "2026-12-03T15:42:06.683Z",
+            "updated": "2026-12-03T15:42:06.677Z",
             "metrics": {
               "idProduct": 682185,
               "avg": 19.81,
@@ -2668,7 +2673,7 @@
             "cardmarket": {
               "idProduct": 682185,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 682185,
                 "avg": 19.81,
@@ -2704,6 +2709,7 @@
       "comparison": {
         "sameIds": true,
         "sameValues": true,
+        "sameDetailedValues": true,
         "esIds": {
           "cardmarket": 682185,
           "tcgplayer": null,
@@ -2746,7 +2752,7 @@
           "status": 200,
           "contentType": "image/webp",
           "contentLength": "22574",
-          "elapsed": 205.21500000000015
+          "elapsed": 270.2417000000005
         },
         "high": {
           "ok": true,
@@ -2754,12 +2760,12 @@
           "status": 200,
           "contentType": "image/webp",
           "contentLength": "104230",
-          "elapsed": 206.6337999999996
+          "elapsed": 219.24239999999918
         }
       },
       "latency": {
-        "es": 290,
-        "en": 224
+        "es": 231,
+        "en": 210
       }
     },
     {
@@ -2804,7 +2810,7 @@
             "cardmarket": {
               "idProduct": 725205,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 725205,
                 "avg": 3.89,
@@ -2846,7 +2852,7 @@
             "cardmarket": {
               "idProduct": 749033,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 749033,
                 "avg": 5.01,
@@ -2874,7 +2880,7 @@
             "cardmarket": {
               "idProduct": 756342,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 756342,
                 "avg": 16.55,
@@ -2902,7 +2908,7 @@
             "cardmarket": {
               "idProduct": 782239,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 782239,
                 "avg": 10.24,
@@ -2930,7 +2936,7 @@
             "cardmarket": {
               "idProduct": 811099,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 811099,
                 "avg": 14.3,
@@ -2950,7 +2956,7 @@
           "cardmarket": {
             "idProduct": 725205,
             "unit": "EUR",
-            "updated": "2026-12-03T15:42:06.683Z",
+            "updated": "2026-12-03T15:42:06.677Z",
             "metrics": {
               "idProduct": 725205,
               "avg": 3.89,
@@ -2990,7 +2996,7 @@
           "cardmarket": {
             "idProduct": 725205,
             "unit": "EUR",
-            "updated": "2026-12-03T15:42:06.667Z",
+            "updated": "2026-12-03T15:42:06.677Z",
             "metrics": {
               "idProduct": 725205,
               "avg": 3.89,
@@ -3033,7 +3039,7 @@
             "cardmarket": {
               "idProduct": 725205,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.667Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 725205,
                 "avg": 3.89,
@@ -3075,7 +3081,7 @@
             "cardmarket": {
               "idProduct": 749033,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.667Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 749033,
                 "avg": 5.01,
@@ -3103,7 +3109,7 @@
             "cardmarket": {
               "idProduct": 756342,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.667Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 756342,
                 "avg": 16.55,
@@ -3131,7 +3137,7 @@
             "cardmarket": {
               "idProduct": 782239,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.667Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 782239,
                 "avg": 10.24,
@@ -3159,7 +3165,7 @@
             "cardmarket": {
               "idProduct": 811099,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.667Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 811099,
                 "avg": 14.3,
@@ -3179,6 +3185,7 @@
       "comparison": {
         "sameIds": true,
         "sameValues": true,
+        "sameDetailedValues": true,
         "esIds": {
           "cardmarket": 725205,
           "tcgplayer": null,
@@ -3258,7 +3265,7 @@
           "status": 200,
           "contentType": "image/webp",
           "contentLength": "31570",
-          "elapsed": 205.75019999999859
+          "elapsed": 216.75820000000022
         },
         "high": {
           "ok": true,
@@ -3266,12 +3273,12 @@
           "status": 200,
           "contentType": "image/webp",
           "contentLength": "125678",
-          "elapsed": 206.81770000000142
+          "elapsed": 216.05719999999928
         }
       },
       "latency": {
-        "es": 324,
-        "en": 352
+        "es": 209,
+        "en": 208
       }
     },
     {
@@ -3312,7 +3319,7 @@
             "cardmarket": {
               "idProduct": 725266,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.667Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 725266,
                 "avg": 0.18,
@@ -3370,7 +3377,7 @@
             "cardmarket": {
               "idProduct": 725266,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.667Z",
+              "updated": "2026-12-03T15:42:06.677Z",
               "metrics": {
                 "idProduct": 725266,
                 "avg": 0.18,
@@ -3422,7 +3429,7 @@
           "cardmarket": {
             "idProduct": 725266,
             "unit": "EUR",
-            "updated": "2026-12-03T15:42:06.667Z",
+            "updated": "2026-12-03T15:42:06.677Z",
             "metrics": {
               "idProduct": 725266,
               "avg": 0.18,
@@ -3478,7 +3485,7 @@
           "cardmarket": {
             "idProduct": 725266,
             "unit": "EUR",
-            "updated": "2026-12-03T15:42:06.667Z",
+            "updated": "2026-12-03T15:42:06.661Z",
             "metrics": {
               "idProduct": 725266,
               "avg": 0.18,
@@ -3537,7 +3544,7 @@
             "cardmarket": {
               "idProduct": 725266,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.667Z",
+              "updated": "2026-12-03T15:42:06.661Z",
               "metrics": {
                 "idProduct": 725266,
                 "avg": 0.18,
@@ -3595,7 +3602,7 @@
             "cardmarket": {
               "idProduct": 725266,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.667Z",
+              "updated": "2026-12-03T15:42:06.661Z",
               "metrics": {
                 "idProduct": 725266,
                 "avg": 0.18,
@@ -3647,6 +3654,7 @@
       "comparison": {
         "sameIds": true,
         "sameValues": true,
+        "sameDetailedValues": true,
         "esIds": {
           "cardmarket": 725266,
           "tcgplayer": 509778,
@@ -3697,7 +3705,7 @@
           "status": 200,
           "contentType": "image/webp",
           "contentLength": "17124",
-          "elapsed": 206.85800000000017
+          "elapsed": 214.9391999999989
         },
         "high": {
           "ok": true,
@@ -3705,12 +3713,12 @@
           "status": 200,
           "contentType": "image/webp",
           "contentLength": "58090",
-          "elapsed": 208.54320000000007
+          "elapsed": 240.22599999999875
         }
       },
       "latency": {
-        "es": 218,
-        "en": 280
+        "es": 210,
+        "en": 228
       }
     },
     {
@@ -3755,7 +3763,7 @@
             "cardmarket": {
               "idProduct": 725303,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.667Z",
+              "updated": "2026-12-03T15:42:06.691Z",
               "metrics": {
                 "idProduct": 725303,
                 "avg": 73.38,
@@ -3790,7 +3798,7 @@
           "cardmarket": {
             "idProduct": 725303,
             "unit": "EUR",
-            "updated": "2026-12-03T15:42:06.667Z",
+            "updated": "2026-12-03T15:42:06.691Z",
             "metrics": {
               "idProduct": 725303,
               "avg": 73.38,
@@ -3829,7 +3837,7 @@
           "cardmarket": {
             "idProduct": 725303,
             "unit": "EUR",
-            "updated": "2026-12-03T15:42:06.683Z",
+            "updated": "2026-12-03T15:42:06.691Z",
             "metrics": {
               "idProduct": 725303,
               "avg": 73.38,
@@ -3871,7 +3879,7 @@
             "cardmarket": {
               "idProduct": 725303,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.691Z",
               "metrics": {
                 "idProduct": 725303,
                 "avg": 73.38,
@@ -3906,6 +3914,7 @@
       "comparison": {
         "sameIds": true,
         "sameValues": true,
+        "sameDetailedValues": true,
         "esIds": {
           "cardmarket": 725303,
           "tcgplayer": null,
@@ -3948,7 +3957,7 @@
           "status": 200,
           "contentType": "image/webp",
           "contentLength": "35390",
-          "elapsed": 204.88550000000032
+          "elapsed": 213.58209999999963
         },
         "high": {
           "ok": true,
@@ -3956,12 +3965,12 @@
           "status": 200,
           "contentType": "image/webp",
           "contentLength": "156544",
-          "elapsed": 205.50759999999718
+          "elapsed": 250.45669999999882
         }
       },
       "latency": {
-        "es": 325,
-        "en": 214
+        "es": 210,
+        "en": 209
       }
     },
     {
@@ -4006,7 +4015,7 @@
             "cardmarket": {
               "idProduct": 794611,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.669Z",
               "metrics": {
                 "idProduct": 794611,
                 "avg": 215.29,
@@ -4042,7 +4051,7 @@
           "cardmarket": {
             "idProduct": 794611,
             "unit": "EUR",
-            "updated": "2026-12-03T15:42:06.683Z",
+            "updated": "2026-12-03T15:42:06.669Z",
             "metrics": {
               "idProduct": 794611,
               "avg": 215.29,
@@ -4082,7 +4091,7 @@
           "cardmarket": {
             "idProduct": 794611,
             "unit": "EUR",
-            "updated": "2026-12-03T15:42:06.683Z",
+            "updated": "2026-12-03T15:42:06.679Z",
             "metrics": {
               "idProduct": 794611,
               "avg": 215.29,
@@ -4125,7 +4134,7 @@
             "cardmarket": {
               "idProduct": 794611,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.679Z",
               "metrics": {
                 "idProduct": 794611,
                 "avg": 215.29,
@@ -4161,6 +4170,7 @@
       "comparison": {
         "sameIds": true,
         "sameValues": true,
+        "sameDetailedValues": true,
         "esIds": {
           "cardmarket": 794611,
           "tcgplayer": null,
@@ -4203,7 +4213,7 @@
           "status": 200,
           "contentType": "image/webp",
           "contentLength": "27510",
-          "elapsed": 206.8215999999993
+          "elapsed": 288.73419999999896
         },
         "high": {
           "ok": true,
@@ -4211,12 +4221,12 @@
           "status": 200,
           "contentType": "image/webp",
           "contentLength": "101130",
-          "elapsed": 206.86839999999938
+          "elapsed": 217.13600000000224
         }
       },
       "latency": {
-        "es": 224,
-        "en": 536
+        "es": 231,
+        "en": 209
       }
     },
     {
@@ -4261,7 +4271,7 @@
             "cardmarket": {
               "idProduct": 690961,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.669Z",
               "metrics": {
                 "idProduct": 690961,
                 "avg": 6.33,
@@ -4296,7 +4306,7 @@
           "cardmarket": {
             "idProduct": 690961,
             "unit": "EUR",
-            "updated": "2026-12-03T15:42:06.683Z",
+            "updated": "2026-12-03T15:42:06.669Z",
             "metrics": {
               "idProduct": 690961,
               "avg": 6.33,
@@ -4335,7 +4345,7 @@
           "cardmarket": {
             "idProduct": 690961,
             "unit": "EUR",
-            "updated": "2026-12-03T15:42:06.677Z",
+            "updated": "2026-12-03T15:42:06.679Z",
             "metrics": {
               "idProduct": 690961,
               "avg": 6.33,
@@ -4377,7 +4387,7 @@
             "cardmarket": {
               "idProduct": 690961,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.677Z",
+              "updated": "2026-12-03T15:42:06.679Z",
               "metrics": {
                 "idProduct": 690961,
                 "avg": 6.33,
@@ -4412,6 +4422,7 @@
       "comparison": {
         "sameIds": true,
         "sameValues": true,
+        "sameDetailedValues": true,
         "esIds": {
           "cardmarket": 690961,
           "tcgplayer": null,
@@ -4454,7 +4465,7 @@
           "status": 200,
           "contentType": "image/webp",
           "contentLength": "17194",
-          "elapsed": 204.4478999999992
+          "elapsed": 213.66090000000258
         },
         "high": {
           "ok": true,
@@ -4462,12 +4473,12 @@
           "status": 200,
           "contentType": "image/webp",
           "contentLength": "74220",
-          "elapsed": 205.02790000000095
+          "elapsed": 249.8077000000012
         }
       },
       "latency": {
-        "es": 388,
-        "en": 220
+        "es": 207,
+        "en": 209
       }
     },
     {
@@ -4508,7 +4519,7 @@
             "cardmarket": {
               "idProduct": 689750,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.667Z",
+              "updated": "2026-12-03T15:42:06.673Z",
               "metrics": {
                 "idProduct": 689750,
                 "avg": 0.03,
@@ -4553,7 +4564,7 @@
             "cardmarket": {
               "idProduct": 735364,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.667Z",
+              "updated": "2026-12-03T15:42:06.673Z",
               "metrics": {
                 "idProduct": 735364,
                 "avg": 0.37,
@@ -4593,7 +4604,7 @@
             "cardmarket": {
               "idProduct": 780803,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.667Z",
+              "updated": "2026-12-03T15:42:06.673Z",
               "metrics": {
                 "idProduct": 780803,
                 "low": 0.02,
@@ -4644,7 +4655,7 @@
           "cardmarket": {
             "idProduct": 689750,
             "unit": "EUR",
-            "updated": "2026-12-03T15:42:06.667Z",
+            "updated": "2026-12-03T15:42:06.673Z",
             "metrics": {
               "idProduct": 689750,
               "avg": 0.03,
@@ -4673,7 +4684,7 @@
           "cardmarket": {
             "idProduct": 689750,
             "unit": "EUR",
-            "updated": "2026-12-03T15:42:06.683Z",
+            "updated": "2026-12-03T15:42:06.672Z",
             "metrics": {
               "idProduct": 689750,
               "avg": 0.03,
@@ -4705,7 +4716,7 @@
             "cardmarket": {
               "idProduct": 689750,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.672Z",
               "metrics": {
                 "idProduct": 689750,
                 "avg": 0.03,
@@ -4750,7 +4761,7 @@
             "cardmarket": {
               "idProduct": 735364,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.672Z",
               "metrics": {
                 "idProduct": 735364,
                 "avg": 0.37,
@@ -4790,7 +4801,7 @@
             "cardmarket": {
               "idProduct": 780803,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.683Z",
+              "updated": "2026-12-03T15:42:06.672Z",
               "metrics": {
                 "idProduct": 780803,
                 "low": 0.02,
@@ -4841,6 +4852,7 @@
       "comparison": {
         "sameIds": true,
         "sameValues": true,
+        "sameDetailedValues": true,
         "esIds": {
           "cardmarket": 689750,
           "tcgplayer": null,
@@ -4936,8 +4948,8 @@
         }
       },
       "latency": {
-        "es": 429,
-        "en": 360
+        "es": 209,
+        "en": 210
       }
     },
     {
@@ -4982,7 +4994,7 @@
             "cardmarket": {
               "idProduct": 869668,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.670Z",
+              "updated": "2026-12-03T15:42:06.691Z",
               "metrics": {
                 "idProduct": 869668,
                 "avg": 3.96,
@@ -5018,7 +5030,7 @@
           "cardmarket": {
             "idProduct": 869668,
             "unit": "EUR",
-            "updated": "2026-12-03T15:42:06.670Z",
+            "updated": "2026-12-03T15:42:06.691Z",
             "metrics": {
               "idProduct": 869668,
               "avg": 3.96,
@@ -5058,7 +5070,7 @@
           "cardmarket": {
             "idProduct": 869668,
             "unit": "EUR",
-            "updated": "2026-12-03T15:42:06.670Z",
+            "updated": "2026-12-03T15:42:06.673Z",
             "metrics": {
               "idProduct": 869668,
               "avg": 3.96,
@@ -5101,7 +5113,7 @@
             "cardmarket": {
               "idProduct": 869668,
               "unit": "EUR",
-              "updated": "2026-12-03T15:42:06.670Z",
+              "updated": "2026-12-03T15:42:06.673Z",
               "metrics": {
                 "idProduct": 869668,
                 "avg": 3.96,
@@ -5137,6 +5149,7 @@
       "comparison": {
         "sameIds": true,
         "sameValues": true,
+        "sameDetailedValues": true,
         "esIds": {
           "cardmarket": 869668,
           "tcgplayer": null,
@@ -5179,7 +5192,7 @@
           "status": 200,
           "contentType": "image/webp",
           "contentLength": "29458",
-          "elapsed": 209.00480000000243
+          "elapsed": 215.97090000000026
         },
         "high": {
           "ok": true,
@@ -5187,24 +5200,26 @@
           "status": 200,
           "contentType": "image/webp",
           "contentLength": "112072",
-          "elapsed": 209.90490000000136
+          "elapsed": 215.27529999999751
         }
       },
       "latency": {
-        "es": 217,
-        "en": 223
+        "es": 234,
+        "en": 210
       }
     }
   ],
   "batch": {
     "latency": {
       "count": 15,
-      "min": 215,
-      "avg": 252,
-      "median": 242,
-      "p95": 322,
-      "max": 322,
-      "errors": 0
+      "attempts": 15,
+      "min": 208,
+      "avg": 216,
+      "median": 210,
+      "p95": 282,
+      "max": 282,
+      "errors": 0,
+      "recovered503": 0
     },
     "statuses": {
       "200": 15

@@ -31,9 +31,9 @@ Resultados principales:
 - **6/13** cartas comparten `productId` de TCGplayer entre variantes.
 - **12/13** cartas con imagen; **4** usan la imagen inglesa porque la española no existe.
 - **1/13** sin imagen en ningún idioma: una energía básica.
-- Latencia con ritmo conservador: **252 ms de media**, **322 ms P95**, **0 errores**.
+- Latencia con ritmo conservador: **216 ms de media**, **282 ms P95**, **0 errores**.
 - `Cache-Control: no-cache, no-store, must-revalidate`; no hay cabeceras de rate limit.
-- Una tanda rápida de peticiones provocó **503**. La API no publica un límite duro, pero conviene un ritmo conservador y backoff.
+- En una corrida previa más agresiva (pausas de 100–140 ms) se observaron **503**. La API no publica un límite duro, pero conviene un ritmo conservador y backoff.
 
 ## Decisiones
 

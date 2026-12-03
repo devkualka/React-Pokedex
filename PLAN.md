@@ -214,8 +214,8 @@ Así `pokemon` encuentra `Pokémon` y `pikachu` encuentra `Pikachu`.
 - Las variantes vintage exigen `subtype`, `stamp` y `size` además de `variant`.
 - 12/13 cartas con imagen; 4 usan la imagen inglesa como fallback; 1 energía no tiene imagen.
 - 6/13 cartas comparten `idProduct` de Cardmarket entre variantes.
-- Latencia con ritmo conservador: 252 ms de media, 322 ms P95, 0 errores.
-- Una tanda rápida provocó 503: el sync necesitará backoff y circuit breaker.
+- Latencia con ritmo conservador: 216 ms de media, 282 ms P95, 0 errores.
+- Una corrida previa con pausas más cortas provocó 503: el sync necesitará backoff y circuit breaker.
 - Evidencia: `docs/fase-0/validacion.md` y `docs/fase-0/validacion.json`.
 - Decisión: `docs/adr/0001-cartas-precios.md`.
 

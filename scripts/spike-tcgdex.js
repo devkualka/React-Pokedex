@@ -393,6 +393,22 @@ async function main() {
       const enIds = JSON.stringify(idSignature(en.json));
       const esPricing = JSON.stringify(stripUpdated(es.json.pricing ?? null));
       const enPricing = JSON.stringify(stripUpdated(en.json.pricing ?? null));
+      const esDetailedPricing = JSON.stringify(
+        stripUpdated(
+          esCard.variantsDetailed.map((variant) => ({
+            cardmarket: variant.cardmarket,
+            tcgplayer: variant.tcgplayer,
+          }))
+        )
+      );
+      const enDetailedPricing = JSON.stringify(
+        stripUpdated(
+          enCard.variantsDetailed.map((variant) => ({
+            cardmarket: variant.cardmarket,
+            tcgplayer: variant.tcgplayer,
+          }))
+        )
+      );
 
       const imageBase = esCard.imageBase ?? enCard.imageBase;
       const imageLanguage = esCard.imageBase ? 'es' : enCard.imageBase ? 'en' : null;
@@ -434,6 +450,7 @@ async function main() {
         comparison: {
           sameIds: esIds === enIds,
           sameValues: esPricing === enPricing,
+          sameDetailedValues: esDetailedPricing === enDetailedPricing,
           esIds: JSON.parse(esIds),
           enIds: JSON.parse(enIds),
         },
@@ -478,32 +495,42 @@ async function main() {
 
   for (let index = 0; index < 15; index += 1) {
     const url = batchUrls[index % batchUrls.length];
-    let { response, elapsed, error } = await request(url);
+    let response;
+    let elapsed = 0;
+    let error = null;
+    let attempts = 0;
 
-    if (response?.status === 503) {
-      await sleep(1800);
+    while (attempts < 3) {
+      attempts += 1;
       ({ response, elapsed, error } = await request(url));
+
+      if (response?.status !== 503) break;
+      await sleep(1800 * attempts);
     }
 
     batch.push({
       url,
       status: response?.status ?? null,
       elapsed: Math.round(elapsed),
+      attempts,
       error: error ? String(error) : null,
     });
 
     await sleep(350);
   }
 
-  const latencies = batch.map((item) => item.elapsed);
+  const successfulBatch = batch.filter((item) => item.status === 200);
+  const latencies = successfulBatch.map((item) => item.elapsed);
   const latency = {
-    count: batch.length,
+    count: successfulBatch.length,
+    attempts: batch.length,
     min: Math.min(...latencies),
     avg: Math.round(latencies.reduce((sum, value) => sum + value, 0) / latencies.length),
     median: percentile(latencies, 50),
     p95: percentile(latencies, 95),
     max: Math.max(...latencies),
-    errors: batch.filter((item) => item.error || item.status >= 400).length,
+    errors: batch.filter((item) => item.status !== 200).length,
+    recovered503: batch.filter((item) => item.attempts > 1 && item.status === 200).length,
   };
 
   const report = {
@@ -529,6 +556,9 @@ async function main() {
   const withPricing = results.filter((item) => item.ok && item.es.hasPricing);
   const sameIds = results.filter((item) => item.ok && item.comparison.sameIds);
   const sameValues = results.filter((item) => item.ok && item.comparison.sameValues);
+  const sameDetailedValues = results.filter(
+    (item) => item.ok && item.comparison.sameDetailedValues
+  );
   const sharedCardmarket = results.filter(
     (item) => item.ok && item.variantAudit.sharedCardmarketId
   );
@@ -618,6 +648,9 @@ async function main() {
     `- Mismos valores de precio en ES y EN (ignorando \`updated\`): **${sameValues.length}/${results.length}** cartas.`
   );
   lines.push(
+    `- Mismos valores por variante detallada en ES y EN: **${sameDetailedValues.length}/${results.length}** cartas.`
+  );
+  lines.push(
     `- Cardmarket comparte \`idProduct\` entre variantes: **${sharedCardmarket.length}** cartas.`
   );
   lines.push(
@@ -667,13 +700,19 @@ async function main() {
   lines.push('');
   lines.push('### Latencia');
   lines.push('');
-  lines.push(`- Peticiones medidas: ${latency.count}`);
+  lines.push(`- Peticiones exitosas medidas: ${latency.count} de ${latency.attempts} intentos`);
   lines.push(`- Mínima: ${latency.min} ms`);
   lines.push(`- Media: ${latency.avg} ms`);
   lines.push(`- Mediana: ${latency.median} ms`);
   lines.push(`- P95: ${latency.p95} ms`);
   lines.push(`- Máxima: ${latency.max} ms`);
-  lines.push(`- Errores: ${latency.errors}`);
+  lines.push(`- Fallos finales en la tanda: ${latency.errors}`);
+  lines.push(
+    `- Respuestas 503 recuperadas con reintentos en la tanda: ${latency.recovered503}`
+  );
+  lines.push(
+    `- Respuestas 503 totales durante el spike: ${stats.statuses[503] ?? 0}`
+  );
   lines.push(
     `- \`Cache-Control\`: ${stats.cacheControl ?? 'no presente'}`
   );
