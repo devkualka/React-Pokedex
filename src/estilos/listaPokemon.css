@@ -1,0 +1,7 @@
+.lista {
+    color: antiquewhite;
+    width: 39%;
+    background: linear-gradient(180deg, rgba(2,0,36,1) 0%, rgba(121,9,9,1) 46%, rgba(2,0,36) 100%);
+    overflow-y: scroll;
+    height: 710px;
+}
